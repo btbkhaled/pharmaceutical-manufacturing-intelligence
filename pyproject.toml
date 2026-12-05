@@ -19,14 +19,8 @@ dependencies = [
   "xgboost>=2.1,<4",
   "optuna>=4.1,<5",
   "shap>=0.46,<1",
-  "plotly>=5.24,<7",
-  "streamlit>=1.41,<2",
-  "mlflow-skinny>=2.19,<4",
-  "pydantic>=2.10,<3",
   "pyyaml>=6,<7",
   "joblib>=1.4,<2",
-  "matplotlib>=3.9,<4",
-  "seaborn>=0.13,<1",
   "openpyxl>=3.1,<4",
 ]
 
@@ -47,7 +41,7 @@ packages = ["src/pharma_intel"]
 [tool.pytest.ini_options]
 addopts = "-q"
 testpaths = ["tests"]
-pythonpath = ["src", "app"]
+pythonpath = ["src"]
 
 [tool.ruff]
 target-version = "py312"
@@ -68,5 +62,4 @@ packages = ["pharma_intel"]
 disable_error_code = ["arg-type", "call-overload", "attr-defined", "return-value"]
 
 [tool.ruff.lint.per-file-ignores]
-"app/**/*.py" = ["E402", "E501"]
 "scripts/*.py" = ["E501"]

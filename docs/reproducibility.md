@@ -4,7 +4,8 @@
 
 - Python 3.12
 - `uv` lockfile (`uv.lock`)
-- Streamlit 1.68, XGBoost 3.4, scikit-learn 1.9, Optuna 4.9, SHAP 0.54
+- Next.js 16.5, React 19.3, Recharts 3.11, Tailwind 4.3
+- XGBoost 3.4, scikit-learn 1.9, Optuna 4.9, SHAP 0.54
 
 ## One-command pipeline
 
@@ -45,7 +46,7 @@ uv run python -m pharma_intel.export_dashboard
 | Simulator validation | `reports/benchmarks/simulator_validation.json` |
 | Optimisation | `reports/benchmarks/optimization*.json/csv` |
 | OOS | `reports/benchmarks/oos.json`, `oos_ranking.csv` |
-| Dashboard JSON | `app/data/` |
+| Dashboard JSON | `dashboard/src/data/` |
 
 ## Raw data
 
@@ -61,14 +62,14 @@ uv run pytest
 ```
 
 The test suite includes unit tests for the simulator and metrics, integration tests for the
-processed artifacts and Streamlit AppTest smoke tests for the main pages.
+processed artifacts and a production `pnpm build` for the Next.js dashboard.
 
 ## Determinism caveats
 
 - `RandomForestRegressor` and XGBoost can show tiny floating-point differences across BLAS
   implementations.
 - SHAP sampling is seeded but depends on the installed SHAP version.
-- Streamlit rendering is not bit-for-bit reproducible; the data artifacts are.
+- Browser rendering is not bit-for-bit reproducible; the data artifacts are.
 
 ## Licensing
 

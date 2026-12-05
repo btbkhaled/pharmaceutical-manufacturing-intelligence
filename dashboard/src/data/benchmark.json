@@ -1,0 +1,6556 @@
+{
+  "points": [
+    {
+      "target": "porosity",
+      "predicted": 0.129933775,
+      "measured": 0.114360313,
+      "std": 0.031215608
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.124503311,
+      "measured": 0.131070496,
+      "std": 0.035897949
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.14410596,
+      "measured": 0.156657963,
+      "std": 0.062011006
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.132450331,
+      "measured": 0.126370757,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.145165563,
+      "measured": 0.151044386,
+      "std": 0.03841921
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.168476821,
+      "measured": 0.142819843,
+      "std": 0.056248124
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.08,
+      "measured": 0.088381201,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.144238411,
+      "measured": 0.155613577,
+      "std": 0.062011006
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.14410596,
+      "measured": 0.149869452,
+      "std": 0.03841921
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.13589404,
+      "measured": 0.14151436,
+      "std": 0.033556778
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.102781457,
+      "measured": 0.089295039,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.159072848,
+      "measured": 0.147258486,
+      "std": 0.043101551
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.100264901,
+      "measured": 0.089425587,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.146092715,
+      "measured": 0.158877285,
+      "std": 0.04022011
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.154701987,
+      "measured": 0.138250653,
+      "std": 0.03841921
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.12384106,
+      "measured": 0.109791123,
+      "std": 0.035897949
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.100264901,
+      "measured": 0.106396867,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.110463576,
+      "measured": 0.097780679,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.081059603,
+      "measured": 0.087336815,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.103576159,
+      "measured": 0.083942559,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.201059603,
+      "measured": 0.18381201,
+      "std": 0.054747374
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.166092715,
+      "measured": 0.15926893,
+      "std": 0.03907954
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.161059603,
+      "measured": 0.151044386,
+      "std": 0.046703352
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.113774834,
+      "measured": 0.119582245,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.115099338,
+      "measured": 0.103002611,
+      "std": 0.030075038
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.217218543,
+      "measured": 0.250913838,
+      "std": 0.04082041
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.20807947,
+      "measured": 0.223759791,
+      "std": 0.04172086
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.213377483,
+      "measured": 0.202088773,
+      "std": 0.050005003
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.201456954,
+      "measured": 0.181462141,
+      "std": 0.054747374
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.19218543,
+      "measured": 0.180287206,
+      "std": 0.031215608
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.154834437,
+      "measured": 0.175326371,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.185562914,
+      "measured": 0.17232376,
+      "std": 0.030075038
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.162913907,
+      "measured": 0.169190601,
+      "std": 0.032596298
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.174834437,
+      "measured": 0.163446475,
+      "std": 0.04022011
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.190993377,
+      "measured": 0.159660574,
+      "std": 0.043101551
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.131523179,
+      "measured": 0.137075718,
+      "std": 0.031215608
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.115496689,
+      "measured": 0.125195822,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.130331126,
+      "measured": 0.121671018,
+      "std": 0.031695848
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.104635762,
+      "measured": 0.116449086,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.132450331,
+      "measured": 0.111879896,
+      "std": 0.033256628
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.090463576,
+      "measured": 0.107963446,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.083443709,
+      "measured": 0.101174935,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.121854305,
+      "measured": 0.09921671,
+      "std": 0.034277139
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.123708609,
+      "measured": 0.089033943,
+      "std": 0.029834917
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.108874172,
+      "measured": 0.086553525,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.093509934,
+      "measured": 0.078851175,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.082781457,
+      "measured": 0.069190601,
+      "std": 0.029834917
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.076688742,
+      "measured": 0.057832898,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.069271523,
+      "measured": 0.047127937,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.20410596,
+      "measured": 0.188511749,
+      "std": 0.056248124
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.138145695,
+      "measured": 0.148172324,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.139602649,
+      "measured": 0.124543081,
+      "std": 0.031215608
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.124635762,
+      "measured": 0.115926893,
+      "std": 0.043101551
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.106092715,
+      "measured": 0.1,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.115629139,
+      "measured": 0.09843342,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.155629139,
+      "measured": 0.136684073,
+      "std": 0.03841921
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.212847682,
+      "measured": 0.200913838,
+      "std": 0.050005003
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.177748344,
+      "measured": 0.157832898,
+      "std": 0.034277139
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.137483444,
+      "measured": 0.154699739,
+      "std": 0.043101551
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.079602649,
+      "measured": 0.100261097,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.167284768,
+      "measured": 0.158224543,
+      "std": 0.03907954
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.153509934,
+      "measured": 0.140339426,
+      "std": 0.03841921
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.109271523,
+      "measured": 0.099086162,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.156688742,
+      "measured": 0.145822454,
+      "std": 0.043101551
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.151258278,
+      "measured": 0.157832898,
+      "std": 0.056248124
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.201854305,
+      "measured": 0.21462141,
+      "std": 0.048024012
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.142516556,
+      "measured": 0.123368146,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.106887417,
+      "measured": 0.116318538,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.18794702,
+      "measured": 0.240339426,
+      "std": 0.048444222
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.222913907,
+      "measured": 0.235509138,
+      "std": 0.058829415
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.199072848,
+      "measured": 0.212402089,
+      "std": 0.030075038
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.174834437,
+      "measured": 0.186814621,
+      "std": 0.061110555
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.150596026,
+      "measured": 0.164490862,
+      "std": 0.042441221
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.178675497,
+      "measured": 0.138120104,
+      "std": 0.03871936
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.138675497,
+      "measured": 0.116449086,
+      "std": 0.034277139
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.142516556,
+      "measured": 0.104960836,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.089933775,
+      "measured": 0.069190601,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.086622517,
+      "measured": 0.059791123,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.12384106,
+      "measured": 0.11618799,
+      "std": 0.043101551
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.067284768,
+      "measured": 0.049608355,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.196688742,
+      "measured": 0.188381201,
+      "std": 0.043521761
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.154039735,
+      "measured": 0.139295039,
+      "std": 0.03841921
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.161059603,
+      "measured": 0.141383812,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.221986755,
+      "measured": 0.182767624,
+      "std": 0.03841921
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.106357616,
+      "measured": 0.116318538,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.067019868,
+      "measured": 0.087989556,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.10410596,
+      "measured": 0.073368146,
+      "std": 0.029834917
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.060794702,
+      "measured": 0.041383812,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.210728477,
+      "measured": 0.205091384,
+      "std": 0.032236118
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.157880795,
+      "measured": 0.146475196,
+      "std": 0.043101551
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.165960265,
+      "measured": 0.147911227,
+      "std": 0.043881941
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.118278146,
+      "measured": 0.125587467,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.140529801,
+      "measured": 0.124151436,
+      "std": 0.031215608
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.141721854,
+      "measured": 0.123629243,
+      "std": 0.031215608
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.175099338,
+      "measured": 0.169582245,
+      "std": 0.04154077
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.098278146,
+      "measured": 0.087075718,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.132450331,
+      "measured": 0.138772846,
+      "std": 0.031215608
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.107284768,
+      "measured": 0.099738903,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.09218543,
+      "measured": 0.086292428,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.063443709,
+      "measured": 0.052088773,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.109403974,
+      "measured": 0.114882507,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.125430464,
+      "measured": 0.137989556,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.166092715,
+      "measured": 0.171279373,
+      "std": 0.029834917
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.165827815,
+      "measured": 0.170887728,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.072582781,
+      "measured": 0.067362924,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.058675497,
+      "measured": 0.063707572,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.050066225,
+      "measured": 0.044778068,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.19602649,
+      "measured": 0.190208877,
+      "std": 0.043521761
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.153907285,
+      "measured": 0.147258486,
+      "std": 0.044482241
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.116423841,
+      "measured": 0.095300261,
+      "std": 0.031695848
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.134172185,
+      "measured": 0.139817232,
+      "std": 0.033556778
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.133245033,
+      "measured": 0.139425587,
+      "std": 0.031215608
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.11615894,
+      "measured": 0.096736292,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.094039735,
+      "measured": 0.080939948,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.15986755,
+      "measured": 0.164882507,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.116556291,
+      "measured": 0.095822454,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.051523179,
+      "measured": 0.060052219,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.19589404,
+      "measured": 0.183420366,
+      "std": 0.037698849
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.14013245,
+      "measured": 0.158355091,
+      "std": 0.043101551
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.160397351,
+      "measured": 0.149347258,
+      "std": 0.046703352
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.08807947,
+      "measured": 0.092950392,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.073245033,
+      "measured": 0.078198433,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.086225166,
+      "measured": 0.076762402,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.098410596,
+      "measured": 0.085770235,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.202516556,
+      "measured": 0.197519582,
+      "std": 0.043521761
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.202119205,
+      "measured": 0.197127937,
+      "std": 0.043521761
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.15602649,
+      "measured": 0.160835509,
+      "std": 0.031695848
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.145960265,
+      "measured": 0.140992167,
+      "std": 0.050245123
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.101192053,
+      "measured": 0.10926893,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.067549669,
+      "measured": 0.07232376,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.178145695,
+      "measured": 0.173237598,
+      "std": 0.034277139
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.152980132,
+      "measured": 0.147911227,
+      "std": 0.030075038
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.126357616,
+      "measured": 0.139033943,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.138278146,
+      "measured": 0.156527415,
+      "std": 0.043101551
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.182913907,
+      "measured": 0.178067885,
+      "std": 0.030075038
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.089933775,
+      "measured": 0.083028721,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.07218543,
+      "measured": 0.07845953,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.141192053,
+      "measured": 0.136422977,
+      "std": 0.030075038
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.113112583,
+      "measured": 0.108224543,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.137615894,
+      "measured": 0.122715405,
+      "std": 0.031215608
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.090066225,
+      "measured": 0.083681462,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.094701987,
+      "measured": 0.081853786,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.080662252,
+      "measured": 0.075848564,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.210331126,
+      "measured": 0.214882507,
+      "std": 0.033256628
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.203311258,
+      "measured": 0.207963446,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.1,
+      "measured": 0.095300261,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.085430464,
+      "measured": 0.080417755,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.081192053,
+      "measured": 0.076501305,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.133907285,
+      "measured": 0.117493473,
+      "std": 0.029834917
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.165165563,
+      "measured": 0.149608355,
+      "std": 0.031215608
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.059735099,
+      "measured": 0.055091384,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.070860927,
+      "measured": 0.078720627,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.085827815,
+      "measured": 0.081070496,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.076953642,
+      "measured": 0.065013055,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.157483444,
+      "measured": 0.168276762,
+      "std": 0.034277139
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.068476821,
+      "measured": 0.063707572,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.099205298,
+      "measured": 0.094516971,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.200927152,
+      "measured": 0.192167102,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.148476821,
+      "measured": 0.158355091,
+      "std": 0.04022011
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.201059603,
+      "measured": 0.192689295,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.054966887,
+      "measured": 0.046736292,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.141721854,
+      "measured": 0.157832898,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.120529801,
+      "measured": 0.109530026,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.09615894,
+      "measured": 0.101827676,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.166357616,
+      "measured": 0.153524804,
+      "std": 0.065792896
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.043046358,
+      "measured": 0.047389034,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.094834437,
+      "measured": 0.088381201,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.096688742,
+      "measured": 0.101436031,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.094966887,
+      "measured": 0.08381201,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.077483444,
+      "measured": 0.065665796,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.060927152,
+      "measured": 0.065143603,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.171390728,
+      "measured": 0.166971279,
+      "std": 0.034277139
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.088874172,
+      "measured": 0.081723238,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.065827815,
+      "measured": 0.076762402,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.064370861,
+      "measured": 0.059791123,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.17589404,
+      "measured": 0.18002611,
+      "std": 0.03871936
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.078278146,
+      "measured": 0.082375979,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.065695364,
+      "measured": 0.077545692,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.045960265,
+      "measured": 0.036684073,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.121192053,
+      "measured": 0.126762402,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.213907285,
+      "measured": 0.217885117,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.213509934,
+      "measured": 0.217624021,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.127019868,
+      "measured": 0.111227154,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.111258278,
+      "measured": 0.103916449,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.09218543,
+      "measured": 0.096214099,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.091788079,
+      "measured": 0.095822454,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.079602649,
+      "measured": 0.083681462,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.079337748,
+      "measured": 0.083289817,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.041721854,
+      "measured": 0.037336815,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.149139073,
+      "measured": 0.153133159,
+      "std": 0.034277139
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.070331126,
+      "measured": 0.054830287,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.110993377,
+      "measured": 0.106657963,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.094701987,
+      "measured": 0.089817232,
+      "std": 0.030075038
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.069668874,
+      "measured": 0.055091384,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.054966887,
+      "measured": 0.044778068,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.039205298,
+      "measured": 0.043211488,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.163443709,
+      "measured": 0.150522193,
+      "std": 0.046703352
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.056556291,
+      "measured": 0.051044386,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.054966887,
+      "measured": 0.04386423,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.100529801,
+      "measured": 0.084334204,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.1,
+      "measured": 0.0845953,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.036556291,
+      "measured": 0.032637076,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.03615894,
+      "measured": 0.032245431,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.157218543,
+      "measured": 0.153263708,
+      "std": 0.029834917
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.125033113,
+      "measured": 0.121148825,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.081854305,
+      "measured": 0.062663185,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.057483444,
+      "measured": 0.050522193,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.036423841,
+      "measured": 0.044386423,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.161589404,
+      "measured": 0.166840731,
+      "std": 0.032596298
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.134966887,
+      "measured": 0.131070496,
+      "std": 0.029834917
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.081324503,
+      "measured": 0.062532637,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.071125828,
+      "measured": 0.053916449,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.037086093,
+      "measured": 0.04464752,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.037615894,
+      "measured": 0.044516971,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.097483444,
+      "measured": 0.108355091,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.049139073,
+      "measured": 0.052872063,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.045827815,
+      "measured": 0.038250653,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.082649007,
+      "measured": 0.062663185,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.096291391,
+      "measured": 0.108355091,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.048609272,
+      "measured": 0.052349869,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.140794702,
+      "measured": 0.148825065,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.061456954,
+      "measured": 0.054438642,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.085827815,
+      "measured": 0.094516971,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.069006623,
+      "measured": 0.08537859,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.15615894,
+      "measured": 0.152349869,
+      "std": 0.029834917
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.165827815,
+      "measured": 0.151697128,
+      "std": 0.031215608
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.19192053,
+      "measured": 0.195430809,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.191523179,
+      "measured": 0.195039164,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.149536424,
+      "measured": 0.145953003,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.149139073,
+      "measured": 0.145561358,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.148741722,
+      "measured": 0.145169713,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.034172185,
+      "measured": 0.037597911,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.033774834,
+      "measured": 0.037336815,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.033509934,
+      "measured": 0.03694517,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.121721854,
+      "measured": 0.128198433,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.12410596,
+      "measured": 0.13537859,
+      "std": 0.043101551
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.095364238,
+      "measured": 0.107441253,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.106357616,
+      "measured": 0.085117493,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.041192053,
+      "measured": 0.048955614,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.084768212,
+      "measured": 0.09464752,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.058410596,
+      "measured": 0.050522193,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.07602649,
+      "measured": 0.070365535,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.076688742,
+      "measured": 0.070104439,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.08013245,
+      "measured": 0.067624021,
+      "std": 0.029834917
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.05615894,
+      "measured": 0.059660574,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.198013245,
+      "measured": 0.194386423,
+      "std": 0.029834917
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.041059603,
+      "measured": 0.050130548,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.154966887,
+      "measured": 0.143342037,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.116423841,
+      "measured": 0.112663185,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.067152318,
+      "measured": 0.078851175,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.138543046,
+      "measured": 0.143733681,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.041324503,
+      "measured": 0.050652742,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.077086093,
+      "measured": 0.073629243,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.133509934,
+      "measured": 0.121279373,
+      "std": 0.03973987
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.085430464,
+      "measured": 0.088642298,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.070198675,
+      "measured": 0.074151436,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.070463576,
+      "measured": 0.062010444,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.19205298,
+      "measured": 0.188381201,
+      "std": 0.033556778
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.078145695,
+      "measured": 0.070234987,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.036953642,
+      "measured": 0.040992167,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.137483444,
+      "measured": 0.128851175,
+      "std": 0.033556778
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.06807947,
+      "measured": 0.079112272,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.068476821,
+      "measured": 0.078981723,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.135629139,
+      "measured": 0.123498695,
+      "std": 0.035897949
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.067417219,
+      "measured": 0.060966057,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.043311258,
+      "measured": 0.051174935,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.126887417,
+      "measured": 0.123368146,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.044503311,
+      "measured": 0.041253264,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.05986755,
+      "measured": 0.048041775,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.173245033,
+      "measured": 0.176240209,
+      "std": 0.030075038
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.172847682,
+      "measured": 0.175848564,
+      "std": 0.030075038
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.138410596,
+      "measured": 0.128720627,
+      "std": 0.033556778
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.105562914,
+      "measured": 0.10848564,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.120794702,
+      "measured": 0.113185379,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.083576159,
+      "measured": 0.092819843,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.078675497,
+      "measured": 0.07232376,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.074569536,
+      "measured": 0.06227154,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.068211921,
+      "measured": 0.060052219,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.068609272,
+      "measured": 0.059921671,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.139205298,
+      "measured": 0.127937337,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.127549669,
+      "measured": 0.122976501,
+      "std": 0.031695848
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.036556291,
+      "measured": 0.040078329,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.117218543,
+      "measured": 0.111096606,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.069536424,
+      "measured": 0.076240209,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.070463576,
+      "measured": 0.060966057,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.148609272,
+      "measured": 0.154830287,
+      "std": 0.034277139
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.136423841,
+      "measured": 0.120104439,
+      "std": 0.029834917
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.08384106,
+      "measured": 0.091906005,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.083443709,
+      "measured": 0.07310705,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.223576159,
+      "measured": 0.220626632,
+      "std": 0.032236118
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.223178808,
+      "measured": 0.220234987,
+      "std": 0.032236118
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.222781457,
+      "measured": 0.219843342,
+      "std": 0.032236118
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.069801325,
+      "measured": 0.060182768,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.085033113,
+      "measured": 0.090992167,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.066887417,
+      "measured": 0.083289817,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.06,
+      "measured": 0.049086162,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.116821192,
+      "measured": 0.110313316,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.096556291,
+      "measured": 0.104960836,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.134172185,
+      "measured": 0.120365535,
+      "std": 0.056968484
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.069933775,
+      "measured": 0.075587467,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.074966887,
+      "measured": 0.062924282,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.03615894,
+      "measured": 0.038903394,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.046225166,
+      "measured": 0.048955614,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.16410596,
+      "measured": 0.155874674,
+      "std": 0.065792896
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.05205298,
+      "measured": 0.055613577,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.060264901,
+      "measured": 0.05156658,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.193774834,
+      "measured": 0.187597911,
+      "std": 0.043521761
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.12013245,
+      "measured": 0.11227154,
+      "std": 0.029834917
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.085033113,
+      "measured": 0.089686684,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.050860927,
+      "measured": 0.056005222,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.062649007,
+      "measured": 0.067232376,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.103046358,
+      "measured": 0.096083551,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.079735099,
+      "measured": 0.072584856,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.108211921,
+      "measured": 0.10535248,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.065695364,
+      "measured": 0.084334204,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.06384106,
+      "measured": 0.069712794,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.072317881,
+      "measured": 0.063707572,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.220927152,
+      "measured": 0.223498695,
+      "std": 0.032236118
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.220529801,
+      "measured": 0.223237598,
+      "std": 0.032236118
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.22013245,
+      "measured": 0.222845953,
+      "std": 0.032236118
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.064900662,
+      "measured": 0.068798956,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.064238411,
+      "measured": 0.067493473,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.045695364,
+      "measured": 0.042819843,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.047019868,
+      "measured": 0.040469974,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.195099338,
+      "measured": 0.197519582,
+      "std": 0.029834917
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.15986755,
+      "measured": 0.157310705,
+      "std": 0.031695848
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.159337748,
+      "measured": 0.156788512,
+      "std": 0.031695848
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.049933775,
+      "measured": 0.056005222,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.14013245,
+      "measured": 0.142689295,
+      "std": 0.03973987
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.061059603,
+      "measured": 0.046083551,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.103576159,
+      "measured": 0.094908616,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.062251656,
+      "measured": 0.068537859,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.067019868,
+      "measured": 0.057049608,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.045827815,
+      "measured": 0.050522193,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.04781457,
+      "measured": 0.040469974,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.05192053,
+      "measured": 0.048172324,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.058940397,
+      "measured": 0.046344648,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.141986755,
+      "measured": 0.144125326,
+      "std": 0.03973987
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.141456954,
+      "measured": 0.143603133,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.117350993,
+      "measured": 0.115013055,
+      "std": 0.030075038
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.062781457,
+      "measured": 0.056396867,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.118013245,
+      "measured": 0.115665796,
+      "std": 0.030075038
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.080662252,
+      "measured": 0.065013055,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.087284768,
+      "measured": 0.084856397,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.045430464,
+      "measured": 0.052610966,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.10794702,
+      "measured": 0.103133159,
+      "std": 0.032596298
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.081721854,
+      "measured": 0.0654047,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.161324503,
+      "measured": 0.159138381,
+      "std": 0.056248124
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.051655629,
+      "measured": 0.04921671,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.061986755,
+      "measured": 0.047127937,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.061589404,
+      "measured": 0.045300261,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.162649007,
+      "measured": 0.157310705,
+      "std": 0.034817409
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.054437086,
+      "measured": 0.057310705,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.054966887,
+      "measured": 0.062532637,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.054966887,
+      "measured": 0.062140992,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.062119205,
+      "measured": 0.048302872,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.062251656,
+      "measured": 0.047911227,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.088211921,
+      "measured": 0.08616188,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.053774834,
+      "measured": 0.056396867,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.053112583,
+      "measured": 0.049608355,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.169536424,
+      "measured": 0.161096606,
+      "std": 0.031695848
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.049801325,
+      "measured": 0.040992167,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.050198675,
+      "measured": 0.040992167,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.095761589,
+      "measured": 0.097650131,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.038410596,
+      "measured": 0.035509138,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.060529801,
+      "measured": 0.058746736,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.053907285,
+      "measured": 0.050913838,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.054039735,
+      "measured": 0.050522193,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.050198675,
+      "measured": 0.04843342,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.216953642,
+      "measured": 0.2154047,
+      "std": 0.029834917
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.216556291,
+      "measured": 0.215013055,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.21615894,
+      "measured": 0.21462141,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.18013245,
+      "measured": 0.181462141,
+      "std": 0.033256628
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.179735099,
+      "measured": 0.181070496,
+      "std": 0.032596298
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.178807947,
+      "measured": 0.177284595,
+      "std": 0.037218609
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.053907285,
+      "measured": 0.052219321,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.053774834,
+      "measured": 0.051827676,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.146382004,
+      "measured": 0.160450974,
+      "std": 0.04022011
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.088700496,
+      "measured": 0.075072058,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.050578065,
+      "measured": 0.051970967,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.160419779,
+      "measured": 0.170847679,
+      "std": 0.032596298
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.077771152,
+      "measured": 0.085846283,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.048404635,
+      "measured": 0.036818829,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.221166884,
+      "measured": 0.220572168,
+      "std": 0.032236118
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.197523101,
+      "measured": 0.180973842,
+      "std": 0.037698849
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.193383975,
+      "measured": 0.195105858,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.063278751,
+      "measured": 0.044098079,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.118214797,
+      "measured": 0.11032737,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.148049059,
+      "measured": 0.138960835,
+      "std": 0.050245123
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.06038591,
+      "measured": 0.069193818,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.207421409,
+      "measured": 0.21450158,
+      "std": 0.033256628
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.05244758,
+      "measured": 0.039606686,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.224355625,
+      "measured": 0.180940212,
+      "std": 0.03841921
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.035663704,
+      "measured": 0.047273458,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.032879458,
+      "measured": 0.040286231,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.101999864,
+      "measured": 0.093072484,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.187205068,
+      "measured": 0.169862408,
+      "std": 0.030075038
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.140753553,
+      "measured": 0.114456179,
+      "std": 0.034277139
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.066852003,
+      "measured": 0.058150652,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.142877668,
+      "measured": 0.122363321,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.035644301,
+      "measured": 0.043595425,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.125785791,
+      "measured": 0.107578298,
+      "std": 0.035897949
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.065965279,
+      "measured": 0.074750444,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.141826316,
+      "measured": 0.157346541,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.117993718,
+      "measured": 0.096611111,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.197309155,
+      "measured": 0.180785085,
+      "std": 0.037698849
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.07998678,
+      "measured": 0.064143632,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.156235048,
+      "measured": 0.140633888,
+      "std": 0.03841921
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.063324668,
+      "measured": 0.03983473,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.07803006,
+      "measured": 0.090535856,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.071802937,
+      "measured": 0.053116116,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.072625748,
+      "measured": 0.058901369,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.064548137,
+      "measured": 0.046590007,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.104634345,
+      "measured": 0.118177085,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.135662833,
+      "measured": 0.14973832,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.141479522,
+      "measured": 0.151312502,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.144953722,
+      "measured": 0.121636261,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.160835556,
+      "measured": 0.144894426,
+      "std": 0.043101551
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.06106921,
+      "measured": 0.044276345,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.094015931,
+      "measured": 0.100082084,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.05456784,
+      "measured": 0.048722269,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.168833984,
+      "measured": 0.155726961,
+      "std": 0.03907954
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.145976657,
+      "measured": 0.1599198,
+      "std": 0.04022011
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.083246449,
+      "measured": 0.093356645,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.133568382,
+      "measured": 0.143353893,
+      "std": 0.033556778
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.152449684,
+      "measured": 0.177107962,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.056816017,
+      "measured": 0.049417761,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.126037841,
+      "measured": 0.107751683,
+      "std": 0.035897949
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.156321367,
+      "measured": 0.137461484,
+      "std": 0.03841921
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.131994686,
+      "measured": 0.11220618,
+      "std": 0.033256628
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.07332605,
+      "measured": 0.051923,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.127215584,
+      "measured": 0.119153825,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.133932212,
+      "measured": 0.123774726,
+      "std": 0.035897949
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.065756433,
+      "measured": 0.074641757,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.195507491,
+      "measured": 0.194612815,
+      "std": 0.029834917
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.064808316,
+      "measured": 0.085317889,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.073127865,
+      "measured": 0.060821967,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.136499105,
+      "measured": 0.145902831,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.064854452,
+      "measured": 0.090063909,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.083628367,
+      "measured": 0.074764213,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.094336275,
+      "measured": 0.110602641,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.12213439,
+      "measured": 0.132790725,
+      "std": 0.035897949
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.088155765,
+      "measured": 0.074566637,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.04341725,
+      "measured": 0.054703469,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.15532368,
+      "measured": 0.138033631,
+      "std": 0.03841921
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.157143559,
+      "measured": 0.134241818,
+      "std": 0.03841921
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.082913217,
+      "measured": 0.096929792,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.064306898,
+      "measured": 0.045801182,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.077161277,
+      "measured": 0.101955692,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.068332376,
+      "measured": 0.076465862,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.113120334,
+      "measured": 0.10455828,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.143794399,
+      "measured": 0.121472802,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.128980781,
+      "measured": 0.108976865,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.102123347,
+      "measured": 0.082507311,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.078075279,
+      "measured": 0.090657213,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.193477847,
+      "measured": 0.18577008,
+      "std": 0.043521761
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.156217006,
+      "measured": 0.137267692,
+      "std": 0.03841921
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.048301666,
+      "measured": 0.041516854,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.166003039,
+      "measured": 0.153586456,
+      "std": 0.065792896
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.063010795,
+      "measured": 0.050462501,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.097089753,
+      "measured": 0.086417158,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.065680791,
+      "measured": 0.050093044,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.138897606,
+      "measured": 0.144988817,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.065423843,
+      "measured": 0.074397785,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.062338699,
+      "measured": 0.053636384,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.155577397,
+      "measured": 0.138348603,
+      "std": 0.03841921
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.195148454,
+      "measured": 0.194590662,
+      "std": 0.029834917
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.070666072,
+      "measured": 0.080995201,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.05284298,
+      "measured": 0.043667106,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.224403982,
+      "measured": 0.217499737,
+      "std": 0.032236118
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.180216525,
+      "measured": 0.178547938,
+      "std": 0.037218609
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.068653233,
+      "measured": 0.076665054,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.082530928,
+      "measured": 0.065852679,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.207439716,
+      "measured": 0.214965131,
+      "std": 0.033256628
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.119332325,
+      "measured": 0.108998749,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.094243623,
+      "measured": 0.110534053,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.052882263,
+      "measured": 0.06464053,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.101730622,
+      "measured": 0.092936006,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.102524978,
+      "measured": 0.082149267,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.095574921,
+      "measured": 0.076696175,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.064600348,
+      "measured": 0.085180457,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.220309873,
+      "measured": 0.220250799,
+      "std": 0.032236118
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.21426148,
+      "measured": 0.198329839,
+      "std": 0.050005003
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.12277316,
+      "measured": 0.111006733,
+      "std": 0.035897949
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.176920806,
+      "measured": 0.16721535,
+      "std": 0.04154077
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.141121078,
+      "measured": 0.125729557,
+      "std": 0.031215608
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.065931322,
+      "measured": 0.050503844,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.094822288,
+      "measured": 0.10375924,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.199277218,
+      "measured": 0.191694886,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.121671075,
+      "measured": 0.137094436,
+      "std": 0.043101551
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.06282861,
+      "measured": 0.03919751,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.062583692,
+      "measured": 0.046796515,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.052423683,
+      "measured": 0.039542715,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.044511231,
+      "measured": 0.051351739,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.104597363,
+      "measured": 0.118027538,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.12282483,
+      "measured": 0.107649402,
+      "std": 0.035897949
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.18002112,
+      "measured": 0.155890245,
+      "std": 0.034277139
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.059286896,
+      "measured": 0.06761971,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.115214659,
+      "measured": 0.106205534,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.035610096,
+      "measured": 0.047254642,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.03978173,
+      "measured": 0.05320763,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.129369087,
+      "measured": 0.10944733,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.139143466,
+      "measured": 0.145008117,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.079615901,
+      "measured": 0.063753122,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.077327733,
+      "measured": 0.085510512,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.205810647,
+      "measured": 0.186153183,
+      "std": 0.056248124
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.199128264,
+      "measured": 0.215801507,
+      "std": 0.048024012
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.126251649,
+      "measured": 0.114413723,
+      "std": 0.043101551
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.124027157,
+      "measured": 0.097222349,
+      "std": 0.034277139
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.188007401,
+      "measured": 0.170593897,
+      "std": 0.030075038
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.167958086,
+      "measured": 0.14569618,
+      "std": 0.056248124
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.143513179,
+      "measured": 0.160405177,
+      "std": 0.04022011
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.05345489,
+      "measured": 0.064574641,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.044656259,
+      "measured": 0.053254165,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.187232775,
+      "measured": 0.169851774,
+      "std": 0.030075038
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.142169086,
+      "measured": 0.157750409,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.138382578,
+      "measured": 0.117874814,
+      "std": 0.034277139
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.187552394,
+      "measured": 0.170098514,
+      "std": 0.030075038
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.09829645,
+      "measured": 0.108645652,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.09450561,
+      "measured": 0.103471809,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.047264378,
+      "measured": 0.040258639,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.121822347,
+      "measured": 0.137162015,
+      "std": 0.043101551
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.169599267,
+      "measured": 0.15636425,
+      "std": 0.03907954
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.097029053,
+      "measured": 0.086473724,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.049758646,
+      "measured": 0.039315651,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.067344306,
+      "measured": 0.087718454,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.03775868,
+      "measured": 0.038434813,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.048538095,
+      "measured": 0.041965974,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.072728008,
+      "measured": 0.053035307,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.220227834,
+      "measured": 0.236792925,
+      "std": 0.058829415
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.056802666,
+      "measured": 0.066033962,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.082524148,
+      "measured": 0.06583639,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.073625069,
+      "measured": 0.052401198,
+      "std": 0.11987994
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.193016982,
+      "measured": 0.157457075,
+      "std": 0.043101551
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.125313641,
+      "measured": 0.086692637,
+      "std": 0.029834917
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.039441298,
+      "measured": 0.03184077,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.062752069,
+      "measured": 0.069960846,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.11833033,
+      "measured": 0.110356429,
+      "std": 0.030555278
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.084168478,
+      "measured": 0.06372803,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.06561185,
+      "measured": 0.050029689,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.088348305,
+      "measured": 0.110012996,
+      "std": 0.029294647
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.193092904,
+      "measured": 0.157616782,
+      "std": 0.043101551
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.166950766,
+      "measured": 0.147203251,
+      "std": 0.043881941
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.154867071,
+      "measured": 0.169720627,
+      "std": 0.034277139
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.041327629,
+      "measured": 0.035564212,
+      "std": 0.00036018
+    },
+    {
+      "target": "porosity",
+      "predicted": 0.1367606,
+      "measured": 0.128714072,
+      "std": 0.033556778
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.183222958,
+      "measured": 2.919930374,
+      "std": 0.7991996
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.721854305,
+      "measured": 2.071366406,
+      "std": 0.333366683
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.055187638,
+      "measured": 0.831157528,
+      "std": 0.434217109
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.602649007,
+      "measured": 3.385552654,
+      "std": 0.582691346
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.843267108,
+      "measured": 4.5256745,
+      "std": 0.352576288
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.74392936,
+      "measured": 4.007832898,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.545253863,
+      "measured": 3.342036554,
+      "std": 0.582691346
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.44812362,
+      "measured": 3.16797215,
+      "std": 0.23931966
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.300220751,
+      "measured": 4.042645779,
+      "std": 0.352576288
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.121412804,
+      "measured": 1.322889469,
+      "std": 0.208104052
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.267108168,
+      "measured": 2.876414273,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.74392936,
+      "measured": 4.064403829,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.57615894,
+      "measured": 3.912097476,
+      "std": 0.387393697
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.459161148,
+      "measured": 2.72845953,
+      "std": 0.223711856
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.412803532,
+      "measured": 1.740644038,
+      "std": 0.256128064
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.3598234,
+      "measured": 2.872062663,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.399558499,
+      "measured": 1.705831158,
+      "std": 0.256128064
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.039735099,
+      "measured": 4.482158399,
+      "std": 0.228514257
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.922737307,
+      "measured": 3.16797215,
+      "std": 0.356978489
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.105960265,
+      "measured": 1.875543951,
+      "std": 0.228514257
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.456953642,
+      "measured": 3.085291558,
+      "std": 0.23931966
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.253863135,
+      "measured": 0.953002611,
+      "std": 0.264932466
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.046357616,
+      "measured": 2.637075718,
+      "std": 0.456628314
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.328918322,
+      "measured": 1.631853786,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 8.59602649,
+      "measured": 8.394255875,
+      "std": 0.464632316
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.735099338,
+      "measured": 7.080069626,
+      "std": 0.276938469
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 6.269315673,
+      "measured": 6.523063534,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.761589404,
+      "measured": 5.204525674,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.887417219,
+      "measured": 5.156657963,
+      "std": 0.47823912
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.735099338,
+      "measured": 4.773716275,
+      "std": 0.203701851
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.982339956,
+      "measured": 4.699738903,
+      "std": 0.524262131
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.847682119,
+      "measured": 4.621409922,
+      "std": 0.214907454
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.944812362,
+      "measured": 4.473455178,
+      "std": 0.403001501
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.715231788,
+      "measured": 4.451697128,
+      "std": 0.7991996
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.607064018,
+      "measured": 4.238468233,
+      "std": 0.217308654
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.85209713,
+      "measured": 3.977371628,
+      "std": 0.214907454
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.439293598,
+      "measured": 3.820713664,
+      "std": 0.542671336
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.40397351,
+      "measured": 3.812010444,
+      "std": 0.542671336
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.227373068,
+      "measured": 3.707571802,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.865342163,
+      "measured": 3.594429939,
+      "std": 0.292546273
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.984547461,
+      "measured": 3.577023499,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.631346578,
+      "measured": 3.111401218,
+      "std": 0.244922461
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.030905077,
+      "measured": 2.29329852,
+      "std": 0.473036518
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.732891832,
+      "measured": 2.232375979,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.527593819,
+      "measured": 1.858137511,
+      "std": 0.589094547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.026490066,
+      "measured": 1.510008703,
+      "std": 0.232116058
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.858719647,
+      "measured": 1.440382942,
+      "std": 0.44182091
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.878587196,
+      "measured": 1.288076588,
+      "std": 0.556678339
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.523178808,
+      "measured": 1.253263708,
+      "std": 0.228514257
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.713024283,
+      "measured": 5.46127067,
+      "std": 0.602301151
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.646799117,
+      "measured": 4.286335944,
+      "std": 0.467433717
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.485651214,
+      "measured": 2.219321149,
+      "std": 0.411005503
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.44812362,
+      "measured": 1.80156658,
+      "std": 0.589094547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.245033113,
+      "measured": 4.99129678,
+      "std": 0.342971486
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.048565121,
+      "measured": 4.295039164,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 6.701986755,
+      "measured": 6.335944299,
+      "std": 0.434217109
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.664459161,
+      "measured": 5.265448216,
+      "std": 0.19889945
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.090507726,
+      "measured": 4.751958225,
+      "std": 0.296548274
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.845474614,
+      "measured": 4.234116623,
+      "std": 0.214907454
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.344370861,
+      "measured": 4.155787641,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.905077263,
+      "measured": 3.846823325,
+      "std": 0.618709355
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.503311258,
+      "measured": 2.184508268,
+      "std": 0.411005503
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.181015453,
+      "measured": 4.612706701,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.900662252,
+      "measured": 4.495213229,
+      "std": 0.403001501
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.779249448,
+      "measured": 3.964316797,
+      "std": 0.43861931
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.29580574,
+      "measured": 4.495213229,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.353200883,
+      "measured": 5.078328982,
+      "std": 0.221710855
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.450331126,
+      "measured": 5.01740644,
+      "std": 0.221710855
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.289183223,
+      "measured": 3.476936466,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.721854305,
+      "measured": 1.997389034,
+      "std": 0.227313657
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 7.863134658,
+      "measured": 6.557876414,
+      "std": 0.447823912
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.306843267,
+      "measured": 6.409921671,
+      "std": 0.296548274
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 6.622516556,
+      "measured": 6.022628372,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.27593819,
+      "measured": 4.664926023,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.121412804,
+      "measured": 4.247171453,
+      "std": 0.221710855
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.421633554,
+      "measured": 4.042645779,
+      "std": 0.244922461
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.415011038,
+      "measured": 3.833768494,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.174392936,
+      "measured": 3.572671889,
+      "std": 0.434217109
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.21192053,
+      "measured": 3.520452567,
+      "std": 0.19889945
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.25607064,
+      "measured": 2.7154047,
+      "std": 0.356978489
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.286975717,
+      "measured": 1.83637946,
+      "std": 0.461430715
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 8.626931567,
+      "measured": 8.381201044,
+      "std": 0.464632316
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 8.657836645,
+      "measured": 8.368146214,
+      "std": 0.464632316
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 8.485651214,
+      "measured": 8.054830287,
+      "std": 0.396198099
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.105960265,
+      "measured": 3.899042646,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.737306843,
+      "measured": 2.550043516,
+      "std": 0.7991996
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.896247241,
+      "measured": 2.441253264,
+      "std": 0.208104052
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.357615894,
+      "measured": 2.536988686,
+      "std": 0.356978489
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.105960265,
+      "measured": 4.286335944,
+      "std": 0.296548274
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.099337748,
+      "measured": 2.776327241,
+      "std": 0.214907454
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.715231788,
+      "measured": 2.893820714,
+      "std": 0.282941471
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.534216336,
+      "measured": 2.798085292,
+      "std": 0.334967484
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.238410596,
+      "measured": 4.029590949,
+      "std": 0.352576288
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.476821192,
+      "measured": 2.676240209,
+      "std": 0.223711856
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.982339956,
+      "measured": 2.214969539,
+      "std": 0.473036518
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.578366446,
+      "measured": 2.402088773,
+      "std": 0.427813907
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.534216336,
+      "measured": 4.708442124,
+      "std": 0.214907454
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.086092715,
+      "measured": 3.255004352,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.050772627,
+      "measured": 5.221932115,
+      "std": 0.264932466
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.520971302,
+      "measured": 5.056570931,
+      "std": 0.221710855
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.880794702,
+      "measured": 3.707571802,
+      "std": 0.23931966
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.900662252,
+      "measured": 0.552654482,
+      "std": 0.208104052
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.777041943,
+      "measured": 3.298520453,
+      "std": 0.379789895
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.141280353,
+      "measured": 2.471714534,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.940397351,
+      "measured": 0.774586597,
+      "std": 0.434217109
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.139072848,
+      "measured": 2.824194952,
+      "std": 0.214907454
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.591611479,
+      "measured": 4.886858138,
+      "std": 0.23931966
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.805739514,
+      "measured": 4.120974761,
+      "std": 0.7991996
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.942604857,
+      "measured": 2.106179286,
+      "std": 0.232116058
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.878587196,
+      "measured": 3.916449086,
+      "std": 0.618709355
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.10816777,
+      "measured": 5.269799826,
+      "std": 0.264932466
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.607064018,
+      "measured": 5.082680592,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.227373068,
+      "measured": 3.389904265,
+      "std": 0.214907454
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.304635762,
+      "measured": 2.458659704,
+      "std": 0.223711856
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.278145695,
+      "measured": 2.432550044,
+      "std": 0.223711856
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.216335541,
+      "measured": 2.058311575,
+      "std": 0.396198099
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.114790287,
+      "measured": 4.573542211,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.690949227,
+      "measured": 5.073977372,
+      "std": 0.19889945
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.774834437,
+      "measured": 1.936466493,
+      "std": 0.227313657
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.150110375,
+      "measured": 2.550043516,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.598233996,
+      "measured": 5.44386423,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.57615894,
+      "measured": 5.422106179,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.896247241,
+      "measured": 0.739773716,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.960264901,
+      "measured": 2.145343777,
+      "std": 0.287343672
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.114790287,
+      "measured": 2.597911227,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.456953642,
+      "measured": 1.283724978,
+      "std": 0.430215108
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.538631347,
+      "measured": 3.925152306,
+      "std": 0.221710855
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.74392936,
+      "measured": 5.130548303,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.543046358,
+      "measured": 4.386422977,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.664459161,
+      "measured": 4.116623151,
+      "std": 0.7991996
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.766004415,
+      "measured": 1.510008703,
+      "std": 0.748374187
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.783664459,
+      "measured": 5.935596171,
+      "std": 0.491045523
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.662251656,
+      "measured": 4.808529156,
+      "std": 0.333366683
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.395143488,
+      "measured": 2.941688425,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.426048565,
+      "measured": 2.985204526,
+      "std": 0.23931966
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.602649007,
+      "measured": 3.746736292,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.74392936,
+      "measured": 3.598781549,
+      "std": 0.19889945
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.280353201,
+      "measured": 1.422976501,
+      "std": 0.264932466
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.922737307,
+      "measured": 2.663185379,
+      "std": 0.276938469
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.306843267,
+      "measured": 5.165361184,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.428256071,
+      "measured": 4.569190601,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.854304636,
+      "measured": 1.679721497,
+      "std": 0.260530265
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.706401766,
+      "measured": 3.011314186,
+      "std": 0.223711856
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.350993377,
+      "measured": 1.187989556,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.637969095,
+      "measured": 1.936466493,
+      "std": 0.232116058
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.209713024,
+      "measured": 1.514360313,
+      "std": 0.258129065
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 7.721854305,
+      "measured": 7.584856397,
+      "std": 0.387393697
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.971302428,
+      "measured": 5.352480418,
+      "std": 0.260530265
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.593818985,
+      "measured": 1.457789382,
+      "std": 0.223711856
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.492273731,
+      "measured": 1.631853786,
+      "std": 0.473036518
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.165562914,
+      "measured": 1.514360313,
+      "std": 0.258129065
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.445916115,
+      "measured": 4.007832898,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.366445916,
+      "measured": 2.228024369,
+      "std": 0.214907454
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.154525386,
+      "measured": 4.421235857,
+      "std": 0.524262131
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.116997792,
+      "measured": 0.979112272,
+      "std": 0.456628314
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.854304636,
+      "measured": 2.315056571,
+      "std": 0.587093547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.611479029,
+      "measured": 1.740644038,
+      "std": 0.434217109
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.918322296,
+      "measured": 1.048738033,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.479028698,
+      "measured": 5.348128808,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.710816777,
+      "measured": 2.393385553,
+      "std": 0.287343672
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.860927152,
+      "measured": 0.987815492,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.002207506,
+      "measured": 4.873803307,
+      "std": 0.244922461
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.942604857,
+      "measured": 1.475195822,
+      "std": 0.232116058
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.964679912,
+      "measured": 4.138381201,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.867549669,
+      "measured": 2.25413403,
+      "std": 0.587093547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.768211921,
+      "measured": 0.644038294,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.918322296,
+      "measured": 1.118363795,
+      "std": 0.232116058
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.315673289,
+      "measured": 3.746736292,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.770419426,
+      "measured": 1.649260226,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.132450331,
+      "measured": 2.389033943,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.375275938,
+      "measured": 4.643167972,
+      "std": 0.657128564
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.821192053,
+      "measured": 0.996518712,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.417218543,
+      "measured": 3.533507398,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.011037528,
+      "measured": 2.893820714,
+      "std": 0.345372686
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.812362031,
+      "measured": 3.16797215,
+      "std": 0.251325663
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.944812362,
+      "measured": 2.771975631,
+      "std": 0.573486743
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.426048565,
+      "measured": 3.65100087,
+      "std": 0.251325663
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.298013245,
+      "measured": 3.141862489,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.962472406,
+      "measured": 3.328981723,
+      "std": 0.451825913
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.794701987,
+      "measured": 3.072236728,
+      "std": 0.292546273
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.483443709,
+      "measured": 3.698868581,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.781456954,
+      "measured": 3.124456049,
+      "std": 0.292546273
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.432671082,
+      "measured": 2.898172324,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.200883002,
+      "measured": 1.096605744,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.373068433,
+      "measured": 1.496953873,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.355408389,
+      "measured": 3.907745866,
+      "std": 0.618709355
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.889624724,
+      "measured": 1.993037424,
+      "std": 0.342971486
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.796909492,
+      "measured": 3.485639687,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.410596026,
+      "measured": 2.084421236,
+      "std": 0.644722361
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.459161148,
+      "measured": 4.264577894,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.496688742,
+      "measured": 3.598781549,
+      "std": 0.214907454
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.397350993,
+      "measured": 2.845953003,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.860927152,
+      "measured": 2.954743255,
+      "std": 0.32016008
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.584988962,
+      "measured": 4.051348999,
+      "std": 0.214907454
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.942604857,
+      "measured": 4.033942559,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.816777042,
+      "measured": 2.72410792,
+      "std": 0.411005503
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.591611479,
+      "measured": 4.286335944,
+      "std": 0.392196098
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.346578366,
+      "measured": 3.594429939,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.490066225,
+      "measured": 4.186248912,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.028697572,
+      "measured": 1.131418625,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.6401766,
+      "measured": 0.726718886,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.618101545,
+      "measured": 0.709312446,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.673289183,
+      "measured": 1.845082681,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.540838852,
+      "measured": 4.129677981,
+      "std": 0.333366683
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.028697572,
+      "measured": 1.187989556,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.324503311,
+      "measured": 3.037423847,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.324503311,
+      "measured": 3.006962576,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.911699779,
+      "measured": 4.08616188,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.858719647,
+      "measured": 3.577023499,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.145695364,
+      "measured": 2.223672759,
+      "std": 0.221710855
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.825607064,
+      "measured": 0.90078329,
+      "std": 0.203701851
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.342163355,
+      "measured": 3.659704091,
+      "std": 0.562681341
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.441501104,
+      "measured": 2.367275892,
+      "std": 0.7991996
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.331125828,
+      "measured": 2.088772846,
+      "std": 0.387393697
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 5.355408389,
+      "measured": 5.056570931,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.918322296,
+      "measured": 4.98259356,
+      "std": 0.244922461
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.604856512,
+      "measured": 4.53872933,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.582781457,
+      "measured": 4.516971279,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.975717439,
+      "measured": 3.041775457,
+      "std": 0.345372686
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.092715232,
+      "measured": 4.025239339,
+      "std": 0.313756878
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.938189845,
+      "measured": 3.877284595,
+      "std": 0.43861931
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.033112583,
+      "measured": 3.093994778,
+      "std": 0.445022511
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 4.317880795,
+      "measured": 3.912097476,
+      "std": 0.348174087
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 7.624724062,
+      "measured": 7.676240209,
+      "std": 0.387393697
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.912970359,
+      "measured": 3.093079343,
+      "std": 0.356978489
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.033917131,
+      "measured": 0.757291661,
+      "std": 0.434217109
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.021852083,
+      "measured": 0.722788545,
+      "std": 0.434217109
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.874790538,
+      "measured": 2.069875113,
+      "std": 0.232116058
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.107548127,
+      "measured": 2.558088199,
+      "std": 0.456628314
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.509142421,
+      "measured": 2.298035208,
+      "std": 0.411005503
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.366361016,
+      "measured": 3.862362231,
+      "std": 0.618709355
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.831048671,
+      "measured": 1.376047808,
+      "std": 0.556678339
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.935064659,
+      "measured": 2.23720937,
+      "std": 0.473036518
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.694609155,
+      "measured": 3.337871288,
+      "std": 0.379789895
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.422412732,
+      "measured": 1.882233254,
+      "std": 0.589094547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.789799374,
+      "measured": 1.089989874,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.096631804,
+      "measured": 1.577383382,
+      "std": 0.258129065
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.954893941,
+      "measured": 0.696784121,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.587361385,
+      "measured": 2.138519628,
+      "std": 0.411005503
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.227190927,
+      "measured": 2.518702177,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.147995511,
+      "measured": 0.800339187,
+      "std": 0.434217109
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.928440375,
+      "measured": 3.788278439,
+      "std": 0.43861931
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.104642482,
+      "measured": 2.619602123,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.830604728,
+      "measured": 3.197944522,
+      "std": 0.251325663
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.15812878,
+      "measured": 3.779410485,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.109029284,
+      "measured": 2.548638604,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.34936005,
+      "measured": 0.952949173,
+      "std": 0.264932466
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.818913293,
+      "measured": 2.502727347,
+      "std": 0.7991996
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.864562231,
+      "measured": 0.628374631,
+      "std": 0.208104052
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.712029805,
+      "measured": 3.37045444,
+      "std": 0.379789895
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.887485494,
+      "measured": 1.208652018,
+      "std": 0.556678339
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.274528387,
+      "measured": 1.987193555,
+      "std": 0.396198099
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.305163448,
+      "measured": 3.061972025,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.97584959,
+      "measured": 2.398050324,
+      "std": 0.208104052
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.930830755,
+      "measured": 1.199451712,
+      "std": 0.232116058
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.805192598,
+      "measured": 1.063451082,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.059861075,
+      "measured": 1.39995122,
+      "std": 0.208104052
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.114185031,
+      "measured": 1.42118671,
+      "std": 0.208104052
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.248846832,
+      "measured": 2.863884105,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.774430366,
+      "measured": 2.981023509,
+      "std": 0.223711856
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.693473171,
+      "measured": 3.339039273,
+      "std": 0.379789895
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.967221367,
+      "measured": 0.701038898,
+      "std": 0.434217109
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.483545811,
+      "measured": 1.944439121,
+      "std": 0.589094547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.551001662,
+      "measured": 3.051766294,
+      "std": 0.23931966
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.241582491,
+      "measured": 2.519550882,
+      "std": 0.223711856
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.926165371,
+      "measured": 3.795071316,
+      "std": 0.43861931
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.508990013,
+      "measured": 3.771850422,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.208806613,
+      "measured": 0.972565385,
+      "std": 0.264932466
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.643795311,
+      "measured": 3.080885513,
+      "std": 0.244922461
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.388897393,
+      "measured": 2.956313278,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.029481008,
+      "measured": 1.215604427,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.404622329,
+      "measured": 3.747518519,
+      "std": 0.542671336
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.445620677,
+      "measured": 1.788549529,
+      "std": 0.589094547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.134288882,
+      "measured": 3.412573769,
+      "std": 0.214907454
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.397831989,
+      "measured": 3.598999236,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.442613999,
+      "measured": 1.15370117,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.540168266,
+      "measured": 3.030755433,
+      "std": 0.23931966
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.518496689,
+      "measured": 3.009145742,
+      "std": 0.23931966
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.723675816,
+      "measured": 3.13820648,
+      "std": 0.292546273
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.807976313,
+      "measured": 3.525861763,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.33085536,
+      "measured": 3.659910519,
+      "std": 0.562681341
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.851253269,
+      "measured": 1.365323899,
+      "std": 0.556678339
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.984089918,
+      "measured": 2.590439002,
+      "std": 0.456628314
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.948598821,
+      "measured": 2.241528,
+      "std": 0.473036518
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.349971564,
+      "measured": 0.966211123,
+      "std": 0.264932466
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.592190085,
+      "measured": 1.183275343,
+      "std": 0.228514257
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.995953876,
+      "measured": 3.275876604,
+      "std": 0.451825913
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.833363557,
+      "measured": 1.443913983,
+      "std": 0.44182091
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.385184119,
+      "measured": 3.701323469,
+      "std": 0.562681341
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.458850785,
+      "measured": 2.910062293,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.290006429,
+      "measured": 2.537503798,
+      "std": 0.356978489
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.119982198,
+      "measured": 2.576085365,
+      "std": 0.456628314
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.658214017,
+      "measured": 2.347009315,
+      "std": 0.287343672
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.648513146,
+      "measured": 2.112457366,
+      "std": 0.333366683
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.819782818,
+      "measured": 2.209987059,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.893271657,
+      "measured": 3.613124839,
+      "std": 0.292546273
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.86882923,
+      "measured": 0.989492128,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.216653336,
+      "measured": 2.76271701,
+      "std": 0.214907454
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.120392411,
+      "measured": 1.598578384,
+      "std": 0.258129065
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.396101226,
+      "measured": 2.939036053,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.163567775,
+      "measured": 3.452346292,
+      "std": 0.214907454
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.881171878,
+      "measured": 3.382084201,
+      "std": 0.451825913
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.795824267,
+      "measured": 3.662563955,
+      "std": 0.292546273
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.055092057,
+      "measured": 3.025086838,
+      "std": 0.445022511
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.652701592,
+      "measured": 1.941635106,
+      "std": 0.232116058
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.066003765,
+      "measured": 2.462714369,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.955924946,
+      "measured": 2.307433157,
+      "std": 0.473036518
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.906226463,
+      "measured": 1.215348545,
+      "std": 0.556678339
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.428091428,
+      "measured": 2.064753092,
+      "std": 0.644722361
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.780654244,
+      "measured": 2.352328651,
+      "std": 0.287343672
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.110604304,
+      "measured": 1.480227573,
+      "std": 0.232116058
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.876064254,
+      "measured": 1.128587727,
+      "std": 0.232116058
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.197684986,
+      "measured": 2.796074493,
+      "std": 0.356978489
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.721680509,
+      "measured": 3.195474509,
+      "std": 0.292546273
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.859377735,
+      "measured": 1.197259773,
+      "std": 0.556678339
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.795562554,
+      "measured": 3.388037615,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.153900822,
+      "measured": 3.740796766,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.367059707,
+      "measured": 2.891791367,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.069119199,
+      "measured": 2.582888085,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.575810274,
+      "measured": 1.824898637,
+      "std": 0.589094547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.617571116,
+      "measured": 3.292748123,
+      "std": 0.582691346
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.509051654,
+      "measured": 2.930275591,
+      "std": 0.23931966
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.91573824,
+      "measured": 3.61823018,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.977580433,
+      "measured": 2.703733632,
+      "std": 0.276938469
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.166509867,
+      "measured": 2.754749968,
+      "std": 0.356978489
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.374744522,
+      "measured": 2.956786622,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.719851646,
+      "measured": 3.134137826,
+      "std": 0.292546273
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.00980303,
+      "measured": 1.411321672,
+      "std": 0.232116058
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.621994546,
+      "measured": 3.063871485,
+      "std": 0.244922461
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.766455175,
+      "measured": 2.184928683,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.684642765,
+      "measured": 3.98538579,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.069211962,
+      "measured": 2.575589558,
+      "std": 0.456628314
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.54591689,
+      "measured": 3.246537231,
+      "std": 0.582691346
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.88316823,
+      "measured": 3.38478978,
+      "std": 0.451825913
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.237102314,
+      "measured": 1.507066958,
+      "std": 0.258129065
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.446049919,
+      "measured": 2.763745353,
+      "std": 0.223711856
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.587750895,
+      "measured": 1.830682113,
+      "std": 0.589094547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.529459814,
+      "measured": 1.289440385,
+      "std": 0.228514257
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.060192102,
+      "measured": 3.306862573,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.980626793,
+      "measured": 2.694539339,
+      "std": 0.276938469
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.107163721,
+      "measured": 3.632777822,
+      "std": 0.434217109
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.451315115,
+      "measured": 2.85922655,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.222950967,
+      "measured": 3.759977084,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.489029933,
+      "measured": 1.937769694,
+      "std": 0.589094547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.24986654,
+      "measured": 3.655088861,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.269569902,
+      "measured": 1.708105398,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.252171294,
+      "measured": 2.520377899,
+      "std": 0.223711856
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.264100279,
+      "measured": 3.704835669,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.863596567,
+      "measured": 0.663694496,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.35113571,
+      "measured": 0.938648039,
+      "std": 0.264932466
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.431713753,
+      "measured": 1.132475168,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.914112294,
+      "measured": 3.502594516,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.371067829,
+      "measured": 3.078203256,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.324581517,
+      "measured": 3.864813067,
+      "std": 0.618709355
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.68064813,
+      "measured": 1.480943889,
+      "std": 0.223711856
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.992503158,
+      "measured": 3.17097507,
+      "std": 0.356978489
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.578004414,
+      "measured": 2.16435524,
+      "std": 0.411005503
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.337460173,
+      "measured": 3.588775297,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.426637335,
+      "measured": 3.649398117,
+      "std": 0.251325663
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.717238715,
+      "measured": 3.19990139,
+      "std": 0.292546273
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.510009195,
+      "measured": 2.874603216,
+      "std": 0.334967484
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.145593739,
+      "measured": 3.750044895,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.212365437,
+      "measured": 3.484892907,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.724946414,
+      "measured": 3.368141095,
+      "std": 0.379789895
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.085837356,
+      "measured": 1.441467325,
+      "std": 0.232116058
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.864642872,
+      "measured": 2.662787893,
+      "std": 0.276938469
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.120726537,
+      "measured": 2.479054218,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.814985507,
+      "measured": 3.670837202,
+      "std": 0.292546273
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.161867816,
+      "measured": 1.800236079,
+      "std": 0.228514257
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.573035118,
+      "measured": 2.194008793,
+      "std": 0.411005503
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.397679258,
+      "measured": 3.742674281,
+      "std": 0.542671336
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.147561781,
+      "measured": 2.744071535,
+      "std": 0.214907454
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.352980283,
+      "measured": 1.773969492,
+      "std": 0.461430715
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.577044051,
+      "measured": 3.266573423,
+      "std": 0.582691346
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.966515565,
+      "measured": 2.304581833,
+      "std": 0.473036518
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.514072409,
+      "measured": 3.785504216,
+      "std": 0.542671336
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.134096134,
+      "measured": 2.321474089,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.426882782,
+      "measured": 1.132413542,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.71565281,
+      "measured": 2.141915411,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.785687915,
+      "measured": 2.295087706,
+      "std": 0.587093547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.250156053,
+      "measured": 3.806331357,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.3518505,
+      "measured": 1.591968139,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.987561058,
+      "measured": 0.578938979,
+      "std": 0.208104052
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.216647095,
+      "measured": 2.506825359,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.235278167,
+      "measured": 3.804954783,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.655807631,
+      "measured": 1.384936293,
+      "std": 0.223711856
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.202333107,
+      "measured": 1.848946886,
+      "std": 0.461430715
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.658188967,
+      "measured": 1.942090649,
+      "std": 0.232116058
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.544510399,
+      "measured": 3.043266208,
+      "std": 0.23931966
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.411156312,
+      "measured": 2.832041103,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.381922107,
+      "measured": 3.857199827,
+      "std": 0.542671336
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.797519685,
+      "measured": 2.178566468,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.955403084,
+      "measured": 3.124728121,
+      "std": 0.356978489
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.947283094,
+      "measured": 1.66665096,
+      "std": 0.260530265
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.982452202,
+      "measured": 0.702421558,
+      "std": 0.434217109
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.503552814,
+      "measured": 2.073093115,
+      "std": 0.644722361
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.201724146,
+      "measured": 1.851534144,
+      "std": 0.461430715
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.972567551,
+      "measured": 0.695367595,
+      "std": 0.434217109
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.624071951,
+      "measured": 3.301154839,
+      "std": 0.582691346
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.921375492,
+      "measured": 3.780024846,
+      "std": 0.23931966
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.132444051,
+      "measured": 1.412780621,
+      "std": 0.208104052
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.048567186,
+      "measured": 2.811724552,
+      "std": 0.214907454
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.887874418,
+      "measured": 3.393394738,
+      "std": 0.451825913
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.610399106,
+      "measured": 3.267244155,
+      "std": 0.582691346
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.135339016,
+      "measured": 0.785672409,
+      "std": 0.434217109
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.827903696,
+      "measured": 1.081601708,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.805716149,
+      "measured": 2.523622682,
+      "std": 0.7991996
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.096511865,
+      "measured": 2.556064504,
+      "std": 0.456628314
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.121035325,
+      "measured": 2.642523157,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.822143434,
+      "measured": 2.406583794,
+      "std": 0.587093547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.397810989,
+      "measured": 2.785212751,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.337001664,
+      "measured": 1.805228831,
+      "std": 0.256128064
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.613059747,
+      "measured": 0.820352054,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.377083822,
+      "measured": 2.936270828,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.931410362,
+      "measured": 1.381938917,
+      "std": 0.44182091
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.129238209,
+      "measured": 2.587749216,
+      "std": 0.456628314
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.197107389,
+      "measured": 0.925693247,
+      "std": 0.264932466
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.142068098,
+      "measured": 2.272132923,
+      "std": 0.221710855
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.913421257,
+      "measured": 3.628240341,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.00155939,
+      "measured": 2.374330241,
+      "std": 0.473036518
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.38345642,
+      "measured": 1.866618125,
+      "std": 0.589094547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.493699014,
+      "measured": 3.966773355,
+      "std": 0.387393697
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.35122563,
+      "measured": 0.943764681,
+      "std": 0.264932466
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.044130105,
+      "measured": 2.487112895,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.984314628,
+      "measured": 0.692941835,
+      "std": 0.434217109
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.85496836,
+      "measured": 2.32599148,
+      "std": 0.587093547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.491096156,
+      "measured": 3.960340965,
+      "std": 0.387393697
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.773111072,
+      "measured": 2.319694697,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.427290559,
+      "measured": 1.692489758,
+      "std": 0.256128064
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.78875875,
+      "measured": 2.293821855,
+      "std": 0.587093547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.8632741,
+      "measured": 1.494494589,
+      "std": 0.44182091
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.331616541,
+      "measured": 1.769628754,
+      "std": 0.256128064
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.299621034,
+      "measured": 1.099839333,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.723573111,
+      "measured": 3.196876286,
+      "std": 0.292546273
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.766885913,
+      "measured": 3.249725896,
+      "std": 0.379789895
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.098932754,
+      "measured": 2.555852353,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.092178393,
+      "measured": 2.471482075,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.99621844,
+      "measured": 2.606582397,
+      "std": 0.456628314
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.353935917,
+      "measured": 1.779888598,
+      "std": 0.256128064
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.679983943,
+      "measured": 1.411907469,
+      "std": 0.223711856
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.174138561,
+      "measured": 2.745675364,
+      "std": 0.356978489
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.945305263,
+      "measured": 3.13290252,
+      "std": 0.356978489
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.850717718,
+      "measured": 1.072407754,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.671851872,
+      "measured": 3.098024791,
+      "std": 0.244922461
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.329766358,
+      "measured": 1.584281601,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.329173956,
+      "measured": 3.657124732,
+      "std": 0.562681341
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.086729162,
+      "measured": 1.413208799,
+      "std": 0.208104052
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.508123291,
+      "measured": 3.095589347,
+      "std": 0.23931966
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.758273356,
+      "measured": 3.248383184,
+      "std": 0.379789895
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.574197373,
+      "measured": 3.274681409,
+      "std": 0.582691346
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.105517751,
+      "measured": 2.312231345,
+      "std": 0.473036518
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.439441157,
+      "measured": 2.764033307,
+      "std": 0.223711856
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.124191803,
+      "measured": 2.319487139,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.242628425,
+      "measured": 3.656785696,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.199876882,
+      "measured": 2.775577163,
+      "std": 0.214907454
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.325096537,
+      "measured": 3.564534701,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.488560808,
+      "measured": 2.879322281,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.063579626,
+      "measured": 2.63692393,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.733527051,
+      "measured": 3.210528681,
+      "std": 0.251325663
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.991006174,
+      "measured": 3.798016366,
+      "std": 0.43861931
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.793207156,
+      "measured": 2.350932637,
+      "std": 0.287343672
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.854891423,
+      "measured": 3.430433308,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.825086599,
+      "measured": 2.068256393,
+      "std": 0.342971486
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.922204674,
+      "measured": 2.203970391,
+      "std": 0.473036518
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.899071975,
+      "measured": 2.19761174,
+      "std": 0.587093547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.695454435,
+      "measured": 2.166326812,
+      "std": 0.333366683
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.628742617,
+      "measured": 3.307067746,
+      "std": 0.582691346
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.743554072,
+      "measured": 3.224249292,
+      "std": 0.379789895
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.109216954,
+      "measured": 2.566428588,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.851225399,
+      "measured": 0.595519168,
+      "std": 0.208104052
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.254807121,
+      "measured": 2.878248461,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.323818616,
+      "measured": 3.047579568,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.835450262,
+      "measured": 1.081657295,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.810258988,
+      "measured": 2.265795904,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.166802021,
+      "measured": 2.731005401,
+      "std": 0.356978489
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.652986477,
+      "measured": 2.957339793,
+      "std": 0.223711856
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.322841317,
+      "measured": 2.906072954,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.694238149,
+      "measured": 3.99003499,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.686846772,
+      "measured": 3.139903551,
+      "std": 0.244922461
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.049714302,
+      "measured": 2.664517803,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.724577567,
+      "measured": 2.168959958,
+      "std": 0.333366683
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.417792858,
+      "measured": 2.049579795,
+      "std": 0.644722361
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.430788117,
+      "measured": 2.794048108,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.725217019,
+      "measured": 3.206737157,
+      "std": 0.251325663
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.463387515,
+      "measured": 1.911819522,
+      "std": 0.589094547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.869916648,
+      "measured": 1.651314434,
+      "std": 0.260530265
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.873430958,
+      "measured": 2.669252276,
+      "std": 0.276938469
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.944580744,
+      "measured": 2.231856953,
+      "std": 0.473036518
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.603516999,
+      "measured": 1.201650891,
+      "std": 0.228514257
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.297279931,
+      "measured": 1.561297125,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.016278365,
+      "measured": 0.710570617,
+      "std": 0.434217109
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.627937284,
+      "measured": 2.914448068,
+      "std": 0.282941471
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.828909721,
+      "measured": 2.41175221,
+      "std": 0.587093547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.154355056,
+      "measured": 3.775405512,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.980444608,
+      "measured": 2.6934523,
+      "std": 0.276938469
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.244983399,
+      "measured": 3.659704816,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.858047738,
+      "measured": 2.081914516,
+      "std": 0.232116058
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.79615875,
+      "measured": 2.394800421,
+      "std": 0.587093547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.385952084,
+      "measured": 3.718864674,
+      "std": 0.562681341
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.862449194,
+      "measured": 1.499785157,
+      "std": 0.44182091
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.325121348,
+      "measured": 3.048074882,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.861869936,
+      "measured": 1.1992804,
+      "std": 0.556678339
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.348013023,
+      "measured": 3.67433403,
+      "std": 0.562681341
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.866910909,
+      "measured": 1.380094391,
+      "std": 0.556678339
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.226168194,
+      "measured": 2.799014734,
+      "std": 0.356978489
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.710107704,
+      "measured": 2.091899054,
+      "std": 0.333366683
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.813307795,
+      "measured": 2.519025976,
+      "std": 0.7991996
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.771851151,
+      "measured": 3.617801594,
+      "std": 0.292546273
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.596057375,
+      "measured": 1.212884007,
+      "std": 0.228514257
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.768938329,
+      "measured": 0.982174503,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.89358519,
+      "measured": 1.143205141,
+      "std": 0.232116058
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.105935684,
+      "measured": 1.410564756,
+      "std": 0.208104052
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.926520591,
+      "measured": 1.612385557,
+      "std": 0.260530265
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.615784667,
+      "measured": 0.823320718,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.550638987,
+      "measured": 1.249872249,
+      "std": 0.228514257
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.830485911,
+      "measured": 1.082259478,
+      "std": 0.20050025
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.409143203,
+      "measured": 1.889180967,
+      "std": 0.589094547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.109818524,
+      "measured": 2.626659613,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.584887081,
+      "measured": 2.143933712,
+      "std": 0.411005503
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.261897282,
+      "measured": 3.702655656,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.207702057,
+      "measured": 0.960731279,
+      "std": 0.264932466
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.939000993,
+      "measured": 1.205422428,
+      "std": 0.232116058
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.134039137,
+      "measured": 1.608409284,
+      "std": 0.258129065
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.377866192,
+      "measured": 2.983253192,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.112464096,
+      "measured": 1.460871057,
+      "std": 0.232116058
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.083563538,
+      "measured": 3.609339025,
+      "std": 0.434217109
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.505487774,
+      "measured": 3.099205217,
+      "std": 0.23931966
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.336912285,
+      "measured": 2.824359131,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.608317545,
+      "measured": 1.201918528,
+      "std": 0.228514257
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.992811181,
+      "measured": 2.614680214,
+      "std": 0.456628314
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.290204617,
+      "measured": 2.587812153,
+      "std": 0.356978489
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.844940268,
+      "measured": 1.450279091,
+      "std": 0.44182091
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.257973492,
+      "measured": 3.626989864,
+      "std": 0.211305653
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.153733568,
+      "measured": 1.608559526,
+      "std": 0.258129065
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.712905524,
+      "measured": 3.083457037,
+      "std": 0.223711856
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.570640029,
+      "measured": 1.830718012,
+      "std": 0.589094547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.417558755,
+      "measured": 3.045775128,
+      "std": 0.23931966
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.82525674,
+      "measured": 3.188988729,
+      "std": 0.251325663
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 1.940102851,
+      "measured": 2.279112075,
+      "std": 0.587093547
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.717536453,
+      "measured": 3.129453917,
+      "std": 0.292546273
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 0.590222521,
+      "measured": 0.807337771,
+      "std": 0.195297649
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.359162925,
+      "measured": 3.077905186,
+      "std": 0.002401201
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 3.9106944,
+      "measured": 3.788238569,
+      "std": 0.23931966
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.413489161,
+      "measured": 2.090591114,
+      "std": 0.644722361
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.414805371,
+      "measured": 2.050347403,
+      "std": 0.644722361
+    },
+    {
+      "target": "tensile_strength_mpa",
+      "predicted": 2.015785839,
+      "measured": 1.422330037,
+      "std": 0.232116058
+    }
+  ]
+}

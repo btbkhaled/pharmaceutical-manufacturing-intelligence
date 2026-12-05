@@ -2,21 +2,23 @@
 
 **Signature Project 03 — Pharmaceutical Manufacturing & Tableting**
 
+[![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs)](https://nextjs.org)
+[![Vercel](https://img.shields.io/badge/Vercel-deployed-000000?logo=vercel)](https://vercel.com)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org)
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.68-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io)
 [![XGBoost](https://img.shields.io/badge/XGBoost-3.4-189FDD?logo=xgboost&logoColor=white)](https://xgboost.readthedocs.io)
-[![Optuna](https://img.shields.io/badge/Optuna-4.9-4B8BBE)](https://optuna.org)
 [![Research use only](https://img.shields.io/badge/research_use_only-not_GMP-b45309)](#limitations)
 
 > **Status:** V1 complete · research use only  
 > **Case study:** direct compression of a virtual 25% paracetamol immediate-release tablet  
 > **Data budget:** 1.47 GB downloaded, 1.9 GB hard cap  
-> **Live demo:** local `streamlit run app/Home.py` (deployment link to be added after publication)
+> **Live dashboard:** <https://pharmaceutical-manufacturing-intell.vercel.app>  
+> **Repository:** `pharmaceutical-manufacturing-intelligence`
 
-An end-to-end, inspectable digital twin for direct-compression tablet quality. The platform links
-formulation properties, compression-process parameters and five critical quality attributes in one
-chain: public experimental calibration → data-driven quality models → multi-objective optimisation →
-out-of-specification risk. It is explicitly **not** a GMP-validated system.
+A modern, responsive Next.js dashboard for a calibrated direct-compression digital twin. The
+platform links formulation properties, compression-process parameters and five critical quality
+attributes in one inspectable chain: public experimental calibration → data-driven quality models →
+multi-objective optimisation → out-of-specification risk. It is explicitly **not** a GMP-validated
+system.
 
 ---
 
@@ -29,7 +31,9 @@ out-of-specification risk. It is explicitly **not** a GMP-validated system.
 - A **multi-objective optimisation** of a virtual immediate-release tablet with a Pareto front and
   robustness analysis.
 - A **risk explorer** for low force, high force, high lubricant, high speed and other failure modes.
-- A **teaching-grade Streamlit application** with provenance badges and explicit limitations.
+- A **beautiful, responsive dashboard** with live in-browser simulation, provenance badges,
+  conformal intervals, ROC curves, real process trajectories, SHAP, partial dependence and Sobol
+  sensitivity.
 
 ## What this is not
 
@@ -46,8 +50,9 @@ out-of-specification risk. It is explicitly **not** a GMP-validated system.
 | Evidence | Result | Interpretation |
 |---|---:|---|
 | Production tensile strength (Lek, forward-in-time holdout) | **R² 0.76**, MAE 0.10 MPa | Strong process signal; useful for understanding, not release |
+| Production tensile conformal interval | **96.7% coverage**, mean width 0.48 MPa | Conservative 90% interval; one temporal holdout |
 | Production dissolution (Lek) | MAE **2.44%** vs 2.71% baseline | Slight screening improvement; R² unstable |
-| Production weight RSD (Lek) | **R² 0.11**, MAE 0.30% | Modest; useful only as a weak signal |
+| Production weight RSD (Lek) | **R² 0.11**, MAE 0.30% | Modest; weak signal only |
 | FDT disintegration (group CV by API) | **R² 0.18**, MAE 24.8 s vs 28.2 s baseline | Modest but real formulation signal |
 | FDT hardness | **No model beats the mean baseline** | Negative result: cross-study units dominate |
 | FDT friability | **No model beats the mean baseline** | Negative result |
@@ -55,11 +60,33 @@ out-of-specification risk. It is explicitly **not** a GMP-validated system.
 | Zenodo tensile (LOFO) | **R² 0.53**, MAE 0.77 MPa | Moderate; mixture-rule uncertainty is real |
 | Riga external tensile ranking | **Spearman 0.87** | Ranking transfers |
 | Riga external tensile absolute | **MAE 5.9 MPa** | Absolute scale does **not** transfer |
+| Proxy low-tensile classifier | AUROC **0.71** | Exploratory proxy; not a real OOS event |
+| Proxy high-RSD classifier | AUROC **0.83** | Exploratory proxy; not a real OOS event |
 | Optimisation | 4,000 trials, 2,544 Pareto points, 10 feasible | In-silico hypotheses only |
-| OOS risk | High-MgSt, low-force and high-force scenarios rank highest | Physically plausible, unvalidated against real OOS |
+| OOS risk | High-MgSt, low-force and high-force scenarios rank highest | Physically plausible, unvalidated |
 
 The negative results are part of the deliverable. They define the applicability domain and the
 experiments needed next.
+
+---
+
+## Presentation of the tool
+
+<p align="center">
+  <img src="marketing/dashboard/01-overview.png" alt="Pharmaceutical Manufacturing Intelligence overview" width="100%" />
+</p>
+
+| Formulation studio | Compression lab |
+|:---:|:---:|
+| <img src="marketing/dashboard/03-formulation.png" alt="Formulation studio" width="100%" /> | <img src="marketing/dashboard/04-compression.png" alt="Compression lab" width="100%" /> |
+| **Live in-browser simulation** — composition, CQAs, 90% band and batch-record export. | **Real density–pressure curves** — Heckel fits, force sweep and production fingerprints. |
+
+| Quality models | Explainability |
+|:---:|:---:|
+| <img src="marketing/dashboard/05-models.png" alt="Quality models" width="100%" /> | <img src="marketing/dashboard/06-explainability.png" alt="Explainability" width="100%" /> |
+| **Production and FDT models** — baselines, conformal intervals and ROC curves. | **SHAP, PDP and Sobol** — attribution with mechanistic sanity checks. |
+
+**→ [Open the full marketing gallery](marketing/README.md)**
 
 ---
 
@@ -83,26 +110,6 @@ The tablet has **not been manufactured**. All virtual predictions are explorator
 
 ---
 
-## Presentation of the tool
-
-<p align="center">
-  <img src="marketing/assets/social-card.png" alt="Pharmaceutical Manufacturing Intelligence — from powder to tablet" width="100%" />
-</p>
-
-| Formulation explorer | Compression simulator |
-|:---:|:---:|
-| <img src="marketing/screenshots/03-formulation-explorer.png" alt="Formulation explorer" width="100%" /> | <img src="marketing/screenshots/04-compression-simulator.png" alt="Compression simulator" width="100%" /> |
-| **Live mechanistic sandbox** — composition, CQA profile and 90% Monte Carlo band. | **Density–pressure curves** — public experiments, mixture rule and force sweep. |
-
-| Quality prediction | Optimisation |
-|:---:|:---:|
-| <img src="marketing/screenshots/05-quality-prediction.png" alt="Quality prediction" width="100%" /> | <img src="marketing/screenshots/07-optimization.png" alt="Optimisation" width="100%" /> |
-| **Real-data models** — Lek and FDT, baselines, bootstrap CIs and SHAP. | **Pareto landscape** — 4,000 NSGA-II trials, robust candidates. |
-
-**→ [Open the full marketing gallery](marketing/README.md)**
-
----
-
 ## Data sources
 
 | Dataset | Role | Rows / scope | Licence | Redistribution |
@@ -121,15 +128,15 @@ excluding raw blends, crushing archives and tomography. See `docs/data_licenses.
 
 ## Dashboard
 
-Nine pages:
+Nine routes:
 
 1. **Overview** — question, evidence pyramid, headline results.
-2. **Data provenance** — five sources, licences, budget, real/simulated separation.
-3. **Formulation explorer** — live simulator, composition, CQA profile, force response.
-4. **Compression simulator** — density–pressure curves, calibration metrics, force sweep.
-5. **Quality prediction** — Lek and FDT models, baselines, bootstrap CIs, SHAP.
-6. **Explainability** — SHAP, mechanistic sign checks, tornado sensitivity.
-7. **Optimisation** — Pareto landscape, recommended candidates, robustness, re-ranking.
+2. **Data provenance** — five sources, licences, budget, missingness, real/simulated separation.
+3. **Formulation studio** — live in-browser simulator, composition, CQA profile, force response.
+4. **Compression lab** — density–pressure curves, Heckel fits, force sweep, real process fingerprints.
+5. **Quality models** — Lek and FDT models, baselines, conformal intervals, ROC curves, published benchmark.
+6. **Explainability** — SHAP, partial dependence, Sobol sensitivity, mechanistic sign checks.
+7. **Optimization** — Pareto landscape, re-ranking, robust candidates, parallel coordinates.
 8. **OOS & risk** — scenario ranking, probability heatmap, distributions.
 9. **Methods & limits** — equations, validation roadmap, regulatory crosswalk, limitations.
 
@@ -139,20 +146,25 @@ Every chart carries a provenance badge: `REAL`, `LITERATURE`, `BENCHMARK` or `SI
 
 ## Quick start
 
+### Research pipeline
+
 ```bash
 uv sync --extra dev
-uv run python scripts/prepare_data.py
-uv run python -m pharma_intel.calibration
-uv run python -m pharma_intel.models
-uv run python -m pharma_intel.validation
-uv run python -m pharma_intel.optimization
-uv run python -m pharma_intel.oos
-uv run python -m pharma_intel.export_dashboard
-uv run streamlit run app/Home.py
+make all
 ```
 
-The processed artifacts are small. Raw downloads stay in `data/raw/` (gitignored). If the raw
-archives are absent, `scripts/download_data.py` documents the exact URLs and the 1.9 GB cap.
+This regenerates processed tables, calibration, models, validation, optimisation, OOS scenarios,
+enrichment artifacts and the dashboard JSON.
+
+### Dashboard
+
+```bash
+cd dashboard
+pnpm install
+pnpm dev
+```
+
+Open <http://localhost:3000>. The production build is `pnpm build`.
 
 ### Quality checks
 
@@ -160,6 +172,7 @@ archives are absent, `scripts/download_data.py` documents the exact URLs and the
 uv run ruff check .
 uv run mypy src
 uv run pytest
+cd dashboard && pnpm typecheck && pnpm build
 ```
 
 ---
@@ -168,10 +181,11 @@ uv run pytest
 
 ```text
 .
-├── app/                         # Streamlit application (Home + 8 pages)
-│   ├── components/              # theme, charts, UI helpers, cached data
-│   └── data/                    # compact JSON artifacts consumed by the app
-├── config/                      # dataset, simulator, model and scenario configs
+├── dashboard/                   # Next.js 16 / TypeScript / Tailwind / Recharts
+│   ├── src/app/                 # 9 routes
+│   ├── src/components/          # shell, charts, interactive studios
+│   ├── src/data/                # compact JSON artifacts
+│   └── public/                  # OG image, icons
 ├── data/
 │   ├── raw/                     # gitignored public downloads
 │   ├── processed/               # compact analysis tables (gitignored)
@@ -197,9 +211,23 @@ uv run pytest
 - **Zenodo:** leave-one-formulation-out; the mixture rule is refitted without the held-out system.
 - **Riga:** true external test; no Riga tensile or hardness data enter calibration.
 - **Benchmarks:** bootstrap 95% confidence intervals for MAE and R².
-- **Uncertainty:** Monte Carlo for process/material variability; local tornado sensitivity.
+- **Uncertainty:** 5-fold cross-conformal 90% interval for Lek tensile; Monte Carlo for process noise.
+- **Explainability:** SHAP + partial dependence + global Sobol indices + mechanistic sign checks.
 - **Seeds, versions, config hashes and dataset manifests** are stored with every artifact.
 - **No test-set tuning.** Hyperparameters were fixed a priori.
+
+---
+
+## Deploy to Vercel
+
+```bash
+cd dashboard
+pnpm dlx vercel@latest deploy --prod --yes --project pharmaceutical-manufacturing-intelligence
+```
+
+The dashboard is fully static and does not need a Python server at runtime. The live in-browser
+simulator is a TypeScript port of the Python equations; the calibration JSON is versioned in the
+repository.
 
 ---
 
@@ -211,6 +239,7 @@ uv run pytest
 - The Lek dataset is one product family; the process model is not a general production model.
 - Dissolution is a one-point production target plus an illustrative Weibull curve, not a full profile.
 - No real OOS events are available; OOS probabilities are model-based and unvalidated.
+- Proxy classifiers are proxies, not real OOS predictions.
 - Capping/lamination is a heuristic index, not a mechanistic failure criterion.
 - No DEM/FEM, no viscoelastic constitutive law, no PAT/real-time control.
 - SHAP is attribution, not causation.

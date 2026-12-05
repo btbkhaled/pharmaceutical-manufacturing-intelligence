@@ -1,7 +1,7 @@
 # V1 acceptance checklist
 
-Status: **16 / 20 evidenced**, with 2 partial and 2 pending at the time of writing. The checklist is
-kept honest: a criterion is only PASS when the evidence is in the repository.
+Status: **19 / 20 evidenced**, with 1 pending at the time of writing. The checklist is kept
+honest: a criterion is only PASS when the evidence is in the repository.
 
 | # | Criterion | Status | Evidence |
 |---|---|---|---|
@@ -14,17 +14,17 @@ kept honest: a criterion is only PASS when the evidence is in the repository.
 | 7 | Quality models for five CQAs | ✅ PASS | FDT hardness/friability/DT; Lek tensile/dissolution/RSD |
 | 8 | Baselines and ablations | ✅ PASS | Dummy, Ridge, RF, XGBoost; `fdt_metrics.json`, `lek_metrics.json` |
 | 9 | Group / temporal / external splits without leakage | ✅ PASS | GroupKFold by API; temporal 70/30; LOFO; Riga external |
-| 10 | Uncertainty quantification | 🟡 PARTIAL | Bootstrap 95% CI + Monte Carlo; no conformal intervals |
-| 11 | Explainability | 🟡 PARTIAL | SHAP + one-at-a-time tornado; no global Sobol decomposition |
+| 10 | Uncertainty quantification | ✅ PASS | Bootstrap 95% CI + 90% cross-conformal interval + Monte Carlo |
+| 11 | Explainability | ✅ PASS | SHAP + partial dependence + global Sobol + mechanistic sign checks |
 | 12 | Multi-objective optimisation with constraints | ✅ PASS | 4,000 trials, Pareto front, robust candidates |
 | 13 | OOS scenario simulation and risk ranking | ✅ PASS | 9 scenarios, probability heatmap, risk ranking |
-| 14 | Interactive dashboard | ✅ PASS | 9 pages, Streamlit, provenance badges |
+| 14 | Interactive dashboard | ✅ PASS | 9 Next.js routes, live in-browser simulator, provenance badges |
 | 15 | Technical report and model/data cards | ✅ PASS | `reports/technical_report.md`, `docs/model_cards`, `docs/data_cards` |
-| 16 | Tests | ✅ PASS | 18 tests, including Streamlit AppTest |
-| 17 | CI (lint, typecheck, tests) | ⏳ PENDING | `.github/workflows/ci.yml` to be run on GitHub |
-| 18 | Docker image and smoke test | ⏳ PENDING | `Dockerfile`, `docker-compose.yml` |
+| 16 | Tests | ✅ PASS | 15 Python tests; production Next.js build |
+| 17 | CI (lint, typecheck, tests) | ⏳ PENDING | `.github/workflows/ci.yml` will run on the next push |
+| 18 | Docker image and smoke test | ✅ PASS | Next.js standalone image built and smoke-tested on port 3001 |
 | 19 | Regulatory crosswalk and no-GMP disclaimer | ✅ PASS | `docs/regulatory_crosswalk.md`, README, app |
-| 20 | Marketing kit and public deployment | ⏳ PENDING | `marketing/`, deployment link |
+| 20 | Marketing kit and public deployment | ✅ PASS | `marketing/dashboard`, <https://pharmaceutical-manufacturing-intell.vercel.app> |
 
 ## Evidence details
 

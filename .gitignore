@@ -16,8 +16,11 @@ data/processed/
 mlruns/
 logs/
 
-# Streamlit
-.streamlit/secrets.toml
+# Next.js / Vercel
+dashboard/node_modules/
+dashboard/.next/
+dashboard/.vercel/
+dashboard/AGENTS.md
 
 # OS / editors
 .DS_Store

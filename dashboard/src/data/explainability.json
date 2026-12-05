@@ -1,0 +1,1223 @@
+{
+  "lek_shap": {
+    "tbl_tensile": [
+      {
+        "feature": "num__startup_tbl_fill_mean",
+        "mean_abs_shap": 0.16835026443004608
+      },
+      {
+        "feature": "num__size",
+        "mean_abs_shap": 0.06412846595048904
+      },
+      {
+        "feature": "num__cyl_height_mean",
+        "mean_abs_shap": 0.03721190243959427
+      },
+      {
+        "feature": "num__startup_main_compforce_mean",
+        "mean_abs_shap": 0.01802452839910984
+      },
+      {
+        "feature": "num__srel_production_mean",
+        "mean_abs_shap": 0.01504051499068737
+      },
+      {
+        "feature": "num__main_compforce_mean",
+        "mean_abs_shap": 0.014672254212200642
+      },
+      {
+        "feature": "num__starch_water",
+        "mean_abs_shap": 0.011906247586011887
+      },
+      {
+        "feature": "num__fom_mean",
+        "mean_abs_shap": 0.011737149208784103
+      },
+      {
+        "feature": "num__startup_tbl_fill_maxdifference",
+        "mean_abs_shap": 0.00891259964555502
+      },
+      {
+        "feature": "num__ejection_mean",
+        "mean_abs_shap": 0.00842236541211605
+      },
+      {
+        "feature": "num__stiffness_mean",
+        "mean_abs_shap": 0.0064020114950835705
+      },
+      {
+        "feature": "num__stiffness_max",
+        "mean_abs_shap": 0.005919812247157097
+      },
+      {
+        "feature": "num__total_waste",
+        "mean_abs_shap": 0.005343714728951454
+      },
+      {
+        "feature": "num__lactose_water",
+        "mean_abs_shap": 0.005278822034597397
+      },
+      {
+        "feature": "num__main_compforce_median",
+        "mean_abs_shap": 0.004672595765441656
+      },
+      {
+        "feature": "num__main_compforce_sd",
+        "mean_abs_shap": 0.004087633918970823
+      },
+      {
+        "feature": "num__ejection_max",
+        "mean_abs_shap": 0.004043664317578077
+      },
+      {
+        "feature": "num__smcc_water",
+        "mean_abs_shap": 0.0037530092522501945
+      },
+      {
+        "feature": "num__fom_change",
+        "mean_abs_shap": 0.003314177505671978
+      },
+      {
+        "feature": "num__srel_production_max",
+        "mean_abs_shap": 0.0032928844448179007
+      }
+    ],
+    "dissolution_av": [
+      {
+        "feature": "num__size",
+        "mean_abs_shap": 1.030033826828003
+      },
+      {
+        "feature": "num__startup_tbl_fill_mean",
+        "mean_abs_shap": 0.28246283531188965
+      },
+      {
+        "feature": "num__startup_main_compforce_mean",
+        "mean_abs_shap": 0.26497945189476013
+      },
+      {
+        "feature": "num__main_compforce_sd",
+        "mean_abs_shap": 0.21166789531707764
+      },
+      {
+        "feature": "num__srel_production_mean",
+        "mean_abs_shap": 0.20539556443691254
+      },
+      {
+        "feature": "num__cyl_height_mean",
+        "mean_abs_shap": 0.18299688398838043
+      },
+      {
+        "feature": "num__startup_waste",
+        "mean_abs_shap": 0.17149491608142853
+      },
+      {
+        "feature": "num__stiffness_min",
+        "mean_abs_shap": 0.15318885445594788
+      },
+      {
+        "feature": "num__startup_tbl_fill_maxdifference",
+        "mean_abs_shap": 0.1465723067522049
+      },
+      {
+        "feature": "num__api_content",
+        "mean_abs_shap": 0.1395455151796341
+      },
+      {
+        "feature": "num__fom_mean",
+        "mean_abs_shap": 0.13703052699565887
+      },
+      {
+        "feature": "num__stiffness_max",
+        "mean_abs_shap": 0.13262943923473358
+      },
+      {
+        "feature": "num__fom_change",
+        "mean_abs_shap": 0.1325443536043167
+      },
+      {
+        "feature": "num__srel_startup_mean",
+        "mean_abs_shap": 0.12281299382448196
+      },
+      {
+        "feature": "num__smcc_ps09",
+        "mean_abs_shap": 0.12121907621622086
+      },
+      {
+        "feature": "num__ejection_mean",
+        "mean_abs_shap": 0.11559482663869858
+      },
+      {
+        "feature": "num__stiffness_mean",
+        "mean_abs_shap": 0.11019071936607361
+      },
+      {
+        "feature": "num__starch_water",
+        "mean_abs_shap": 0.10835850983858109
+      },
+      {
+        "feature": "num__total_waste",
+        "mean_abs_shap": 0.10760429501533508
+      },
+      {
+        "feature": "num__srel_production_max",
+        "mean_abs_shap": 0.10379566997289658
+      }
+    ],
+    "tbl_rsd_weight": [
+      {
+        "feature": "num__srel_production_mean",
+        "mean_abs_shap": 0.11417300999164581
+      },
+      {
+        "feature": "num__ejection_mean",
+        "mean_abs_shap": 0.04953489452600479
+      },
+      {
+        "feature": "num__ejection_min",
+        "mean_abs_shap": 0.04420800879597664
+      },
+      {
+        "feature": "num__stiffness_mean",
+        "mean_abs_shap": 0.04129764065146446
+      },
+      {
+        "feature": "num__srel_production_max",
+        "mean_abs_shap": 0.03631448745727539
+      },
+      {
+        "feature": "num__fom_mean",
+        "mean_abs_shap": 0.03302278369665146
+      },
+      {
+        "feature": "num__srel_startup_mean",
+        "mean_abs_shap": 0.031044550240039825
+      },
+      {
+        "feature": "num__startup_waste",
+        "mean_abs_shap": 0.02665153704583645
+      },
+      {
+        "feature": "num__startup_tbl_fill_maxdifference",
+        "mean_abs_shap": 0.025387344881892204
+      },
+      {
+        "feature": "num__cyl_height_mean",
+        "mean_abs_shap": 0.020385444164276123
+      },
+      {
+        "feature": "num__total_waste",
+        "mean_abs_shap": 0.01951874978840351
+      },
+      {
+        "feature": "num__fom_change",
+        "mean_abs_shap": 0.016810709610581398
+      },
+      {
+        "feature": "num__startup_tbl_fill_mean",
+        "mean_abs_shap": 0.015570735558867455
+      },
+      {
+        "feature": "num__startup_main_compforce_mean",
+        "mean_abs_shap": 0.013684355653822422
+      },
+      {
+        "feature": "num__stiffness_max",
+        "mean_abs_shap": 0.012273572385311127
+      },
+      {
+        "feature": "num__smcc_ps01",
+        "mean_abs_shap": 0.012256873771548271
+      },
+      {
+        "feature": "num__stiffness_min",
+        "mean_abs_shap": 0.011297172866761684
+      },
+      {
+        "feature": "num__main_compforce_sd",
+        "mean_abs_shap": 0.011171617545187473
+      },
+      {
+        "feature": "num__ejection_max",
+        "mean_abs_shap": 0.011012882925570011
+      },
+      {
+        "feature": "num__main_compforce_mean",
+        "mean_abs_shap": 0.010705978609621525
+      }
+    ]
+  },
+  "fdt_shap": {
+    "hardness": [
+      {
+        "feature": "num__exc_microcrystalline_cellulose",
+        "mean_abs_shap": 0.15221573412418365
+      },
+      {
+        "feature": "num__exc_mannitol",
+        "mean_abs_shap": 0.12154192477464676
+      },
+      {
+        "feature": "num__thickness_mm",
+        "mean_abs_shap": 0.10777688026428223
+      },
+      {
+        "feature": "num__logs",
+        "mean_abs_shap": 0.09286464750766754
+      },
+      {
+        "feature": "num__n_excipients",
+        "mean_abs_shap": 0.0774448812007904
+      },
+      {
+        "feature": "num__xlogp",
+        "mean_abs_shap": 0.0748833417892456
+      },
+      {
+        "feature": "num__exc_talc",
+        "mean_abs_shap": 0.07389608025550842
+      },
+      {
+        "feature": "num__dose_mg",
+        "mean_abs_shap": 0.05480140075087547
+      },
+      {
+        "feature": "num__complexity",
+        "mean_abs_shap": 0.04389891028404236
+      },
+      {
+        "feature": "num__tablet_weight_mg",
+        "mean_abs_shap": 0.04205453768372536
+      },
+      {
+        "feature": "num__excipient_fraction",
+        "mean_abs_shap": 0.041500940918922424
+      },
+      {
+        "feature": "num__bulk_density",
+        "mean_abs_shap": 0.036985646933317184
+      },
+      {
+        "feature": "num__wetting_time",
+        "mean_abs_shap": 0.036954838782548904
+      },
+      {
+        "feature": "num__exc_magnesium_stearate",
+        "mean_abs_shap": 0.03494563326239586
+      },
+      {
+        "feature": "num__api_fraction",
+        "mean_abs_shap": 0.034355636686086655
+      },
+      {
+        "feature": "num__exc_colloidal_silicon_dioxide_aerosil",
+        "mean_abs_shap": 0.03346673399209976
+      },
+      {
+        "feature": "num__hbd",
+        "mean_abs_shap": 0.03077271766960621
+      },
+      {
+        "feature": "num__rot_bonds",
+        "mean_abs_shap": 0.029914891347289085
+      },
+      {
+        "feature": "num__mw",
+        "mean_abs_shap": 0.02733469568192959
+      },
+      {
+        "feature": "num__exc_gum",
+        "mean_abs_shap": 0.027292700484395027
+      }
+    ],
+    "friability": [
+      {
+        "feature": "num__hbd",
+        "mean_abs_shap": 0.11970404535531998
+      },
+      {
+        "feature": "num__wetting_time",
+        "mean_abs_shap": 0.08870118111371994
+      },
+      {
+        "feature": "num__exc_hydroxypropyl_cellulose_hpc",
+        "mean_abs_shap": 0.04066978022456169
+      },
+      {
+        "feature": "num__mw",
+        "mean_abs_shap": 0.03471878170967102
+      },
+      {
+        "feature": "num__xlogp",
+        "mean_abs_shap": 0.03038446046411991
+      },
+      {
+        "feature": "num__exc_microcrystalline_cellulose",
+        "mean_abs_shap": 0.027643976733088493
+      },
+      {
+        "feature": "num__api_fraction",
+        "mean_abs_shap": 0.02567227929830551
+      },
+      {
+        "feature": "num__angle_of_repose",
+        "mean_abs_shap": 0.021425491198897362
+      },
+      {
+        "feature": "num__tpsa",
+        "mean_abs_shap": 0.021289058029651642
+      },
+      {
+        "feature": "num__excipient_fraction",
+        "mean_abs_shap": 0.017812442034482956
+      },
+      {
+        "feature": "num__tablet_weight_mg",
+        "mean_abs_shap": 0.01233089342713356
+      },
+      {
+        "feature": "num__thickness_mm",
+        "mean_abs_shap": 0.0118478462100029
+      },
+      {
+        "feature": "num__logs",
+        "mean_abs_shap": 0.011797870509326458
+      },
+      {
+        "feature": "num__hba",
+        "mean_abs_shap": 0.010538680478930473
+      },
+      {
+        "feature": "num__carr_index",
+        "mean_abs_shap": 0.010427873581647873
+      },
+      {
+        "feature": "num__complexity",
+        "mean_abs_shap": 0.009056299924850464
+      },
+      {
+        "feature": "num__heavy_atoms",
+        "mean_abs_shap": 0.0080229751765728
+      },
+      {
+        "feature": "num__exc_mannitol",
+        "mean_abs_shap": 0.007880445569753647
+      },
+      {
+        "feature": "num__exc_colloidal_silicon_dioxide_aerosil",
+        "mean_abs_shap": 0.007870202884078026
+      },
+      {
+        "feature": "num__exc_sodium_bicarbonate_nahco3",
+        "mean_abs_shap": 0.0072212228551507
+      }
+    ],
+    "disintegration": [
+      {
+        "feature": "num__wetting_time",
+        "mean_abs_shap": 12.454535484313965
+      },
+      {
+        "feature": "num__exc_mannitol",
+        "mean_abs_shap": 3.0535876750946045
+      },
+      {
+        "feature": "num__thickness_mm",
+        "mean_abs_shap": 2.413135051727295
+      },
+      {
+        "feature": "num__exc_microcrystalline_cellulose",
+        "mean_abs_shap": 2.3560104370117188
+      },
+      {
+        "feature": "num__n_excipients",
+        "mean_abs_shap": 2.1056594848632812
+      },
+      {
+        "feature": "num__xlogp",
+        "mean_abs_shap": 1.924574375152588
+      },
+      {
+        "feature": "num__exc_sodium_croscarmellose",
+        "mean_abs_shap": 1.7079278230667114
+      },
+      {
+        "feature": "num__other_fraction",
+        "mean_abs_shap": 1.5608845949172974
+      },
+      {
+        "feature": "num__logs",
+        "mean_abs_shap": 1.4905956983566284
+      },
+      {
+        "feature": "num__complexity",
+        "mean_abs_shap": 1.4526143074035645
+      },
+      {
+        "feature": "num__exc_polyvinylpyrrolidone_crospovidone",
+        "mean_abs_shap": 1.4161449670791626
+      },
+      {
+        "feature": "num__exc_neotame",
+        "mean_abs_shap": 1.4137171506881714
+      },
+      {
+        "feature": "num__tpsa",
+        "mean_abs_shap": 1.3776180744171143
+      },
+      {
+        "feature": "num__carr_index",
+        "mean_abs_shap": 1.2799323797225952
+      },
+      {
+        "feature": "num__exc_talc",
+        "mean_abs_shap": 1.2413222789764404
+      },
+      {
+        "feature": "num__mw",
+        "mean_abs_shap": 1.2186741828918457
+      },
+      {
+        "feature": "num__excipient_fraction",
+        "mean_abs_shap": 1.0950673818588257
+      },
+      {
+        "feature": "num__api_fraction",
+        "mean_abs_shap": 0.9994279146194458
+      },
+      {
+        "feature": "num__exc_magnesium_stearate",
+        "mean_abs_shap": 0.9796047210693359
+      },
+      {
+        "feature": "num__exc_aspartame",
+        "mean_abs_shap": 0.9182093143463135
+      }
+    ]
+  },
+  "pdp": {
+    "features": {
+      "startup_tbl_fill_mean": [
+        {
+          "x": 3.9730769234,
+          "y": 1.414684534072876
+        },
+        {
+          "x": 4.1573214698869565,
+          "y": 1.414684534072876
+        },
+        {
+          "x": 4.341566016373913,
+          "y": 1.414684534072876
+        },
+        {
+          "x": 4.52581056286087,
+          "y": 1.414684534072876
+        },
+        {
+          "x": 4.710055109347826,
+          "y": 1.414684534072876
+        },
+        {
+          "x": 4.894299655834782,
+          "y": 1.4159666299819946
+        },
+        {
+          "x": 5.078544202321739,
+          "y": 1.4295673370361328
+        },
+        {
+          "x": 5.2627887488086955,
+          "y": 1.4325414896011353
+        },
+        {
+          "x": 5.447033295295652,
+          "y": 1.4213463068008423
+        },
+        {
+          "x": 5.631277841782609,
+          "y": 1.4178128242492676
+        },
+        {
+          "x": 5.8155223882695655,
+          "y": 1.2592447996139526
+        },
+        {
+          "x": 5.999766934756522,
+          "y": 1.0297619104385376
+        },
+        {
+          "x": 6.184011481243479,
+          "y": 1.018944263458252
+        },
+        {
+          "x": 6.368256027730435,
+          "y": 1.0134526491165161
+        },
+        {
+          "x": 6.552500574217391,
+          "y": 1.0129014253616333
+        },
+        {
+          "x": 6.736745120704348,
+          "y": 1.0129014253616333
+        },
+        {
+          "x": 6.9209896671913045,
+          "y": 1.0129014253616333
+        },
+        {
+          "x": 7.105234213678261,
+          "y": 1.0129014253616333
+        },
+        {
+          "x": 7.289478760165218,
+          "y": 1.0129014253616333
+        },
+        {
+          "x": 7.4737233066521735,
+          "y": 1.0129014253616333
+        },
+        {
+          "x": 7.65796785313913,
+          "y": 1.0129014253616333
+        },
+        {
+          "x": 7.842212399626087,
+          "y": 1.0129014253616333
+        },
+        {
+          "x": 8.026456946113044,
+          "y": 1.0129014253616333
+        },
+        {
+          "x": 8.2107014926,
+          "y": 1.0129014253616333
+        }
+      ],
+      "main_compforce_mean": [
+        {
+          "x": 3.6654938572,
+          "y": 1.0684312582015991
+        },
+        {
+          "x": 3.927045251165217,
+          "y": 1.0868196487426758
+        },
+        {
+          "x": 4.188596645130435,
+          "y": 1.055320382118225
+        },
+        {
+          "x": 4.450148039095652,
+          "y": 1.0558726787567139
+        },
+        {
+          "x": 4.711699433060869,
+          "y": 1.056459903717041
+        },
+        {
+          "x": 4.973250827026087,
+          "y": 1.0530387163162231
+        },
+        {
+          "x": 5.234802220991304,
+          "y": 1.0395293235778809
+        },
+        {
+          "x": 5.496353614956521,
+          "y": 1.0422548055648804
+        },
+        {
+          "x": 5.757905008921739,
+          "y": 1.0428577661514282
+        },
+        {
+          "x": 6.019456402886956,
+          "y": 1.0492953062057495
+        },
+        {
+          "x": 6.281007796852174,
+          "y": 1.0605813264846802
+        },
+        {
+          "x": 6.542559190817391,
+          "y": 1.0676071643829346
+        },
+        {
+          "x": 6.804110584782608,
+          "y": 1.0817927122116089
+        },
+        {
+          "x": 7.065661978747826,
+          "y": 1.0831139087677002
+        },
+        {
+          "x": 7.327213372713043,
+          "y": 1.0853811502456665
+        },
+        {
+          "x": 7.588764766678261,
+          "y": 1.0853811502456665
+        },
+        {
+          "x": 7.850316160643478,
+          "y": 1.0827217102050781
+        },
+        {
+          "x": 8.111867554608695,
+          "y": 1.0827217102050781
+        },
+        {
+          "x": 8.373418948573912,
+          "y": 1.0827217102050781
+        },
+        {
+          "x": 8.63497034253913,
+          "y": 1.0827217102050781
+        },
+        {
+          "x": 8.896521736504347,
+          "y": 1.0827217102050781
+        },
+        {
+          "x": 9.158073130469564,
+          "y": 1.0827217102050781
+        },
+        {
+          "x": 9.419624524434782,
+          "y": 1.0827217102050781
+        },
+        {
+          "x": 9.6811759184,
+          "y": 1.0827217102050781
+        }
+      ],
+      "srel_production_mean": [
+        {
+          "x": 2.785632497,
+          "y": 1.0578031539916992
+        },
+        {
+          "x": 2.9283917405652176,
+          "y": 1.0541651248931885
+        },
+        {
+          "x": 3.0711509841304347,
+          "y": 1.0515620708465576
+        },
+        {
+          "x": 3.213910227695652,
+          "y": 1.0452494621276855
+        },
+        {
+          "x": 3.3566694712608696,
+          "y": 1.0443897247314453
+        },
+        {
+          "x": 3.499428714826087,
+          "y": 1.0443897247314453
+        },
+        {
+          "x": 3.6421879583913044,
+          "y": 1.047186255455017
+        },
+        {
+          "x": 3.7849472019565216,
+          "y": 1.0491890907287598
+        },
+        {
+          "x": 3.927706445521739,
+          "y": 1.0532922744750977
+        },
+        {
+          "x": 4.070465689086957,
+          "y": 1.0402874946594238
+        },
+        {
+          "x": 4.2132249326521745,
+          "y": 1.0425796508789062
+        },
+        {
+          "x": 4.355984176217391,
+          "y": 1.0422961711883545
+        },
+        {
+          "x": 4.498743419782609,
+          "y": 1.047139286994934
+        },
+        {
+          "x": 4.6415026633478265,
+          "y": 1.0401612520217896
+        },
+        {
+          "x": 4.784261906913043,
+          "y": 1.0386143922805786
+        },
+        {
+          "x": 4.927021150478261,
+          "y": 1.0379159450531006
+        },
+        {
+          "x": 5.0697803940434785,
+          "y": 1.0345444679260254
+        },
+        {
+          "x": 5.212539637608696,
+          "y": 1.044097661972046
+        },
+        {
+          "x": 5.355298881173914,
+          "y": 1.0434297323226929
+        },
+        {
+          "x": 5.4980581247391305,
+          "y": 1.0434297323226929
+        },
+        {
+          "x": 5.640817368304348,
+          "y": 1.0421046018600464
+        },
+        {
+          "x": 5.783576611869566,
+          "y": 1.0382070541381836
+        },
+        {
+          "x": 5.9263358554347825,
+          "y": 1.0382070541381836
+        },
+        {
+          "x": 6.069095099,
+          "y": 1.0138483047485352
+        }
+      ],
+      "cyl_height_mean": [
+        {
+          "x": 0.9614413794000001,
+          "y": 1.0550657510757446
+        },
+        {
+          "x": 1.027003496626087,
+          "y": 1.0550657510757446
+        },
+        {
+          "x": 1.092565613852174,
+          "y": 1.0718249082565308
+        },
+        {
+          "x": 1.158127731078261,
+          "y": 1.0718249082565308
+        },
+        {
+          "x": 1.223689848304348,
+          "y": 1.0718249082565308
+        },
+        {
+          "x": 1.2892519655304349,
+          "y": 1.0901073217391968
+        },
+        {
+          "x": 1.3548140827565218,
+          "y": 1.0901073217391968
+        },
+        {
+          "x": 1.4203761999826088,
+          "y": 1.0901073217391968
+        },
+        {
+          "x": 1.4859383172086957,
+          "y": 1.1266100406646729
+        },
+        {
+          "x": 1.5515004344347827,
+          "y": 1.1119581460952759
+        },
+        {
+          "x": 1.6170625516608697,
+          "y": 1.1097832918167114
+        },
+        {
+          "x": 1.6826246688869566,
+          "y": 1.1120116710662842
+        },
+        {
+          "x": 1.7481867861130433,
+          "y": 1.1006282567977905
+        },
+        {
+          "x": 1.8137489033391303,
+          "y": 1.0596554279327393
+        },
+        {
+          "x": 1.8793110205652173,
+          "y": 1.0507758855819702
+        },
+        {
+          "x": 1.9448731377913042,
+          "y": 1.0482670068740845
+        },
+        {
+          "x": 2.0104352550173914,
+          "y": 1.0470786094665527
+        },
+        {
+          "x": 2.075997372243478,
+          "y": 1.0451003313064575
+        },
+        {
+          "x": 2.1415594894695653,
+          "y": 1.035260796546936
+        },
+        {
+          "x": 2.207121606695652,
+          "y": 1.031085729598999
+        },
+        {
+          "x": 2.2726837239217392,
+          "y": 1.031085729598999
+        },
+        {
+          "x": 2.3382458411478257,
+          "y": 1.031085729598999
+        },
+        {
+          "x": 2.403807958373913,
+          "y": 1.031085729598999
+        },
+        {
+          "x": 2.4693700755999997,
+          "y": 1.0334479808807373
+        }
+      ],
+      "starch_water": [
+        {
+          "x": 1.787,
+          "y": 1.0283091068267822
+        },
+        {
+          "x": 1.880608695652174,
+          "y": 1.0397940874099731
+        },
+        {
+          "x": 1.9742173913043477,
+          "y": 1.0384578704833984
+        },
+        {
+          "x": 2.0678260869565217,
+          "y": 1.0384578704833984
+        },
+        {
+          "x": 2.1614347826086955,
+          "y": 1.0384578704833984
+        },
+        {
+          "x": 2.2550434782608697,
+          "y": 1.041829228401184
+        },
+        {
+          "x": 2.3486521739130435,
+          "y": 1.041829228401184
+        },
+        {
+          "x": 2.4422608695652173,
+          "y": 1.041829228401184
+        },
+        {
+          "x": 2.535869565217391,
+          "y": 1.0428577661514282
+        },
+        {
+          "x": 2.6294782608695653,
+          "y": 1.0466489791870117
+        },
+        {
+          "x": 2.723086956521739,
+          "y": 1.058462381362915
+        },
+        {
+          "x": 2.8166956521739133,
+          "y": 1.0636876821517944
+        },
+        {
+          "x": 2.910304347826087,
+          "y": 1.0636876821517944
+        },
+        {
+          "x": 3.003913043478261,
+          "y": 1.0636876821517944
+        },
+        {
+          "x": 3.0975217391304346,
+          "y": 1.0636876821517944
+        },
+        {
+          "x": 3.1911304347826084,
+          "y": 1.0636876821517944
+        },
+        {
+          "x": 3.2847391304347826,
+          "y": 1.0636876821517944
+        },
+        {
+          "x": 3.378347826086957,
+          "y": 1.0636876821517944
+        },
+        {
+          "x": 3.4719565217391306,
+          "y": 1.0636876821517944
+        },
+        {
+          "x": 3.5655652173913044,
+          "y": 1.064440369606018
+        },
+        {
+          "x": 3.659173913043478,
+          "y": 1.0669455528259277
+        },
+        {
+          "x": 3.752782608695652,
+          "y": 1.0669455528259277
+        },
+        {
+          "x": 3.846391304347826,
+          "y": 1.0669455528259277
+        },
+        {
+          "x": 3.94,
+          "y": 1.0682693719863892
+        }
+      ]
+    },
+    "note": "Partial dependence at median/modal covariates; not causal."
+  },
+  "sensitivity": {
+    "n": 1024,
+    "variables": [
+      "force_kn",
+      "mcc_fraction",
+      "lactose_fraction",
+      "mgst_fraction",
+      "ccs_fraction",
+      "dwell_ms"
+    ],
+    "outputs": {
+      "hardness_n": {
+        "first_order": [
+          {
+            "variable": "force_kn",
+            "value": 0.05409806048659261
+          },
+          {
+            "variable": "mcc_fraction",
+            "value": 0.005683235123964626
+          },
+          {
+            "variable": "lactose_fraction",
+            "value": 0.031085296256754148
+          },
+          {
+            "variable": "mgst_fraction",
+            "value": 0.013996461252984347
+          },
+          {
+            "variable": "ccs_fraction",
+            "value": 4.9445371605944324e-05
+          },
+          {
+            "variable": "dwell_ms",
+            "value": 0.001175645715238733
+          }
+        ],
+        "total_order": [
+          {
+            "variable": "force_kn",
+            "value": 0.05409375152502297
+          },
+          {
+            "variable": "mcc_fraction",
+            "value": 0.005672825215216326
+          },
+          {
+            "variable": "lactose_fraction",
+            "value": 0.031027464175820023
+          },
+          {
+            "variable": "mgst_fraction",
+            "value": 0.013990470153191166
+          },
+          {
+            "variable": "ccs_fraction",
+            "value": 6.338141290629804e-05
+          },
+          {
+            "variable": "dwell_ms",
+            "value": 0.001236626683913845
+          }
+        ]
+      },
+      "friability_pct": {
+        "first_order": [
+          {
+            "variable": "force_kn",
+            "value": 0.06606943014085287
+          },
+          {
+            "variable": "mcc_fraction",
+            "value": 0.005779523952667653
+          },
+          {
+            "variable": "lactose_fraction",
+            "value": 0.029881750550159434
+          },
+          {
+            "variable": "mgst_fraction",
+            "value": 0.014037431500793751
+          },
+          {
+            "variable": "ccs_fraction",
+            "value": 6.443880451428512e-05
+          },
+          {
+            "variable": "dwell_ms",
+            "value": 0.0012231566767171849
+          }
+        ],
+        "total_order": [
+          {
+            "variable": "force_kn",
+            "value": 0.06621002389979906
+          },
+          {
+            "variable": "mcc_fraction",
+            "value": 0.005811340545047414
+          },
+          {
+            "variable": "lactose_fraction",
+            "value": 0.030029755683957143
+          },
+          {
+            "variable": "mgst_fraction",
+            "value": 0.014039103600134956
+          },
+          {
+            "variable": "ccs_fraction",
+            "value": 6.247750225746254e-05
+          },
+          {
+            "variable": "dwell_ms",
+            "value": 0.0012116587674494068
+          }
+        ]
+      },
+      "disintegration_s": {
+        "first_order": [
+          {
+            "variable": "force_kn",
+            "value": 3.973145489342213e-05
+          },
+          {
+            "variable": "mcc_fraction",
+            "value": 3.2986725549636466e-06
+          },
+          {
+            "variable": "lactose_fraction",
+            "value": 1.5208928592610804e-05
+          },
+          {
+            "variable": "mgst_fraction",
+            "value": 0.2501977142730614
+          },
+          {
+            "variable": "ccs_fraction",
+            "value": 0.007449250386004665
+          },
+          {
+            "variable": "dwell_ms",
+            "value": 3.752693599221254e-08
+          }
+        ],
+        "total_order": [
+          {
+            "variable": "force_kn",
+            "value": 3.229174648383328e-05
+          },
+          {
+            "variable": "mcc_fraction",
+            "value": 2.9047657460363447e-06
+          },
+          {
+            "variable": "lactose_fraction",
+            "value": 1.5142731070481869e-05
+          },
+          {
+            "variable": "mgst_fraction",
+            "value": 0.25016442181307974
+          },
+          {
+            "variable": "ccs_fraction",
+            "value": 0.007348687391980498
+          },
+          {
+            "variable": "dwell_ms",
+            "value": 6.095116867255004e-07
+          }
+        ]
+      },
+      "dissolution_q30_pct": {
+        "first_order": [
+          {
+            "variable": "force_kn",
+            "value": 0.014513099934245812
+          },
+          {
+            "variable": "mcc_fraction",
+            "value": -9.423318687659455e-05
+          },
+          {
+            "variable": "lactose_fraction",
+            "value": 0.0004353503147490262
+          },
+          {
+            "variable": "mgst_fraction",
+            "value": 0.2506695425754971
+          },
+          {
+            "variable": "ccs_fraction",
+            "value": 0.005594441229178356
+          },
+          {
+            "variable": "dwell_ms",
+            "value": 0.0
+          }
+        ],
+        "total_order": [
+          {
+            "variable": "force_kn",
+            "value": 0.014107688782055778
+          },
+          {
+            "variable": "mcc_fraction",
+            "value": 9.607747176325931e-05
+          },
+          {
+            "variable": "lactose_fraction",
+            "value": 0.00043963993205119336
+          },
+          {
+            "variable": "mgst_fraction",
+            "value": 0.2516064407296297
+          },
+          {
+            "variable": "ccs_fraction",
+            "value": 0.0060199870677179685
+          },
+          {
+            "variable": "dwell_ms",
+            "value": 0.0
+          }
+        ]
+      }
+    },
+    "note": "Saltelli/Sobol indices for the reduced-order simulator; not a causal decomposition."
+  }
+}

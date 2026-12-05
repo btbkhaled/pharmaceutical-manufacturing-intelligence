@@ -1,19 +1,20 @@
-"""Export compact JSON artifacts for the Streamlit dashboard.
+"""Export compact JSON artifacts for the Next.js dashboard.
 
-Only derived, non-proprietary aggregates are written to ``app/data``.  Raw
-production, excipient and formulation tables remain outside the public app.
+Only derived, non-proprietary aggregates are written. Raw production,
+excipient and formulation tables stay outside the public app.
 """
 
 from __future__ import annotations
 
 import json
+import math
 from typing import Any
 
 import numpy as np
 import pandas as pd
 
 from pharma_intel.calibration import load_calibration
-from pharma_intel.config import APP_DATA, DATA_PROCESSED, REPORTS
+from pharma_intel.config import DASHBOARD_DATA, DATA_PROCESSED, REPORTS
 from pharma_intel.data import (
     load_benchmark_validation,
     load_fdt,
@@ -34,15 +35,30 @@ BENCH = REPORTS / "benchmarks"
 
 def _read_json(name: str) -> dict[str, Any]:
     path = BENCH / name
-    if not path.exists():
-        return {}
-    return json.loads(path.read_text())
+    return json.loads(path.read_text()) if path.exists() else {}
 
 
 def _downsample(df: pd.DataFrame, n: int, seed: int = 20261205) -> list[dict[str, Any]]:
     if len(df) > n:
         df = df.sample(n, random_state=seed)
     return df.replace([np.inf, -np.inf], np.nan).to_dict(orient="records")
+
+
+def _safe_json(value: Any) -> Any:
+    if isinstance(value, float):
+        return value if math.isfinite(value) else None
+    if isinstance(value, dict):
+        return {str(key): _safe_json(item) for key, item in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [_safe_json(item) for item in value]
+    return value
+
+
+def _write(name: str, payload: Any) -> None:
+    DASHBOARD_DATA.mkdir(parents=True, exist_ok=True)
+    path = DASHBOARD_DATA / name
+    path.write_text(json.dumps(_safe_json(payload), indent=2, default=str) + "\n")
+    print(f"wrote {path.name} ({path.stat().st_size / 1024:.1f} KiB)")
 
 
 def export_overview() -> dict[str, Any]:
@@ -67,6 +83,7 @@ def export_overview() -> dict[str, Any]:
             "riga_replicates": int(len(riga)),
             "calibration_rules": 4,
             "data_budget_gb": 1.9,
+            "downloaded_gb": 1.47,
         },
         "key_results": {
             "lek_tensile_mae": lek_m.get("metrics", {}).get("tbl_tensile", {}).get("xgb", {}).get("mae"),
@@ -78,6 +95,7 @@ def export_overview() -> dict[str, Any]:
             "zenodo_tensile_r2": val.get("zenodo_lofo", {}).get("tensile_r2"),
             "riga_tensile_spearman": val.get("riga_external", {}).get("tensile_spearman"),
             "riga_hardness_spearman": val.get("riga_external", {}).get("hardness_spearman"),
+            "riga_tensile_mae": val.get("riga_external", {}).get("tensile_mae_mpa"),
         },
         "default_virtual_tablet": {
             "formulation": default_f.to_dict(),
@@ -163,6 +181,21 @@ def export_datasets() -> dict[str, Any]:
             },
         ],
         "rd_constants_rows": int(len(rd)),
+        "quality": {
+            "fdt_api_imputed": int(fdt["api_name_imputed"].sum()) if "api_name_imputed" in fdt else 0,
+            "fdt_missing": {
+                col: float(fdt[col].isna().mean())
+                for col in ["bulk_density", "tapped_density", "angle_of_repose", "thickness_mm"]
+                if col in fdt
+            },
+            "lek_missing": {
+                col: float(lek[col].isna().mean())
+                for col in ["api_water", "smcc_water", "tbl_tensile", "dissolution_av"]
+                if col in lek
+            },
+            "riga_formulations": int(riga["formulation"].nunique()),
+            "benchmark_points": int(len(bench)),
+        },
         "budget": {
             "download_cap_gb": 1.9,
             "core_download_gb": 1.47,
@@ -175,13 +208,14 @@ def export_datasets() -> dict[str, Any]:
 def export_simulator() -> dict[str, Any]:
     cal = load_calibration()
     val = _read_json("simulator_validation.json")
+    sensitivity = _read_json("sensitivity.json")
     zen = load_zenodo_formulations()
     curves = pd.read_parquet(DATA_PROCESSED / "zenodo_curves.parquet")
     selected = ["MCC", "DCPD", "SEPISTAB", "MCC-DCPD 050-050", "MCC-DCPD-SEP 33-33-33"]
     curve_payload = {}
     for fid in selected:
         sub = curves[curves["formulation_id"] == fid].copy()
-        sub = sub.iloc[:: max(1, len(sub) // 80)]
+        sub = sub.iloc[:: max(1, len(sub) // 90)]
         curve_payload[fid] = {
             "pressure_mpa": sub["pressure"].round(3).tolist(),
             "density_g_cm3": sub["density"].round(4).tolist(),
@@ -189,9 +223,8 @@ def export_simulator() -> dict[str, Any]:
         }
     default_f = default_virtual_formulation()
     default_p = default_process()
-    force_grid = np.linspace(5, 30, 26)
     grid = []
-    for force in force_grid:
+    for force in np.linspace(5, 30, 26):
         r = simulate(
             default_f,
             type(default_p)(
@@ -220,6 +253,7 @@ def export_simulator() -> dict[str, Any]:
     return {
         "calibration": cal.to_dict(),
         "validation": val,
+        "sensitivity": sensitivity,
         "zenodo_curves": curve_payload,
         "virtual_force_grid": grid,
         "mcs": mcs_class(default_f, simulate(default_f, default_p, cal)),
@@ -246,8 +280,9 @@ def export_explorer() -> dict[str, Any]:
         "disintegration",
     ]
     sample = fdt[numeric + ["api_name"]].dropna(subset=["hardness", "friability", "disintegration"])
+    api_counts = fdt["api_name"].value_counts().head(18)
     return {
-        "sample": _downsample(sample, 600),
+        "sample": _downsample(sample, 700),
         "ranges": {
             c: {
                 "min": float(fdt[c].min()),
@@ -257,19 +292,29 @@ def export_explorer() -> dict[str, Any]:
             for c in numeric
             if c in fdt.columns
         },
+        "api_counts": [{"api": str(k), "count": int(v)} for k, v in api_counts.items()],
     }
 
 
 def export_lek() -> dict[str, Any]:
     metrics = _read_json("lek_metrics.json")
+    intervals = _read_json("lek_intervals.json")
+    classifiers = _read_json("lek_classifiers.json")
+    trajectories = _read_json("lek_trajectories.json")
+    pdp = _read_json("lek_pdp.json")
     preds = pd.read_csv(BENCH / "lek_predictions.csv")
     preds = preds[preds["model"] == "xgb"]
+    interval_path = BENCH / "lek_tensile_intervals.csv"
+    interval_df = pd.read_csv(interval_path) if interval_path.exists() else pd.DataFrame()
     return {
         "metrics": metrics,
         "predictions": _downsample(preds, 500),
-        "features": metrics.get("features_numeric", [])[:25],
+        "intervals": intervals,
+        "interval_points": _downsample(interval_df, 302) if len(interval_df) else [],
+        "classifiers": classifiers,
+        "trajectories": trajectories,
+        "pdp": pdp,
     }
-
 
 
 def export_fdt() -> dict[str, Any]:
@@ -283,13 +328,16 @@ def export_fdt() -> dict[str, Any]:
     selected = pd.concat(frames, ignore_index=True) if frames else preds.head(0)
     return {
         "metrics": metrics,
-        "predictions": _downsample(selected, 700) if len(selected) else [],
+        "predictions": _downsample(selected, 900) if len(selected) else [],
     }
+
 
 def export_optimization() -> dict[str, Any]:
     opt = _read_json("optimization.json")
     trials = pd.read_csv(BENCH / "optimization_trials.csv")
+    pareto = pd.read_csv(BENCH / "optimization_pareto.csv")
     columns = [
+        "trial",
         "hardness_n",
         "friability_pct",
         "disintegration_s",
@@ -304,16 +352,113 @@ def export_optimization() -> dict[str, Any]:
         "dwell_ms",
         "violation",
     ]
-    trial_payload = _downsample(trials[[c for c in columns if c in trials.columns]], 900)
-    return {"summary": opt, "trials": trial_payload}
+    return {
+        "summary": opt,
+        "trials": _downsample(trials[[c for c in columns if c in trials.columns]], 900),
+        "pareto": _downsample(pareto[[c for c in columns if c in pareto.columns]], 800),
+        "robust": opt.get("robust", []),
+        "recommended": opt.get("recommended", []),
+    }
 
 
 def export_oos() -> dict[str, Any]:
     return _read_json("oos.json")
 
 
+def export_explainability() -> dict[str, Any]:
+    lek = _read_json("lek_metrics.json")
+    fdt = _read_json("fdt_metrics.json")
+    return {
+        "lek_shap": lek.get("shap", {}),
+        "fdt_shap": fdt.get("shap", {}),
+        "pdp": _read_json("lek_pdp.json"),
+        "sensitivity": _read_json("sensitivity.json"),
+    }
+
+
+
+def export_benchmark() -> dict[str, Any]:
+    data = load_benchmark_validation()
+    return {"points": _downsample(data, 1092)}
+
+def export_models() -> dict[str, Any]:
+    fdt = _read_json("fdt_metrics.json")
+    lek = _read_json("lek_metrics.json")
+    classifiers = _read_json("lek_classifiers.json")
+    intervals = _read_json("lek_intervals.json")
+    rows = []
+    for family, data, names in [
+        ("FDT", fdt, {"hardness": "Hardness", "friability": "Friability", "disintegration": "Disintegration"}),
+        (
+            "Lek",
+            lek,
+            {
+                "tbl_tensile": "Tensile strength",
+                "dissolution_av": "Dissolution",
+                "tbl_rsd_weight": "Weight RSD",
+            },
+        ),
+    ]:
+        for target, label in names.items():
+            metrics = data.get("metrics", {}).get(target, {})
+            baseline = metrics.get("dummy", {}).get("mae")
+            best = data.get("best_model", {}).get(target)
+            for model, values in metrics.items():
+                rows.append(
+                    {
+                        "family": family,
+                        "target": target,
+                        "label": label,
+                        "model": model,
+                        "mae": values.get("mae"),
+                        "mae_ci_low": values.get("mae_ci_low"),
+                        "mae_ci_high": values.get("mae_ci_high"),
+                        "r2": values.get("r2"),
+                        "r2_ci_low": values.get("r2_ci_low"),
+                        "r2_ci_high": values.get("r2_ci_high"),
+                        "spearman": values.get("spearman"),
+                        "baseline_mae": baseline,
+                        "best": model == best,
+                    }
+                )
+    return {"leaderboard": rows, "classifiers": classifiers, "intervals": intervals}
+
+
+def export_methods() -> dict[str, Any]:
+    return {
+        "equations": [
+            {"name": "Heckel densification", "latex": r"\\ln(1/(1-D)) = K P + A"},
+            {"name": "Ryshkewitch–Duckworth", "latex": r"\\sigma_t = \\sigma_0 e^{-k_b \\varepsilon}"},
+            {"name": "Fell–Newton hardness", "latex": r"\\sigma_t = 2F/(\\pi D t)"},
+            {"name": "Weibull dissolution", "latex": r"Q(t) = Q_\\infty(1-e^{-(t/\\tau)^\\beta})"},
+            {"name": "USP <905> acceptance value", "latex": r"AV = |M-\\bar X| + k s"},
+        ],
+        "validation_roadmap": [
+            "3 robust candidates + 1 control",
+            "3 compression forces (8, 14, 20 kN)",
+            "3 replicates per condition (~76 tablets)",
+            "weight, thickness, diameter, hardness, friability, DT, Q30",
+            "pre-registered limits; mixed-model analysis",
+        ],
+        "limitations": [
+            "No GMP validation or regulatory submission.",
+            "Riga absolute tensile transfer fails (MAE 5.9 MPa).",
+            "FDT hardness and friability do not beat the mean baseline.",
+            "Lek is one product family; only released batches.",
+            "Dissolution virtual profile is illustrative.",
+            "No real OOS events; probability ranking is exploratory.",
+            "Capping index is a heuristic, not a failure criterion.",
+            "SHAP is attribution, not causation.",
+        ],
+        "budget": {
+            "downloaded_gb": 1.47,
+            "cap_gb": 1.9,
+            "zenodo_full_gb": 16.9,
+        },
+    }
+
+
 def main() -> None:
-    APP_DATA.mkdir(parents=True, exist_ok=True)
     payloads = {
         "overview.json": export_overview(),
         "datasets.json": export_datasets(),
@@ -323,13 +468,14 @@ def main() -> None:
         "fdt.json": export_fdt(),
         "optimization.json": export_optimization(),
         "oos.json": export_oos(),
-        "fdt_metrics.json": _read_json("fdt_metrics.json"),
-        "lek_metrics.json": _read_json("lek_metrics.json"),
+        "explainability.json": export_explainability(),
+        "models.json": export_models(),
+        "benchmark.json": export_benchmark(),
+        "methods.json": export_methods(),
     }
     for name, payload in payloads.items():
-        (APP_DATA / name).write_text(json.dumps(payload, indent=2, default=str) + "\n")
-        print(f"wrote {APP_DATA / name} ({len(json.dumps(payload)) / 1024:.1f} KiB)")
-    print(f"Dashboard data: {APP_DATA}")
+        _write(name, payload)
+    print(f"Dashboard data: {DASHBOARD_DATA}")
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 .PHONY: all data calibrate models validate optimize oos export dashboard test lint typecheck docker
 
-all: data calibrate models validate optimize oos export
+all: data calibrate models validate optimize oos enrich export
 
 data:
 	uv run python scripts/prepare_data.py
@@ -20,11 +20,17 @@ optimize:
 oos:
 	uv run python -m pharma_intel.oos
 
+enrich:
+	uv run python -m pharma_intel.enrichment
+
 export:
 	uv run python -m pharma_intel.export_dashboard
 
 dashboard:
-	uv run streamlit run app/Home.py
+	cd dashboard && pnpm dev
+
+build-dashboard:
+	cd dashboard && pnpm build
 
 test:
 	uv run pytest
@@ -36,7 +42,7 @@ typecheck:
 	uv run mypy src
 
 docker:
-	docker build -t pharma-intel:local .
+	docker build -t pharma-intel-dashboard:local .
 
 budget:
 	uv run python scripts/check_data_budget.py

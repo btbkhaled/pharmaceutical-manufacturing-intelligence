@@ -1,0 +1,79 @@
+{
+  "datasets": [
+    {
+      "id": "lek_2022",
+      "name": "Lek production batches",
+      "source_type": "real_production",
+      "rows": 1005,
+      "columns": 85,
+      "period": "2018-11 to 2021-04",
+      "use": "Process \u2192 tensile strength, dissolution, weight RSD",
+      "license": "Article CC BY 4.0; Figshare record lacks an explicit licence",
+      "redistribution": "Derived aggregates only"
+    },
+    {
+      "id": "zenodo_2025",
+      "name": "Excipient powder and tablet characterisation",
+      "source_type": "real_experimental",
+      "rows": 13,
+      "columns": "13 density-pressure formulations; 12 RD parameter sets",
+      "use": "Mechanistic calibration and leave-one-formulation-out validation",
+      "license": "CC BY 4.0",
+      "redistribution": "Derived parameters only"
+    },
+    {
+      "id": "fdt_2023",
+      "name": "Fast-disintegrating tablet formulations",
+      "source_type": "literature_curated",
+      "rows": 1982,
+      "columns": 89,
+      "use": "Formulation \u2192 hardness, friability, disintegration",
+      "license": "CC0 1.0",
+      "redistribution": "Small curated table permitted with attribution"
+    },
+    {
+      "id": "riga_2025",
+      "name": "MCC / CaHPO4 direct-compression validation",
+      "source_type": "real_experimental",
+      "rows": 25,
+      "columns": 34,
+      "use": "External transfer test; never used for calibration",
+      "license": "CC BY 4.0",
+      "redistribution": "Derived tables only"
+    },
+    {
+      "id": "natcommun_2026",
+      "name": "Published digital-formulator benchmark",
+      "source_type": "published_benchmark",
+      "rows": 1092,
+      "columns": 4,
+      "use": "Independent trend benchmark; not training data",
+      "license": "Source Data CC BY 4.0; full repository CC BY-NC",
+      "redistribution": "Derived benchmark only"
+    }
+  ],
+  "rd_constants_rows": 12,
+  "quality": {
+    "fdt_api_imputed": 30,
+    "fdt_missing": {
+      "bulk_density": 0.3703329969727548,
+      "tapped_density": 0.3738647830474268,
+      "angle_of_repose": 0.38042381432896066,
+      "thickness_mm": 0.3148335015136226
+    },
+    "lek_missing": {
+      "api_water": 0.0,
+      "smcc_water": 0.0,
+      "tbl_tensile": 0.0,
+      "dissolution_av": 0.0
+    },
+    "riga_formulations": 5,
+    "benchmark_points": 1092
+  },
+  "budget": {
+    "download_cap_gb": 1.9,
+    "core_download_gb": 1.47,
+    "raw_gitignored": true,
+    "public_app_contains_raw_data": false
+  }
+}

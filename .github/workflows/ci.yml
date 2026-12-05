@@ -8,7 +8,7 @@ on:
 
 jobs:
   python:
-    name: Lint, typecheck and tests
+    name: Python · lint, typecheck and tests
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -28,23 +28,32 @@ jobs:
         run: uv run python scripts/check_data_budget.py
 
   dashboard:
-    name: Streamlit smoke tests
+    name: Next.js · typecheck and build
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v5
+      - uses: pnpm/action-setup@v4
         with:
-          version: "0.11.17"
-          enable-cache: true
+          version: "10.20.0"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: dashboard/pnpm-lock.yaml
       - name: Install
-        run: uv sync --extra dev
-      - name: AppTest
-        run: uv run pytest tests/integration/test_app.py
+        working-directory: dashboard
+        run: pnpm install --frozen-lockfile
+      - name: Build
+        working-directory: dashboard
+        run: pnpm build
+      - name: Typecheck
+        working-directory: dashboard
+        run: pnpm typecheck
 
   docker:
-    name: Docker build
+    name: Docker · dashboard image
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Build image
-        run: docker build -t pharma-intel:ci .
+        run: docker build -t pharma-intel-dashboard:ci .

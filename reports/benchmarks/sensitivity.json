@@ -1,0 +1,230 @@
+{
+  "n": 1024,
+  "variables": [
+    "force_kn",
+    "mcc_fraction",
+    "lactose_fraction",
+    "mgst_fraction",
+    "ccs_fraction",
+    "dwell_ms"
+  ],
+  "outputs": {
+    "hardness_n": {
+      "first_order": [
+        {
+          "variable": "force_kn",
+          "value": 0.05409806048659261
+        },
+        {
+          "variable": "mcc_fraction",
+          "value": 0.005683235123964626
+        },
+        {
+          "variable": "lactose_fraction",
+          "value": 0.031085296256754148
+        },
+        {
+          "variable": "mgst_fraction",
+          "value": 0.013996461252984347
+        },
+        {
+          "variable": "ccs_fraction",
+          "value": 4.9445371605944324e-05
+        },
+        {
+          "variable": "dwell_ms",
+          "value": 0.001175645715238733
+        }
+      ],
+      "total_order": [
+        {
+          "variable": "force_kn",
+          "value": 0.05409375152502297
+        },
+        {
+          "variable": "mcc_fraction",
+          "value": 0.005672825215216326
+        },
+        {
+          "variable": "lactose_fraction",
+          "value": 0.031027464175820023
+        },
+        {
+          "variable": "mgst_fraction",
+          "value": 0.013990470153191166
+        },
+        {
+          "variable": "ccs_fraction",
+          "value": 6.338141290629804e-05
+        },
+        {
+          "variable": "dwell_ms",
+          "value": 0.001236626683913845
+        }
+      ]
+    },
+    "friability_pct": {
+      "first_order": [
+        {
+          "variable": "force_kn",
+          "value": 0.06606943014085287
+        },
+        {
+          "variable": "mcc_fraction",
+          "value": 0.005779523952667653
+        },
+        {
+          "variable": "lactose_fraction",
+          "value": 0.029881750550159434
+        },
+        {
+          "variable": "mgst_fraction",
+          "value": 0.014037431500793751
+        },
+        {
+          "variable": "ccs_fraction",
+          "value": 6.443880451428512e-05
+        },
+        {
+          "variable": "dwell_ms",
+          "value": 0.0012231566767171849
+        }
+      ],
+      "total_order": [
+        {
+          "variable": "force_kn",
+          "value": 0.06621002389979906
+        },
+        {
+          "variable": "mcc_fraction",
+          "value": 0.005811340545047414
+        },
+        {
+          "variable": "lactose_fraction",
+          "value": 0.030029755683957143
+        },
+        {
+          "variable": "mgst_fraction",
+          "value": 0.014039103600134956
+        },
+        {
+          "variable": "ccs_fraction",
+          "value": 6.247750225746254e-05
+        },
+        {
+          "variable": "dwell_ms",
+          "value": 0.0012116587674494068
+        }
+      ]
+    },
+    "disintegration_s": {
+      "first_order": [
+        {
+          "variable": "force_kn",
+          "value": 3.973145489342213e-05
+        },
+        {
+          "variable": "mcc_fraction",
+          "value": 3.2986725549636466e-06
+        },
+        {
+          "variable": "lactose_fraction",
+          "value": 1.5208928592610804e-05
+        },
+        {
+          "variable": "mgst_fraction",
+          "value": 0.2501977142730614
+        },
+        {
+          "variable": "ccs_fraction",
+          "value": 0.007449250386004665
+        },
+        {
+          "variable": "dwell_ms",
+          "value": 3.752693599221254e-08
+        }
+      ],
+      "total_order": [
+        {
+          "variable": "force_kn",
+          "value": 3.229174648383328e-05
+        },
+        {
+          "variable": "mcc_fraction",
+          "value": 2.9047657460363447e-06
+        },
+        {
+          "variable": "lactose_fraction",
+          "value": 1.5142731070481869e-05
+        },
+        {
+          "variable": "mgst_fraction",
+          "value": 0.25016442181307974
+        },
+        {
+          "variable": "ccs_fraction",
+          "value": 0.007348687391980498
+        },
+        {
+          "variable": "dwell_ms",
+          "value": 6.095116867255004e-07
+        }
+      ]
+    },
+    "dissolution_q30_pct": {
+      "first_order": [
+        {
+          "variable": "force_kn",
+          "value": 0.014513099934245812
+        },
+        {
+          "variable": "mcc_fraction",
+          "value": -9.423318687659455e-05
+        },
+        {
+          "variable": "lactose_fraction",
+          "value": 0.0004353503147490262
+        },
+        {
+          "variable": "mgst_fraction",
+          "value": 0.2506695425754971
+        },
+        {
+          "variable": "ccs_fraction",
+          "value": 0.005594441229178356
+        },
+        {
+          "variable": "dwell_ms",
+          "value": 0.0
+        }
+      ],
+      "total_order": [
+        {
+          "variable": "force_kn",
+          "value": 0.014107688782055778
+        },
+        {
+          "variable": "mcc_fraction",
+          "value": 9.607747176325931e-05
+        },
+        {
+          "variable": "lactose_fraction",
+          "value": 0.00043963993205119336
+        },
+        {
+          "variable": "mgst_fraction",
+          "value": 0.2516064407296297
+        },
+        {
+          "variable": "ccs_fraction",
+          "value": 0.0060199870677179685
+        },
+        {
+          "variable": "dwell_ms",
+          "value": 0.0
+        }
+      ]
+    }
+  },
+  "note": "Saltelli/Sobol indices for the reduced-order simulator; not a causal decomposition."
+}

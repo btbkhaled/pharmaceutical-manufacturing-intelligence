@@ -15,9 +15,9 @@ All notable changes to this project are documented here.
 - Bootstrap 95% confidence intervals and SHAP attribution.
 - Five-objective NSGA-II optimisation of a virtual 25% paracetamol tablet.
 - Nine OOS scenarios with Monte Carlo risk ranking.
-- Nine-page Streamlit dashboard with provenance badges.
+- Nine-route Next.js 16 dashboard with live in-browser simulation, provenance badges and responsive layout.
 - Technical report, model cards, data cards, quality plan, risk register and validation roadmap.
-- Unit and integration tests, including Streamlit AppTest.
+- Unit and integration tests, plus a production Next.js build.
 
 ### Known limitations
 - FDT hardness and friability do not beat the mean baseline.

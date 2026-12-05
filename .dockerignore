@@ -5,7 +5,10 @@ data/interim
 data/processed
 mlruns
 marketing
-node_modules
+dashboard/node_modules
+dashboard/.next
+dashboard/.vercel
+**/__pycache__
 *.zip
 *.xlsx
 *.parquet

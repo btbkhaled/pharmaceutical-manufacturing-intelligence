@@ -33,7 +33,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from xgboost import XGBRegressor
 
-from pharma_intel.config import APP_DATA, REPORTS, SEED
+from pharma_intel.config import REPORTS, SEED
 from pharma_intel.data import load_fdt, load_lek
 
 FDT_TARGETS = {
@@ -412,7 +412,6 @@ def train_lek() -> dict[str, Any]:
 
 
 def main() -> None:
-    APP_DATA.mkdir(parents=True, exist_ok=True)
     (REPORTS / "benchmarks").mkdir(parents=True, exist_ok=True)
     (REPORTS / "models").mkdir(parents=True, exist_ok=True)
     fdt = train_fdt()

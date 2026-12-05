@@ -1,8 +1,6 @@
 services:
   dashboard:
     build: .
-    image: pharma-intel:local
+    image: pharma-intel-dashboard:local
     ports:
-      - "8501:8501"
-    environment:
-      - STREAMLIT_SERVER_HEADLESS=true
+      - "3000:3000"

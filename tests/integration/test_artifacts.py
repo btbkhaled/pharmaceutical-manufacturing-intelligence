@@ -7,7 +7,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "processed"
-APP = ROOT / "app" / "data"
+APP = ROOT / "dashboard" / "src" / "data"
 
 
 def test_processed_counts() -> None:

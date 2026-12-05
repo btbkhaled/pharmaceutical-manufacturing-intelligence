@@ -1,0 +1,7 @@
+{
+  "method": "5-fold cross-conformal on the training period; 90% target coverage",
+  "q90_abs_residual": 0.23887114261441658,
+  "coverage": 0.9668874172185431,
+  "mean_width_mpa": 0.47774216532707214,
+  "n_test": 302
+}

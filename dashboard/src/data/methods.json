@@ -1,0 +1,46 @@
+{
+  "equations": [
+    {
+      "name": "Heckel densification",
+      "latex": "\\\\ln(1/(1-D)) = K P + A"
+    },
+    {
+      "name": "Ryshkewitch\u2013Duckworth",
+      "latex": "\\\\sigma_t = \\\\sigma_0 e^{-k_b \\\\varepsilon}"
+    },
+    {
+      "name": "Fell\u2013Newton hardness",
+      "latex": "\\\\sigma_t = 2F/(\\\\pi D t)"
+    },
+    {
+      "name": "Weibull dissolution",
+      "latex": "Q(t) = Q_\\\\infty(1-e^{-(t/\\\\tau)^\\\\beta})"
+    },
+    {
+      "name": "USP <905> acceptance value",
+      "latex": "AV = |M-\\\\bar X| + k s"
+    }
+  ],
+  "validation_roadmap": [
+    "3 robust candidates + 1 control",
+    "3 compression forces (8, 14, 20 kN)",
+    "3 replicates per condition (~76 tablets)",
+    "weight, thickness, diameter, hardness, friability, DT, Q30",
+    "pre-registered limits; mixed-model analysis"
+  ],
+  "limitations": [
+    "No GMP validation or regulatory submission.",
+    "Riga absolute tensile transfer fails (MAE 5.9 MPa).",
+    "FDT hardness and friability do not beat the mean baseline.",
+    "Lek is one product family; only released batches.",
+    "Dissolution virtual profile is illustrative.",
+    "No real OOS events; probability ranking is exploratory.",
+    "Capping index is a heuristic, not a failure criterion.",
+    "SHAP is attribution, not causation."
+  ],
+  "budget": {
+    "downloaded_gb": 1.47,
+    "cap_gb": 1.9,
+    "zenodo_full_gb": 16.9
+  }
+}

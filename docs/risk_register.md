@@ -15,7 +15,7 @@ occurrence (O) and detection (D) are 1–5; RPN = S × O × D.
 | R8 | Mixture-rule extrapolation | Virtual tablet outside calibration | 4 | 4 | 2 | 32 | Applicability-domain warning; API/lactose anchors |
 | R9 | Data licence ambiguity (Lek) | Redistribution problem | 4 | 2 | 1 | 8 | Derived aggregates only; no raw CSV |
 | R10 | Data budget creep | Repo bloat | 2 | 2 | 1 | 4 | CI `du -sh`; hard cap 1.9 GB |
-| R11 | Streamlit/Vercel mismatch | Deployment confusion | 2 | 3 | 1 | 6 | Streamlit Cloud; optional static mirror |
+| R11 | Vercel deployment drift | Stale build or wrong URL | 2 | 2 | 1 | 4 | Deploy from `dashboard/`; set `NEXT_PUBLIC_APP_URL`; verify OG metadata |
 | R12 | Overclaiming GMP | Reputational/regulatory risk | 5 | 2 | 1 | 10 | Persistent disclaimer; vocabulary control |
 
 ## Highest-priority controls

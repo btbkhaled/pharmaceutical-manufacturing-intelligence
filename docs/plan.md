@@ -32,7 +32,7 @@ claiming GMP validation.
 6. Explainability.
 7. Multi-objective optimisation.
 8. OOS scenarios and risk ranking.
-9. Streamlit dashboard.
+9. Next.js 16 / Vercel dashboard with live in-browser simulation.
 10. Technical report, model cards, data cards and acceptance checklist.
 11. Tests, CI, Docker and marketing.
 

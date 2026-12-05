@@ -95,7 +95,7 @@ retained for provenance but is not required by the V1 models.
 
 ---
 
-## 5. Dashboard JSON (`app/data/`)
+## 5. Dashboard JSON (`dashboard/src/data/`)
 
 | File | Content |
 |---|---|
@@ -109,4 +109,4 @@ retained for provenance but is not required by the V1 models.
 | `oos.json` | Scenario definitions, Monte Carlo summaries, risk ranking |
 | `fdt_metrics.json`, `lek_metrics.json` | Full metric and SHAP payloads |
 
-No raw batch-level or patient-level data is present in `app/data`.
+No raw batch-level or patient-level data is present in `dashboard/src/data`.

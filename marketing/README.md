@@ -2,13 +2,14 @@
 
 <p align="center">
   <img alt="Research use only" src="https://img.shields.io/badge/research_use_only-not_GMP-b45309?style=flat-square" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs" />
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-deployed-000000?style=flat-square&logo=vercel" />
   <img alt="Python" src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-1.68-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
 </p>
 
 ### A calibrated direct-compression digital twin for tablet quality — real production batches, public experiments, honest uncertainty.
 
-**Live dashboard:** _to be added after deployment_  
+**Live dashboard:** <https://pharmaceutical-manufacturing-intell.vercel.app>  
 **Repository:** `pharmaceutical-manufacturing-intelligence`
 
 ---
@@ -21,23 +22,23 @@
 
 | Overview | Data provenance |
 |:---:|:---:|
-| ![Overview](screenshots/01-overview.png) | ![Data provenance](screenshots/02-data-provenance.png) |
+| ![Overview](dashboard/01-overview.png) | ![Data provenance](dashboard/02-data.png) |
 
-| Formulation explorer | Compression simulator |
+| Formulation studio | Compression lab |
 |:---:|:---:|
-| ![Formulation explorer](screenshots/03-formulation-explorer.png) | ![Compression simulator](screenshots/04-compression-simulator.png) |
+| ![Formulation studio](dashboard/03-formulation.png) | ![Compression lab](dashboard/04-compression.png) |
 
-| Quality prediction | Explainability |
+| Quality models | Explainability |
 |:---:|:---:|
-| ![Quality prediction](screenshots/05-quality-prediction.png) | ![Explainability](screenshots/06-explainability.png) |
+| ![Quality models](dashboard/05-models.png) | ![Explainability](dashboard/06-explainability.png) |
 
-| Optimisation | OOS & risk |
+| Optimization | OOS & risk |
 |:---:|:---:|
-| ![Optimisation](screenshots/07-optimization.png) | ![OOS risk](screenshots/08-oos-risk.png) |
+| ![Optimization](dashboard/07-optimization.png) | ![OOS risk](dashboard/08-risk.png) |
 
 | Methods & limits |
 |:---:|
-| ![Methods](screenshots/09-methods-limits.png) |
+| ![Methods](dashboard/09-methods.png) |
 
 ---
 
@@ -75,7 +76,7 @@ A direct-compression digital twin that predicts tablet quality, finds robust for
 >
 > The negative results are in the product. They define the applicability domain and the next experiment.
 >
-> Stack: Python, scikit-learn, XGBoost, SHAP, Optuna NSGA-II, Streamlit.
+> Stack: Python, scikit-learn, XGBoost, SHAP, Optuna NSGA-II, Next.js.
 >
 > Research use only. Not a GMP-validated system. #pharmaceutical #manufacturing #QbD #digitaltwin #datascience
 
@@ -90,8 +91,8 @@ A direct-compression digital twin that predicts tablet quality, finds robust for
 
 ## Portfolio blurb
 
-**Pharmaceutical Manufacturing Intelligence** — A calibrated direct-compression digital twin that predicts tablet CQAs from formulation and process parameters, quantifies uncertainty and optimises trade-offs. Built with Python, XGBoost, SHAP, Optuna and Streamlit on 1,005 production batches, 1,982 formulations and 18 experimental systems. The project deliberately reports where mechanistic and literature-only models fail — including a negative external transfer — and proposes an experimental validation roadmap instead of overclaiming.
+**Pharmaceutical Manufacturing Intelligence** — A calibrated direct-compression digital twin that predicts tablet CQAs from formulation and process parameters, quantifies uncertainty and optimises trade-offs. Built with Python, XGBoost, SHAP, Optuna and Next.js on 1,005 production batches, 1,982 formulations and 18 experimental systems. The project deliberately reports where mechanistic and literature-only models fail — including a negative external transfer — and proposes an experimental validation roadmap instead of overclaiming.
 
 ## Hashtags
 
-`#PharmaceuticalManufacturing` `#DirectCompression` `#QualityByDesign` `#DigitalTwin` `#Tableting` `#MachineLearning` `#Streamlit` `#XGBoost` `#Optuna`
+`#PharmaceuticalManufacturing` `#DirectCompression` `#QualityByDesign` `#DigitalTwin` `#Tableting` `#MachineLearning` `#Nextjs` `#XGBoost` `#Optuna`

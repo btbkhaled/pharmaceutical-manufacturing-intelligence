@@ -23,7 +23,7 @@ not transfer (MAE 5.9 MPa). Literature-only formulation descriptors do **not** b
 for reported hardness or friability across 124 APIs. These negative results are retained and
 discussed; they define the limits of the evidence.
 
-The deliverable is a reproducible research platform: nine-page Streamlit dashboard, calibrated
+The deliverable is a reproducible research platform: nine-route Next.js dashboard, calibrated
 simulator, quality models, Pareto optimisation, OOS risk scenarios, model/data cards and a proposed
 experimental validation roadmap. It is **not** a GMP-validated system.
 
@@ -254,7 +254,7 @@ not claim compliance, validation or regulatory acceptance. See `docs/regulatory_
 - Seeds and config hashes in artifacts.
 - Group/temporal/external splits documented.
 - Bootstrap CIs and Monte Carlo seeds.
-- 18 tests, including Streamlit AppTest.
+- 15 Python tests and a production Next.js build.
 - `make all` regenerates the pipeline.
 
 ---
