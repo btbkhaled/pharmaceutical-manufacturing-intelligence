@@ -12,10 +12,14 @@ All notable changes to this project are documented here.
 - External Riga transfer test (ranking succeeds; absolute scale fails).
 - Lek temporal models for tensile strength, dissolution and weight RSD.
 - FDT group-CV models for hardness, friability and disintegration.
-- Bootstrap 95% confidence intervals and SHAP attribution.
+- Bootstrap 95% confidence intervals, 90% cross-conformal tensile intervals and SHAP attribution.
+- Proxy low-tensile and high-RSD classifiers with ROC/AUPRC/Brier curves.
+- Real Lek process trajectories and partial-dependence profiles.
+- Global Sobol sensitivity analysis for the virtual tablet simulator.
 - Five-objective NSGA-II optimisation of a virtual 25% paracetamol tablet.
 - Nine OOS scenarios with Monte Carlo risk ranking.
-- Nine-route Next.js 16 dashboard with live in-browser simulation, provenance badges and responsive layout.
+- Nine-route Next.js 16 dashboard with a live in-browser TypeScript simulator, Recharts, provenance badges and responsive layout.
+- Vercel production deployment and Open Graph card.
 - Technical report, model cards, data cards, quality plan, risk register and validation roadmap.
 - Unit and integration tests, plus a production Next.js build.
 

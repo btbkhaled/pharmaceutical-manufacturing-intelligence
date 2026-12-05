@@ -40,6 +40,12 @@
 |:---:|
 | ![Methods](dashboard/09-methods.png) |
 
+### Responsive
+
+| Mobile overview | Mobile formulation studio |
+|:---:|:---:|
+| ![Mobile overview](dashboard/mobile-overview.png) | ![Mobile formulation](dashboard/mobile-formulation.png) |
+
 ---
 
 ## One-line pitch
