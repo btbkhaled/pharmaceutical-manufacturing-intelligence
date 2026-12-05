@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 import pandas as pd
+import pytest
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "processed"
@@ -11,6 +12,8 @@ APP = ROOT / "dashboard" / "src" / "data"
 
 
 def test_processed_counts() -> None:
+    if not (DATA / "fdt_clean.parquet").exists():
+        pytest.skip("processed data are generated locally and gitignored")
     assert len(pd.read_parquet(DATA / "fdt_clean.parquet")) == 1982
     assert len(pd.read_parquet(DATA / "lek_clean.parquet")) == 1005
     assert len(pd.read_parquet(DATA / "riga_clean.parquet")) == 25
