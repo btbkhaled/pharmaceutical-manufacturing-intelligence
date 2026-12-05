@@ -1,0 +1,18 @@
+scenarios:
+  - baseline
+  - low_force
+  - high_force
+  - high_speed
+  - high_mgst
+  - low_mcc
+  - low_disintegrant
+  - high_api
+  - tooling_wear
+severity:
+  hardness: 4
+  friability: 3
+  disintegration: 3
+  dissolution: 5
+  weight_rsd: 2
+  acceptance_value: 2
+  capping: 4

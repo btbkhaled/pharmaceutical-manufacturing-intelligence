@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Pharmaceutical Manufacturing Intelligence"
+authors:
+  - family-names: "Khaled"
+    given-names: ""
+version: 0.1.0
+date-released: 2026-12-05
+license: MIT
+type: software
+abstract: "A reduced-order direct-compression digital twin for tablet quality prediction, multi-objective optimisation and out-of-specification risk assessment. Research use only; not a GMP-validated system."
+keywords:
+  - pharmaceutical manufacturing
+  - direct compression
+  - tablet quality
+  - digital twin
+  - quality by design
+  - machine learning

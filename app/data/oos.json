@@ -1,0 +1,1094 @@
+{
+  "specs": {
+    "tablet_weight_mg": 300.0,
+    "diameter_mm": 9.0,
+    "api_fraction": 0.25,
+    "hardness_min_n": 50.0,
+    "hardness_max_n": 100.0,
+    "friability_max_pct": 1.0,
+    "disintegration_max_s": 900.0,
+    "dissolution_q30_min_pct": 80.0,
+    "weight_rsd_max_pct": 2.0,
+    "acceptance_value_max": 15.0
+  },
+  "severity": {
+    "hardness": 4,
+    "friability": 3,
+    "disintegration": 3,
+    "dissolution": 5,
+    "weight_rsd": 2,
+    "acceptance_value": 2,
+    "capping": 4
+  },
+  "scenarios": [
+    {
+      "id": "baseline",
+      "name": "Baseline virtual tablet",
+      "description": "25% paracetamol, 12 kN, 40 rpm, 40 ms dwell.",
+      "formulation": {
+        "api_fraction": 0.25,
+        "mcc_fraction": 0.405,
+        "lactose_fraction": 0.3,
+        "dcpd_fraction": 0.0,
+        "pgs_fraction": 0.0,
+        "ccs_fraction": 0.03,
+        "mgst_fraction": 0.01,
+        "silica_fraction": 0.005,
+        "api_name": "paracetamol",
+        "api_solubility_mg_ml": 14.0,
+        "api_true_density": 1.293
+      },
+      "process": {
+        "force_kn": 12.0,
+        "precompression_kn": 3.0,
+        "speed_rpm": 40.0,
+        "dwell_ms": 40.0,
+        "punch_diameter_mm": 9.0,
+        "tablet_weight_mg": 300.0,
+        "fill_depth_mm": 8.0
+      },
+      "mc": {
+        "hardness_n": {
+          "mean": 87.0025792409775,
+          "std": 4.806824045711005,
+          "p05": 79.10090037195523,
+          "p50": 86.60786630206903,
+          "p95": 95.0512644648981
+        },
+        "tensile_strength_mpa": {
+          "mean": 1.4690904808992862,
+          "std": 0.08990581507200858,
+          "p05": 1.3186490090419514,
+          "p50": 1.4622454463416377,
+          "p95": 1.617606211407422
+        },
+        "friability_pct": {
+          "mean": 0.21908680285498253,
+          "std": 0.002315167693199575,
+          "p05": 0.21535048464820256,
+          "p50": 0.21920074300593978,
+          "p95": 0.223020837186045
+        },
+        "disintegration_s": {
+          "mean": 50.98339468143987,
+          "std": 4.646902336220639,
+          "p05": 43.723293744978896,
+          "p50": 51.04130106830347,
+          "p95": 58.76213316066223
+        },
+        "dissolution_q30_pct": {
+          "mean": 87.80459109836377,
+          "std": 3.7795366224317704,
+          "p05": 80.64772316277677,
+          "p50": 88.34534993840577,
+          "p95": 92.8747978022939
+        },
+        "weight_rsd_pct": {
+          "mean": 1.3642471484151093,
+          "std": 0.08772905265123128,
+          "p05": 1.2307252112114142,
+          "p50": 1.360982225570174,
+          "p95": 1.5076820384369773
+        },
+        "acceptance_value": {
+          "mean": 3.1840222584319546,
+          "std": 0.7390364591675441,
+          "p05": 1.981895859593105,
+          "p50": 3.1289467602939345,
+          "p95": 4.444722850684156
+        },
+        "capping_risk": {
+          "mean": 0.27976135722023243,
+          "std": 0.05140396629029926,
+          "p05": 0.20112111025103457,
+          "p50": 0.2762867257657245,
+          "p95": 0.36358930108942134
+        }
+      },
+      "probabilities": {
+        "hardness": 0.0034260108902552933,
+        "friability": 0.0,
+        "disintegration": 0.0,
+        "dissolution": 0.019463403176375405,
+        "weight_rsd": 2.1338486533295509e-13,
+        "acceptance_value": 0.0,
+        "capping": 9.158853184754179e-06
+      },
+      "risk": {
+        "hardness": 0.013704043561021173,
+        "friability": 0.0,
+        "disintegration": 0.0,
+        "dissolution": 0.09731701588187702,
+        "weight_rsd": 4.2676973066591017e-13,
+        "acceptance_value": 0.0,
+        "capping": 3.6635412739016715e-05
+      },
+      "max_risk": 0.09731701588187702,
+      "risk_level": "low"
+    },
+    {
+      "id": "low_force",
+      "name": "Low compression force",
+      "description": "6 kN main compression; risk of weak tablets and high friability.",
+      "formulation": {
+        "api_fraction": 0.25,
+        "mcc_fraction": 0.405,
+        "lactose_fraction": 0.3,
+        "dcpd_fraction": 0.0,
+        "pgs_fraction": 0.0,
+        "ccs_fraction": 0.03,
+        "mgst_fraction": 0.01,
+        "silica_fraction": 0.005,
+        "api_name": "paracetamol",
+        "api_solubility_mg_ml": 14.0,
+        "api_true_density": 1.293
+      },
+      "process": {
+        "force_kn": 6.0,
+        "precompression_kn": 3.0,
+        "speed_rpm": 40.0,
+        "dwell_ms": 40.0,
+        "punch_diameter_mm": 9.0,
+        "tablet_weight_mg": 300.0,
+        "fill_depth_mm": 8.0
+      },
+      "mc": {
+        "hardness_n": {
+          "mean": 54.407834807456716,
+          "std": 2.5190974919489,
+          "p05": 50.717056938505394,
+          "p50": 54.200310543043635,
+          "p95": 58.30288371238038
+        },
+        "tensile_strength_mpa": {
+          "mean": 0.8426209029498654,
+          "std": 0.0426230008293399,
+          "p05": 0.7779135274410173,
+          "p50": 0.8378103733995539,
+          "p95": 0.9077384101801828
+        },
+        "friability_pct": {
+          "mean": 0.23955617018879025,
+          "std": 0.0021090098217099516,
+          "p05": 0.23636449143966337,
+          "p50": 0.23967274593154264,
+          "p95": 0.24272474449273193
+        },
+        "disintegration_s": {
+          "mean": 51.395044152500766,
+          "std": 4.623496409319246,
+          "p05": 43.66578091320487,
+          "p50": 51.4223000191321,
+          "p95": 58.719053117104
+        },
+        "dissolution_q30_pct": {
+          "mean": 93.04276864992929,
+          "std": 2.17109490073215,
+          "p05": 89.110058525329,
+          "p50": 93.35303309131987,
+          "p95": 95.8970282719899
+        },
+        "weight_rsd_pct": {
+          "mean": 1.4010364526410604,
+          "std": 0.07641534308018369,
+          "p05": 1.274803318171989,
+          "p50": 1.3980227510884902,
+          "p95": 1.5230825700048674
+        },
+        "acceptance_value": {
+          "mean": 3.267041086788002,
+          "std": 0.7528634726085912,
+          "p05": 2.02931639257003,
+          "p50": 3.2424957779180765,
+          "p95": 4.5652901992014465
+        },
+        "capping_risk": {
+          "mean": 0.901435969518485,
+          "std": 0.03733147951788517,
+          "p05": 0.8448267364172419,
+          "p50": 0.9001473289508363,
+          "p95": 0.9604044206810988
+        }
+      },
+      "probabilities": {
+        "hardness": 0.04007922430324534,
+        "friability": 0.0,
+        "disintegration": 0.0,
+        "dissolution": 9.422537194936353e-10,
+        "weight_rsd": 2.220446049250313e-15,
+        "acceptance_value": 0.0,
+        "capping": 1.0
+      },
+      "risk": {
+        "hardness": 0.16031689721298137,
+        "friability": 0.0,
+        "disintegration": 0.0,
+        "dissolution": 4.711268597468177e-09,
+        "weight_rsd": 4.440892098500626e-15,
+        "acceptance_value": 0.0,
+        "capping": 4.0
+      },
+      "max_risk": 4.0,
+      "risk_level": "high"
+    },
+    {
+      "id": "high_force",
+      "name": "High compression force",
+      "description": "28 kN main compression; risk of capping/lamination and slow dissolution.",
+      "formulation": {
+        "api_fraction": 0.25,
+        "mcc_fraction": 0.405,
+        "lactose_fraction": 0.3,
+        "dcpd_fraction": 0.0,
+        "pgs_fraction": 0.0,
+        "ccs_fraction": 0.03,
+        "mgst_fraction": 0.01,
+        "silica_fraction": 0.005,
+        "api_name": "paracetamol",
+        "api_solubility_mg_ml": 14.0,
+        "api_true_density": 1.293
+      },
+      "process": {
+        "force_kn": 28.0,
+        "precompression_kn": 3.0,
+        "speed_rpm": 40.0,
+        "dwell_ms": 40.0,
+        "punch_diameter_mm": 9.0,
+        "tablet_weight_mg": 300.0,
+        "fill_depth_mm": 8.0
+      },
+      "mc": {
+        "hardness_n": {
+          "mean": 136.14890354110742,
+          "std": 4.54573978370374,
+          "p05": 128.78899875164637,
+          "p50": 136.22766590375795,
+          "p95": 144.22309491611307
+        },
+        "tensile_strength_mpa": {
+          "mean": 2.4778778464088345,
+          "std": 0.08543691431892797,
+          "p05": 2.3417969215636227,
+          "p50": 2.477912100814182,
+          "p95": 2.62859865223382
+        },
+        "friability_pct": {
+          "mean": 0.20112781532208793,
+          "std": 0.0012752624725070605,
+          "p05": 0.19890760353522144,
+          "p50": 0.2010804417954913,
+          "p95": 0.20324290065963208
+        },
+        "disintegration_s": {
+          "mean": 50.60903731221872,
+          "std": 4.420179893475732,
+          "p05": 42.75921714233729,
+          "p50": 50.877269606210774,
+          "p95": 57.55945740236447
+        },
+        "dissolution_q30_pct": {
+          "mean": 79.33426866643332,
+          "std": 5.985988663728133,
+          "p05": 68.47604308085982,
+          "p50": 79.81040408464563,
+          "p95": 88.26961097535018
+        },
+        "weight_rsd_pct": {
+          "mean": 1.3375514271275124,
+          "std": 0.07460713257317933,
+          "p05": 1.2202957064054571,
+          "p50": 1.333936808358765,
+          "p95": 1.4581220466174662
+        },
+        "acceptance_value": {
+          "mean": 3.12369741817522,
+          "std": 0.7311989654646036,
+          "p05": 1.9281654513546849,
+          "p50": 3.0721033717534807,
+          "p95": 4.375770906558778
+        },
+        "capping_risk": {
+          "mean": 0.45087367095663616,
+          "std": 0.06827148798599088,
+          "p05": 0.33885726482158135,
+          "p50": 0.4481234230504282,
+          "p95": 0.5617328964207357
+        }
+      },
+      "probabilities": {
+        "hardness": 0.9999999999999991,
+        "friability": 0.0,
+        "disintegration": 0.0,
+        "dissolution": 0.5442770452210333,
+        "weight_rsd": 0.0,
+        "acceptance_value": 0.0,
+        "capping": 0.23589392708570145
+      },
+      "risk": {
+        "hardness": 3.9999999999999964,
+        "friability": 0.0,
+        "disintegration": 0.0,
+        "dissolution": 2.7213852261051663,
+        "weight_rsd": 0.0,
+        "acceptance_value": 0.0,
+        "capping": 0.9435757083428058
+      },
+      "max_risk": 3.9999999999999964,
+      "risk_level": "high"
+    },
+    {
+      "id": "high_speed",
+      "name": "High turret speed",
+      "description": "80 rpm; shorter dwell and higher weight variability.",
+      "formulation": {
+        "api_fraction": 0.25,
+        "mcc_fraction": 0.405,
+        "lactose_fraction": 0.3,
+        "dcpd_fraction": 0.0,
+        "pgs_fraction": 0.0,
+        "ccs_fraction": 0.03,
+        "mgst_fraction": 0.01,
+        "silica_fraction": 0.005,
+        "api_name": "paracetamol",
+        "api_solubility_mg_ml": 14.0,
+        "api_true_density": 1.293
+      },
+      "process": {
+        "force_kn": 12.0,
+        "precompression_kn": 3.0,
+        "speed_rpm": 80.0,
+        "dwell_ms": 22.0,
+        "punch_diameter_mm": 9.0,
+        "tablet_weight_mg": 300.0,
+        "fill_depth_mm": 8.0
+      },
+      "mc": {
+        "hardness_n": {
+          "mean": 84.49159954617771,
+          "std": 4.237017498882206,
+          "p05": 76.68238394294595,
+          "p50": 84.61393162087654,
+          "p95": 91.17051031460639
+        },
+        "tensile_strength_mpa": {
+          "mean": 1.4265552462438171,
+          "std": 0.07898300293549497,
+          "p05": 1.2779799260307032,
+          "p50": 1.4291612851171127,
+          "p95": 1.5524499018518598
+        },
+        "friability_pct": {
+          "mean": 0.22029951556929306,
+          "std": 0.002126420738097573,
+          "p05": 0.2170673791249972,
+          "p50": 0.2201755027642106,
+          "p95": 0.22434273616693035
+        },
+        "disintegration_s": {
+          "mean": 50.834007431243194,
+          "std": 4.534271253524033,
+          "p05": 43.75388075859725,
+          "p50": 50.8426840339039,
+          "p95": 58.89577642362444
+        },
+        "dissolution_q30_pct": {
+          "mean": 87.96039340625677,
+          "std": 3.727687604956436,
+          "p05": 80.17954657538203,
+          "p50": 88.53080133393638,
+          "p95": 92.69177282561975
+        },
+        "weight_rsd_pct": {
+          "mean": 2.1712887224836743,
+          "std": 0.14417809663820663,
+          "p05": 1.9234404108443468,
+          "p50": 2.1704371401882154,
+          "p95": 2.4129213535436995
+        },
+        "acceptance_value": {
+          "mean": 5.092253927949855,
+          "std": 1.1913336153649803,
+          "p05": 3.165831027753861,
+          "p50": 5.0477352083372455,
+          "p95": 7.099285848472523
+        },
+        "capping_risk": {
+          "mean": 0.2802052941513905,
+          "std": 0.04732370202772427,
+          "p05": 0.20963513950323004,
+          "p50": 0.2764592711020272,
+          "p95": 0.35500242390691855
+        }
+      },
+      "probabilities": {
+        "hardness": 0.0001260012222907836,
+        "friability": 0.0,
+        "disintegration": 0.0,
+        "dissolution": 0.016361008709509628,
+        "weight_rsd": 0.8825903227324169,
+        "acceptance_value": 0.0,
+        "capping": 1.7045450575459142e-06
+      },
+      "risk": {
+        "hardness": 0.0005040048891631344,
+        "friability": 0.0,
+        "disintegration": 0.0,
+        "dissolution": 0.08180504354754814,
+        "weight_rsd": 1.7651806454648338,
+        "acceptance_value": 0.0,
+        "capping": 6.818180230183657e-06
+      },
+      "max_risk": 1.7651806454648338,
+      "risk_level": "medium"
+    },
+    {
+      "id": "high_mgst",
+      "name": "High magnesium stearate",
+      "description": "2% MgSt; lubricant over-blending can reduce strength and slow dissolution.",
+      "formulation": {
+        "api_fraction": 0.25002500250025,
+        "mcc_fraction": 0.394939493949395,
+        "lactose_fraction": 0.3000300030003,
+        "dcpd_fraction": 0.0,
+        "pgs_fraction": 0.0,
+        "ccs_fraction": 0.030003000300030003,
+        "mgst_fraction": 0.020002000200020003,
+        "silica_fraction": 0.005000500050005001,
+        "api_name": "paracetamol",
+        "api_solubility_mg_ml": 14.0,
+        "api_true_density": 1.293
+      },
+      "process": {
+        "force_kn": 12.0,
+        "precompression_kn": 3.0,
+        "speed_rpm": 40.0,
+        "dwell_ms": 40.0,
+        "punch_diameter_mm": 9.0,
+        "tablet_weight_mg": 300.0,
+        "fill_depth_mm": 8.0
+      },
+      "mc": {
+        "hardness_n": {
+          "mean": 72.57529499229885,
+          "std": 3.5335815713056964,
+          "p05": 66.95169086787259,
+          "p50": 72.469819063823,
+          "p95": 78.68197232905271
+        },
+        "tensile_strength_mpa": {
+          "mean": 1.2187048691567761,
+          "std": 0.06555229034792615,
+          "p05": 1.1131556813937669,
+          "p50": 1.2157630578485024,
+          "p95": 1.333519285551777
+        },
+        "friability_pct": {
+          "mean": 0.2267685790560147,
+          "std": 0.0021108563261339783,
+          "p05": 0.22324534124349052,
+          "p50": 0.22677046838250467,
+          "p95": 0.23021773684903374
+        },
+        "disintegration_s": {
+          "mean": 73.6240431419598,
+          "std": 4.482982639886564,
+          "p05": 66.65170151340892,
+          "p50": 73.74785781359549,
+          "p95": 81.29923799821485
+        },
+        "dissolution_q30_pct": {
+          "mean": 46.923370751152525,
+          "std": 13.42769459793277,
+          "p05": 26.20634328649181,
+          "p50": 46.77749498887509,
+          "p95": 66.5368603519224
+        },
+        "weight_rsd_pct": {
+          "mean": 1.374626458428952,
+          "std": 0.07944541524042428,
+          "p05": 1.2456945304918758,
+          "p50": 1.377089371517047,
+          "p95": 1.4968775087368946
+        },
+        "acceptance_value": {
+          "mean": 3.225030310186193,
+          "std": 0.7609007677143852,
+          "p05": 1.9218544759630805,
+          "p50": 3.1991936810446044,
+          "p95": 4.55099852540166
+        },
+        "capping_risk": {
+          "mean": 0.28653094613018537,
+          "std": 0.0460974426516445,
+          "p05": 0.2109879831290381,
+          "p50": 0.28446559433086466,
+          "p95": 0.3619375209439631
+        }
+      },
+      "probabilities": {
+        "hardness": 8.36083424715639e-11,
+        "friability": 0.0,
+        "disintegration": 0.0,
+        "dissolution": 0.9931170366845753,
+        "weight_rsd": 1.7763568394002505e-15,
+        "acceptance_value": 0.0,
+        "capping": 1.8210839999310835e-06
+      },
+      "risk": {
+        "hardness": 3.344333698862556e-10,
+        "friability": 0.0,
+        "disintegration": 0.0,
+        "dissolution": 4.965585183422877,
+        "weight_rsd": 3.552713678800501e-15,
+        "acceptance_value": 0.0,
+        "capping": 7.284335999724334e-06
+      },
+      "max_risk": 4.965585183422877,
+      "risk_level": "high"
+    },
+    {
+      "id": "low_mcc",
+      "name": "Low MCC / high brittle filler",
+      "description": "20% MCC with the balance moved to lactose; lower compactability.",
+      "formulation": {
+        "api_fraction": 0.3125,
+        "mcc_fraction": 0.25625,
+        "lactose_fraction": 0.37499999999999994,
+        "dcpd_fraction": 0.0,
+        "pgs_fraction": 0.0,
+        "ccs_fraction": 0.0375,
+        "mgst_fraction": 0.012499999999999999,
+        "silica_fraction": 0.0062499999999999995,
+        "api_name": "paracetamol",
+        "api_solubility_mg_ml": 14.0,
+        "api_true_density": 1.293
+      },
+      "process": {
+        "force_kn": 12.0,
+        "precompression_kn": 3.0,
+        "speed_rpm": 40.0,
+        "dwell_ms": 40.0,
+        "punch_diameter_mm": 9.0,
+        "tablet_weight_mg": 300.0,
+        "fill_depth_mm": 8.0
+      },
+      "mc": {
+        "hardness_n": {
+          "mean": 62.09033852684822,
+          "std": 3.088549982638165,
+          "p05": 57.53914753698987,
+          "p50": 61.91565009549544,
+          "p95": 67.17394604745607
+        },
+        "tensile_strength_mpa": {
+          "mean": 1.0135047806940873,
+          "std": 0.05557289408999865,
+          "p05": 0.9308315702188481,
+          "p50": 1.0108569702897974,
+          "p95": 1.1051587704024337
+        },
+        "friability_pct": {
+          "mean": 0.23361231043146552,
+          "std": 0.0022032385724792174,
+          "p05": 0.23007242931483943,
+          "p50": 0.23367282382006305,
+          "p95": 0.2369589170257796
+        },
+        "disintegration_s": {
+          "mean": 54.45127817353803,
+          "std": 4.273455435459377,
+          "p05": 46.81418159746836,
+          "p50": 54.5858379181886,
+          "p95": 61.30919458210253
+        },
+        "dissolution_q30_pct": {
+          "mean": 86.06869100974409,
+          "std": 4.127799194787039,
+          "p05": 78.63555562146479,
+          "p50": 86.42388257830183,
+          "p95": 92.37287763282247
+        },
+        "weight_rsd_pct": {
+          "mean": 1.3793010342840857,
+          "std": 0.08306652139840584,
+          "p05": 1.2417704333238984,
+          "p50": 1.3812785003833568,
+          "p95": 1.5251747529738613
+        },
+        "acceptance_value": {
+          "mean": 3.2371560171430205,
+          "std": 0.7629336229027969,
+          "p05": 2.019935695795981,
+          "p50": 3.1776022109643542,
+          "p95": 4.475450474701684
+        },
+        "capping_risk": {
+          "mean": 0.373027061696943,
+          "std": 0.045057285045913394,
+          "p05": 0.2978124982716763,
+          "p50": 0.3741340554287756,
+          "p95": 0.43942907652254193
+        }
+      },
+      "probabilities": {
+        "hardness": 4.5283130472195676e-05,
+        "friability": 0.0,
+        "disintegration": 0.0,
+        "dissolution": 0.07075377658149967,
+        "weight_rsd": 3.941291737419306e-14,
+        "acceptance_value": 0.0,
+        "capping": 0.0024159384731288203
+      },
+      "risk": {
+        "hardness": 0.0001811325218887827,
+        "friability": 0.0,
+        "disintegration": 0.0,
+        "dissolution": 0.35376888290749836,
+        "weight_rsd": 7.882583474838611e-14,
+        "acceptance_value": 0.0,
+        "capping": 0.009663753892515281
+      },
+      "max_risk": 0.35376888290749836,
+      "risk_level": "low"
+    },
+    {
+      "id": "low_disintegrant",
+      "name": "Low disintegrant",
+      "description": "0.5% croscarmellose; slower disintegration and dissolution.",
+      "formulation": {
+        "api_fraction": 0.2501563477173233,
+        "mcc_fraction": 0.42964352720450283,
+        "lactose_fraction": 0.30018761726078796,
+        "dcpd_fraction": 0.0,
+        "pgs_fraction": 0.0,
+        "ccs_fraction": 0.005003126954346466,
+        "mgst_fraction": 0.010006253908692931,
+        "silica_fraction": 0.005003126954346466,
+        "api_name": "paracetamol",
+        "api_solubility_mg_ml": 14.0,
+        "api_true_density": 1.293
+      },
+      "process": {
+        "force_kn": 12.0,
+        "precompression_kn": 3.0,
+        "speed_rpm": 40.0,
+        "dwell_ms": 40.0,
+        "punch_diameter_mm": 9.0,
+        "tablet_weight_mg": 300.0,
+        "fill_depth_mm": 8.0
+      },
+      "mc": {
+        "hardness_n": {
+          "mean": 90.31830190727327,
+          "std": 4.305583456558193,
+          "p05": 83.50136641598257,
+          "p50": 90.3260275468493,
+          "p95": 97.49301146359652
+        },
+        "tensile_strength_mpa": {
+          "mean": 1.5264370627522743,
+          "std": 0.07967602688509687,
+          "p05": 1.399707735908402,
+          "p50": 1.528770722443232,
+          "p95": 1.658992364793965
+        },
+        "friability_pct": {
+          "mean": 0.21751141664262832,
+          "std": 0.001963408909579755,
+          "p05": 0.2143130547596784,
+          "p50": 0.21745249589248145,
+          "p95": 0.22073134616298745
+        },
+        "disintegration_s": {
+          "mean": 60.85755277020991,
+          "std": 5.475055880714336,
+          "p05": 52.09504113933091,
+          "p50": 60.5304058062724,
+          "p95": 70.05682783373673
+        },
+        "dissolution_q30_pct": {
+          "mean": 78.21428035167887,
+          "std": 6.910452570475775,
+          "p05": 65.30943757300388,
+          "p50": 79.2928541505726,
+          "p95": 87.58227150257706
+        },
+        "weight_rsd_pct": {
+          "mean": 1.3680286112295812,
+          "std": 0.0862974598382952,
+          "p05": 1.214273614699706,
+          "p50": 1.3758998606433899,
+          "p95": 1.4872836136172771
+        },
+        "acceptance_value": {
+          "mean": 3.211377730399771,
+          "std": 0.7529960116143821,
+          "p05": 1.985492500515226,
+          "p50": 3.182515853550769,
+          "p95": 4.444989011840403
+        },
+        "capping_risk": {
+          "mean": 0.27570427187715124,
+          "std": 0.04284210008770853,
+          "p05": 0.21318087451272277,
+          "p50": 0.27309037744719683,
+          "p95": 0.35440272880558676
+        }
+      },
+      "probabilities": {
+        "hardness": 0.012267771901688596,
+        "friability": 0.0,
+        "disintegration": 0.0,
+        "dissolution": 0.6019541694265935,
+        "weight_rsd": 1.2112533198660458e-13,
+        "acceptance_value": 0.0,
+        "capping": 8.23119168380515e-08
+      },
+      "risk": {
+        "hardness": 0.04907108760675438,
+        "friability": 0.0,
+        "disintegration": 0.0,
+        "dissolution": 3.009770847132968,
+        "weight_rsd": 2.4225066397320916e-13,
+        "acceptance_value": 0.0,
+        "capping": 3.29247667352206e-07
+      },
+      "max_risk": 3.009770847132968,
+      "risk_level": "high"
+    },
+    {
+      "id": "high_api",
+      "name": "High drug load",
+      "description": "40% paracetamol; poorer compactability and higher capping risk.",
+      "formulation": {
+        "api_fraction": 0.4,
+        "mcc_fraction": 0.324,
+        "lactose_fraction": 0.23999999999999996,
+        "dcpd_fraction": 0.0,
+        "pgs_fraction": 0.0,
+        "ccs_fraction": 0.023999999999999997,
+        "mgst_fraction": 0.008,
+        "silica_fraction": 0.004,
+        "api_name": "paracetamol",
+        "api_solubility_mg_ml": 14.0,
+        "api_true_density": 1.293
+      },
+      "process": {
+        "force_kn": 12.0,
+        "precompression_kn": 3.0,
+        "speed_rpm": 40.0,
+        "dwell_ms": 40.0,
+        "punch_diameter_mm": 9.0,
+        "tablet_weight_mg": 300.0,
+        "fill_depth_mm": 8.0
+      },
+      "mc": {
+        "hardness_n": {
+          "mean": 66.46434951146574,
+          "std": 3.221777618343585,
+          "p05": 61.18688111907188,
+          "p50": 66.32064119684844,
+          "p95": 71.52035850952537
+        },
+        "tensile_strength_mpa": {
+          "mean": 1.0752735680363747,
+          "std": 0.057605360976491535,
+          "p05": 0.9832889669482741,
+          "p50": 1.0729437179078753,
+          "p95": 1.1672296523481693
+        },
+        "friability_pct": {
+          "mean": 0.2305997467215613,
+          "std": 0.0021365375415221717,
+          "p05": 0.2273408875782478,
+          "p50": 0.23063340561974832,
+          "p95": 0.23420048501695812
+        },
+        "disintegration_s": {
+          "mean": 48.76221439764203,
+          "std": 4.528086053798115,
+          "p05": 41.66007763623502,
+          "p50": 48.63940300868104,
+          "p95": 56.397587072931344
+        },
+        "dissolution_q30_pct": {
+          "mean": 90.35205155130558,
+          "std": 2.865602381218509,
+          "p05": 85.20434595997037,
+          "p50": 90.64463789375998,
+          "p95": 94.21213674824186
+        },
+        "weight_rsd_pct": {
+          "mean": 1.3701728559783983,
+          "std": 0.07459652951988116,
+          "p05": 1.2520213522059487,
+          "p50": 1.3726628046107927,
+          "p95": 1.4880020821226754
+        },
+        "acceptance_value": {
+          "mean": 3.2227041896383586,
+          "std": 0.757754402055744,
+          "p05": 2.009654446198622,
+          "p50": 3.1836864889848755,
+          "p95": 4.569303000857579
+        },
+        "capping_risk": {
+          "mean": 0.36720795505467346,
+          "std": 0.04588014672524602,
+          "p05": 0.29244033906395595,
+          "p50": 0.3670291636614778,
+          "p95": 0.43682557132643246
+        }
+      },
+      "probabilities": {
+        "hardness": 1.6079757692022412e-07,
+        "friability": 0.0,
+        "disintegration": 0.0,
+        "dissolution": 0.00015161670458430088,
+        "weight_rsd": 0.0,
+        "acceptance_value": 0.0,
+        "capping": 0.0018998746563545499
+      },
+      "risk": {
+        "hardness": 6.431903076808965e-07,
+        "friability": 0.0,
+        "disintegration": 0.0,
+        "dissolution": 0.0007580835229215044,
+        "weight_rsd": 0.0,
+        "acceptance_value": 0.0,
+        "capping": 0.0075994986254181995
+      },
+      "max_risk": 0.0075994986254181995,
+      "risk_level": "low"
+    },
+    {
+      "id": "tooling_wear",
+      "name": "Tooling wear",
+      "description": "Punch diameter reduced by 0.1 mm at constant force; higher pressure.",
+      "formulation": {
+        "api_fraction": 0.25,
+        "mcc_fraction": 0.405,
+        "lactose_fraction": 0.3,
+        "dcpd_fraction": 0.0,
+        "pgs_fraction": 0.0,
+        "ccs_fraction": 0.03,
+        "mgst_fraction": 0.01,
+        "silica_fraction": 0.005,
+        "api_name": "paracetamol",
+        "api_solubility_mg_ml": 14.0,
+        "api_true_density": 1.293
+      },
+      "process": {
+        "force_kn": 12.0,
+        "precompression_kn": 3.0,
+        "speed_rpm": 40.0,
+        "dwell_ms": 40.0,
+        "punch_diameter_mm": 8.9,
+        "tablet_weight_mg": 300.0,
+        "fill_depth_mm": 8.0
+      },
+      "mc": {
+        "hardness_n": {
+          "mean": 89.6692745137978,
+          "std": 4.223379145656609,
+          "p05": 82.74962286908017,
+          "p50": 89.73517825433086,
+          "p95": 96.62826819009383
+        },
+        "tensile_strength_mpa": {
+          "mean": 1.502492998625532,
+          "std": 0.07815935794936893,
+          "p05": 1.3729730909429638,
+          "p50": 1.50268875650708,
+          "p95": 1.6295133825046333
+        },
+        "friability_pct": {
+          "mean": 0.21780955565862722,
+          "std": 0.001954799338886289,
+          "p05": 0.21467650119708825,
+          "p50": 0.21772452497322253,
+          "p95": 0.22111194905823756
+        },
+        "disintegration_s": {
+          "mean": 51.0305890373321,
+          "std": 4.720749626307227,
+          "p05": 43.20149545693647,
+          "p50": 50.756325888692515,
+          "p95": 58.85869730511515
+        },
+        "dissolution_q30_pct": {
+          "mean": 87.3665429159763,
+          "std": 4.225983828321006,
+          "p05": 79.2010151465526,
+          "p50": 88.14793246850135,
+          "p95": 93.1147618726527
+        },
+        "weight_rsd_pct": {
+          "mean": 1.3693340189694292,
+          "std": 0.08604225105013606,
+          "p05": 1.2311829122263631,
+          "p50": 1.37141846056808,
+          "p95": 1.528492524584036
+        },
+        "acceptance_value": {
+          "mean": 3.2294985966605565,
+          "std": 0.7577916903351282,
+          "p05": 2.018534374556601,
+          "p50": 3.2007832486170296,
+          "p95": 4.492127585754799
+        },
+        "capping_risk": {
+          "mean": 0.25280314192240977,
+          "std": 0.04869680262814952,
+          "p05": 0.1740965781834371,
+          "p50": 0.2521238716477961,
+          "p95": 0.32850767738084546
+        }
+      },
+      "probabilities": {
+        "hardness": 0.0072209370228948355,
+        "friability": 0.0,
+        "disintegration": 0.0,
+        "dissolution": 0.04065331151687007,
+        "weight_rsd": 1.1535217225855376e-13,
+        "acceptance_value": 0.0,
+        "capping": 1.9248431382123954e-07
+      },
+      "risk": {
+        "hardness": 0.028883748091579342,
+        "friability": 0.0,
+        "disintegration": 0.0,
+        "dissolution": 0.20326655758435036,
+        "weight_rsd": 2.3070434451710753e-13,
+        "acceptance_value": 0.0,
+        "capping": 7.699372552849582e-07
+      },
+      "max_risk": 0.20326655758435036,
+      "risk_level": "low"
+    }
+  ],
+  "ranking": [
+    {
+      "id": "high_mgst",
+      "name": "High magnesium stearate",
+      "max_risk": 4.965585183422877,
+      "risk_level": "high",
+      "p_hardness": 8.36083424715639e-11,
+      "p_friability": 0.0,
+      "p_disintegration": 0.0,
+      "p_dissolution": 0.9931170366845753,
+      "p_weight_rsd": 1.7763568394002505e-15,
+      "p_acceptance_value": 0.0,
+      "p_capping": 1.8210839999310835e-06
+    },
+    {
+      "id": "low_force",
+      "name": "Low compression force",
+      "max_risk": 4.0,
+      "risk_level": "high",
+      "p_hardness": 0.04007922430324534,
+      "p_friability": 0.0,
+      "p_disintegration": 0.0,
+      "p_dissolution": 9.422537194936353e-10,
+      "p_weight_rsd": 2.220446049250313e-15,
+      "p_acceptance_value": 0.0,
+      "p_capping": 1.0
+    },
+    {
+      "id": "high_force",
+      "name": "High compression force",
+      "max_risk": 3.9999999999999964,
+      "risk_level": "high",
+      "p_hardness": 0.9999999999999991,
+      "p_friability": 0.0,
+      "p_disintegration": 0.0,
+      "p_dissolution": 0.5442770452210333,
+      "p_weight_rsd": 0.0,
+      "p_acceptance_value": 0.0,
+      "p_capping": 0.23589392708570145
+    },
+    {
+      "id": "low_disintegrant",
+      "name": "Low disintegrant",
+      "max_risk": 3.009770847132968,
+      "risk_level": "high",
+      "p_hardness": 0.012267771901688596,
+      "p_friability": 0.0,
+      "p_disintegration": 0.0,
+      "p_dissolution": 0.6019541694265935,
+      "p_weight_rsd": 1.2112533198660458e-13,
+      "p_acceptance_value": 0.0,
+      "p_capping": 8.23119168380515e-08
+    },
+    {
+      "id": "high_speed",
+      "name": "High turret speed",
+      "max_risk": 1.7651806454648338,
+      "risk_level": "medium",
+      "p_hardness": 0.0001260012222907836,
+      "p_friability": 0.0,
+      "p_disintegration": 0.0,
+      "p_dissolution": 0.016361008709509628,
+      "p_weight_rsd": 0.8825903227324169,
+      "p_acceptance_value": 0.0,
+      "p_capping": 1.7045450575459142e-06
+    },
+    {
+      "id": "low_mcc",
+      "name": "Low MCC / high brittle filler",
+      "max_risk": 0.35376888290749836,
+      "risk_level": "low",
+      "p_hardness": 4.5283130472195676e-05,
+      "p_friability": 0.0,
+      "p_disintegration": 0.0,
+      "p_dissolution": 0.07075377658149967,
+      "p_weight_rsd": 3.941291737419306e-14,
+      "p_acceptance_value": 0.0,
+      "p_capping": 0.0024159384731288203
+    },
+    {
+      "id": "tooling_wear",
+      "name": "Tooling wear",
+      "max_risk": 0.20326655758435036,
+      "risk_level": "low",
+      "p_hardness": 0.0072209370228948355,
+      "p_friability": 0.0,
+      "p_disintegration": 0.0,
+      "p_dissolution": 0.04065331151687007,
+      "p_weight_rsd": 1.1535217225855376e-13,
+      "p_acceptance_value": 0.0,
+      "p_capping": 1.9248431382123954e-07
+    },
+    {
+      "id": "baseline",
+      "name": "Baseline virtual tablet",
+      "max_risk": 0.09731701588187702,
+      "risk_level": "low",
+      "p_hardness": 0.0034260108902552933,
+      "p_friability": 0.0,
+      "p_disintegration": 0.0,
+      "p_dissolution": 0.019463403176375405,
+      "p_weight_rsd": 2.1338486533295509e-13,
+      "p_acceptance_value": 0.0,
+      "p_capping": 9.158853184754179e-06
+    },
+    {
+      "id": "high_api",
+      "name": "High drug load",
+      "max_risk": 0.0075994986254181995,
+      "risk_level": "low",
+      "p_hardness": 1.6079757692022412e-07,
+      "p_friability": 0.0,
+      "p_disintegration": 0.0,
+      "p_dissolution": 0.00015161670458430088,
+      "p_weight_rsd": 0.0,
+      "p_acceptance_value": 0.0,
+      "p_capping": 0.0018998746563545499
+    }
+  ],
+  "notes": [
+    "Model-based probabilities; no real OOS event is available for validation.",
+    "The Lek production dataset contains only released batches.",
+    "Risk scores are exploratory and must not be used for batch release."
+  ]
+}

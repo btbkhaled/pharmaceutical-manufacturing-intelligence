@@ -1,0 +1,82 @@
+"""Reproducible DAG for the Pharmaceutical Manufacturing Intelligence project."""
+
+from pathlib import Path
+
+ROOT = Path(workflow.basedir).parent
+REPORTS = ROOT / "reports" / "benchmarks"
+
+
+rule all:
+    input:
+        REPORTS / "calibration.json",
+        REPORTS / "fdt_metrics.json",
+        REPORTS / "lek_metrics.json",
+        REPORTS / "simulator_validation.json",
+        REPORTS / "optimization.json",
+        REPORTS / "oos.json",
+        ROOT / "app" / "data" / "overview.json",
+
+
+rule prepare:
+    output:
+        ROOT / "data" / "processed" / "fdt_clean.parquet",
+        ROOT / "data" / "processed" / "lek_clean.parquet",
+    shell:
+        "cd {ROOT} && uv run python scripts/prepare_data.py"
+
+
+rule calibrate:
+    input:
+        ROOT / "data" / "processed" / "fdt_clean.parquet",
+    output:
+        REPORTS / "calibration.json",
+    shell:
+        "cd {ROOT} && uv run python -m pharma_intel.calibration"
+
+
+rule models:
+    input:
+        ROOT / "data" / "processed" / "fdt_clean.parquet",
+        ROOT / "data" / "processed" / "lek_clean.parquet",
+    output:
+        REPORTS / "fdt_metrics.json",
+        REPORTS / "lek_metrics.json",
+    shell:
+        "cd {ROOT} && uv run python -m pharma_intel.models"
+
+
+rule validate:
+    input:
+        REPORTS / "calibration.json",
+    output:
+        REPORTS / "simulator_validation.json",
+    shell:
+        "cd {ROOT} && uv run python -m pharma_intel.validation"
+
+
+rule optimize:
+    input:
+        REPORTS / "calibration.json",
+    output:
+        REPORTS / "optimization.json",
+    shell:
+        "cd {ROOT} && uv run python -m pharma_intel.optimization"
+
+
+rule oos:
+    input:
+        REPORTS / "calibration.json",
+    output:
+        REPORTS / "oos.json",
+    shell:
+        "cd {ROOT} && uv run python -m pharma_intel.oos"
+
+
+rule dashboard:
+    input:
+        REPORTS / "optimization.json",
+        REPORTS / "oos.json",
+    output:
+        ROOT / "app" / "data" / "overview.json",
+    shell:
+        "cd {ROOT} && uv run python -m pharma_intel.export_dashboard"

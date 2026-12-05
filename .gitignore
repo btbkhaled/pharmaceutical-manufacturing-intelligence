@@ -1,0 +1,36 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Data
+data/raw/
+data/interim/
+data/processed/
+!data/processed/.gitkeep
+mlruns/
+logs/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Marketing generated
+marketing/node_modules/
+
+# Model binaries (regenerated; not shipped)
+reports/models/

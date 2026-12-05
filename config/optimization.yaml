@@ -1,0 +1,18 @@
+n_trials: 4000
+seed: 20261205
+bounds:
+  mcc: [0.15, 0.55]
+  lactose: [0.05, 0.45]
+  dcpd: [0.00, 0.25]
+  ccs: [0.01, 0.05]
+  mgst: [0.0025, 0.02]
+  silica: [0.00, 0.01]
+  force_kn: [8, 25]
+  speed_rpm: [20, 80]
+  dwell_ms: [10, 80]
+objectives:
+  - maximize hardness
+  - minimize friability
+  - minimize disintegration
+  - maximize Q30
+  - minimize constraint violation

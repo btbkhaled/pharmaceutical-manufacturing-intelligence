@@ -1,0 +1,79 @@
+{
+  "heckel_k": {
+    "target": "heckel_k",
+    "log_scale": true,
+    "estimator": "linear",
+    "intercept": -15.097478793454233,
+    "coefficients": {
+      "mcc_fraction": 9.779213060713502,
+      "dcpd_fraction": 8.972986474165333,
+      "pgs_fraction": 9.095557562286059
+    },
+    "loo_r2": 0.20865256460082648,
+    "loo_mae": 0.0007622643376549669,
+    "n": 13
+  },
+  "heckel_a": {
+    "target": "heckel_a",
+    "log_scale": false,
+    "estimator": "linear",
+    "intercept": -4.595776131954735,
+    "coefficients": {
+      "mcc_fraction": 5.513397879055293,
+      "dcpd_fraction": 5.856423667638715,
+      "pgs_fraction": 5.595589490242167
+    },
+    "loo_r2": 0.4453133061185156,
+    "loo_mae": 0.07610894727962472,
+    "n": 13
+  },
+  "sigma0": {
+    "target": "sigma0_diam",
+    "log_scale": true,
+    "estimator": "huber",
+    "intercept": -12.043624971131301,
+    "coefficients": {
+      "mcc_fraction": 15.076635239194731,
+      "dcpd_fraction": 14.899314061862556,
+      "pgs_fraction": 15.292812588042844
+    },
+    "loo_r2": -0.1369189981523744,
+    "loo_mae": 10.203967443874335,
+    "n": 12
+  },
+  "kb": {
+    "target": "kb_diam",
+    "log_scale": true,
+    "estimator": "huber",
+    "intercept": -5.463634829044394,
+    "coefficients": {
+      "mcc_fraction": 7.343000377523639,
+      "dcpd_fraction": 8.123907431493219,
+      "pgs_fraction": 7.879531202485705
+    },
+    "loo_r2": 0.6571720609425782,
+    "loo_mae": 1.2274625786010838,
+    "n": 12
+  },
+  "strain_rate_exponent": 0.05,
+  "elastic_recovery_intercept": 2.8134507041472263,
+  "elastic_recovery_mcc": 5.678494446373749,
+  "elastic_recovery_force": 0.3749704594348388,
+  "friability_intercept": -0.6678878451160025,
+  "friability_hardness_exponent": -0.19049654262686133,
+  "disintegration_intercept": 3.6185475661706574,
+  "disintegration_hardness_exponent": -0.013616089496499777,
+  "reference_hardness_n": 50.0,
+  "reference_friability_pct": 0.24338403253497282,
+  "reference_disintegration_s": 35.349389103327454,
+  "lubricant_penalty_per_pct": 0.15,
+  "notes": [
+    "Heckel and Ryshkewitch-Duckworth mixture rules are linear on log scale.",
+    "Strain-rate exponent is estimated from the five Riga formulations with fixed effects.",
+    "Elastic recovery is a log-force regression on the Riga data.",
+    "Friability and disintegration elasticities are cross-study empirical multipliers; they are not mechanistic laws.",
+    "Riga strain-rate exploratory fit R2 = 0.788; the final exponent is fixed at 0.05 because Riga cannot identify it independently of formulation.",
+    "Riga elastic-recovery fit R2 = 0.714.",
+    "Lubricant penalty is a literature-informed sensitivity parameter, not a fitted value."
+  ]
+}

@@ -1,0 +1,11 @@
+.git
+.venv
+data/raw
+data/interim
+data/processed
+mlruns
+marketing
+node_modules
+*.zip
+*.xlsx
+*.parquet

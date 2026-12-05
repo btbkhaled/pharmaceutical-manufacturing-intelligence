@@ -1,0 +1,9 @@
+# Streamlit dashboard runtime dependencies.
+# The full research pipeline is installed with `uv sync --extra dev`.
+joblib==1.6.0
+numpy==2.5.5
+pandas==2.3.3
+plotly==6.9.0
+scikit-learn==1.9.1
+scipy==1.18.1
+streamlit==1.68.0

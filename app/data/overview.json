@@ -1,0 +1,84 @@
+{
+  "headline": {
+    "fdt_formulations": 1982,
+    "fdt_apis": 124,
+    "lek_batches": 1005,
+    "zenodo_formulations": 13,
+    "riga_formulations": 5,
+    "riga_replicates": 25,
+    "calibration_rules": 4,
+    "data_budget_gb": 1.9
+  },
+  "key_results": {
+    "lek_tensile_mae": 0.10132909685200853,
+    "lek_tensile_r2": 0.7616080344608648,
+    "lek_dissolution_mae": 2.435213412747209,
+    "fdt_dt_mae": 24.833561883853697,
+    "fdt_dt_r2": 0.18048212968577948,
+    "zenodo_density_r2": 0.8020252473429098,
+    "zenodo_tensile_r2": 0.532098549227989,
+    "riga_tensile_spearman": 0.8738461538461537,
+    "riga_hardness_spearman": 0.9192307692307692
+  },
+  "default_virtual_tablet": {
+    "formulation": {
+      "api_fraction": 0.25,
+      "mcc_fraction": 0.405,
+      "lactose_fraction": 0.3,
+      "dcpd_fraction": 0.0,
+      "pgs_fraction": 0.0,
+      "ccs_fraction": 0.03,
+      "mgst_fraction": 0.01,
+      "silica_fraction": 0.005,
+      "api_name": "paracetamol",
+      "api_solubility_mg_ml": 14.0,
+      "api_true_density": 1.293
+    },
+    "process": {
+      "force_kn": 12.0,
+      "precompression_kn": 3.0,
+      "speed_rpm": 40.0,
+      "dwell_ms": 40.0,
+      "punch_diameter_mm": 9.0,
+      "tablet_weight_mg": 300.0,
+      "fill_depth_mm": 8.0
+    },
+    "prediction": {
+      "porosity": 0.24801503407521586,
+      "relative_density": 0.7519849659247841,
+      "tensile_strength_mpa": 1.4663921132316353,
+      "hardness_n": 86.8747589685016,
+      "thickness_mm": 4.190647294583604,
+      "friability_pct": 0.21907229836190376,
+      "disintegration_s": 50.92908943701314,
+      "dissolution_q30_pct": 88.40701143543308,
+      "weight_rsd_pct": 1.3688090204451295,
+      "acceptance_value": 2.8564181468102023,
+      "capping_risk": 0.28015034075215856,
+      "true_density_g_cm3": 1.4964288980564873,
+      "compaction_pressure_mpa": 188.6280807015056,
+      "elastic_recovery_pct": 9.61288646814666,
+      "strain_rate_factor": 0.9889048329050316,
+      "lubricant_factor": 0.8607079764250578,
+      "notes": [
+        "Reduced-order mechanistic simulator; not a DEM/FEM model.",
+        "API and lactose parameters are conservative literature anchors, not fitted values.",
+        "Dissolution Q30 is illustrative and not a validated profile."
+      ]
+    },
+    "mcs_class": "A \u2014 direct compression plausible"
+  },
+  "calibration": {
+    "heckel_k_loo_r2": 0.20865256460082648,
+    "heckel_a_loo_r2": 0.4453133061185156,
+    "sigma0_loo_r2": -0.1369189981523744,
+    "kb_loo_r2": 0.6571720609425782,
+    "strain_rate_exponent": 0.05
+  },
+  "claims": {
+    "research_use_only": true,
+    "gmp_validated": false,
+    "real_oos_events": false,
+    "independent_riga_transfer": true
+  }
+}

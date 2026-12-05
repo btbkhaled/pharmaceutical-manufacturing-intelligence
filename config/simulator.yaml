@@ -1,0 +1,26 @@
+default:
+  formulation:
+    api_fraction: 0.25
+    mcc_fraction: 0.405
+    lactose_fraction: 0.30
+    dcpd_fraction: 0.0
+    pgs_fraction: 0.0
+    ccs_fraction: 0.03
+    mgst_fraction: 0.01
+    silica_fraction: 0.005
+  process:
+    force_kn: 12.0
+    precompression_kn: 3.0
+    speed_rpm: 40.0
+    dwell_ms: 40.0
+    punch_diameter_mm: 9.0
+    tablet_weight_mg: 300.0
+    fill_depth_mm: 8.0
+qtpp:
+  hardness_min_n: 50
+  hardness_max_n: 100
+  friability_max_pct: 1.0
+  disintegration_max_s: 900
+  dissolution_q30_min_pct: 80
+  weight_rsd_max_pct: 2.0
+  acceptance_value_max: 15

@@ -1,0 +1,72 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pharma-intel"
+version = "0.1.0"
+description = "Pharmaceutical manufacturing intelligence: a calibrated direct-compression digital twin for tablet quality prediction, optimization and risk assessment."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "MIT" }
+authors = [{ name = "Khaled" }]
+dependencies = [
+  "numpy>=2.1,<3",
+  "pandas>=2.3,<3",
+  "pyarrow>=18,<20",
+  "scipy>=1.15,<2",
+  "scikit-learn>=1.6,<2",
+  "xgboost>=2.1,<4",
+  "optuna>=4.1,<5",
+  "shap>=0.46,<1",
+  "plotly>=5.24,<7",
+  "streamlit>=1.41,<2",
+  "mlflow-skinny>=2.19,<4",
+  "pydantic>=2.10,<3",
+  "pyyaml>=6,<7",
+  "joblib>=1.4,<2",
+  "matplotlib>=3.9,<4",
+  "seaborn>=0.13,<1",
+  "openpyxl>=3.1,<4",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3,<9",
+  "pytest-cov>=6,<7",
+  "ruff>=0.9,<1",
+  "mypy>=1.13,<2",
+  "types-PyYAML>=6,<7",
+  "pandas-stubs>=2.2,<3",
+]
+
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pharma_intel"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+pythonpath = ["src", "app"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+src = ["src", "tests", "app", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = false
+check_untyped_defs = true
+ignore_missing_imports = true
+warn_return_any = false
+mypy_path = "src"
+packages = ["pharma_intel"]
+disable_error_code = ["arg-type", "call-overload", "attr-defined", "return-value"]
+
+[tool.ruff.lint.per-file-ignores]
+"app/**/*.py" = ["E402", "E501"]
+"scripts/*.py" = ["E501"]

@@ -1,0 +1,31 @@
+{
+  "zenodo_lofo": {
+    "relative_density_mae": 0.04986808692439031,
+    "relative_density_r2": 0.8020252473429098,
+    "relative_density_spearman": 0.9483837782618446,
+    "n_points": 435,
+    "n_formulations": 13,
+    "tensile_mae_mpa": 0.7691610014064848,
+    "tensile_r2": 0.532098549227989,
+    "tensile_spearman": 0.7762237762237763,
+    "tensile_n": 12
+  },
+  "riga_external": {
+    "n_rows": 25,
+    "n_formulations": 5,
+    "tensile_mae_mpa": 5.919543538155247,
+    "tensile_r2": -2.0859976575283734,
+    "tensile_spearman": 0.8738461538461537,
+    "hardness_mae_n": 294.93239965010594,
+    "hardness_r2": -1.154178273339031,
+    "hardness_spearman": 0.9192307692307692,
+    "porosity_mae": 0.13810370078958464,
+    "porosity_r2": -7.220553898331682
+  },
+  "notes": [
+    "Zenodo LOFO refits the mixture rules without the held-out formulation.",
+    "Riga is a true external transfer: no Riga tensile or hardness data enter calibration.",
+    "The Riga material is CaHPO4, mapped to the chemically similar DCPD anchor.",
+    "These are small-data evaluations; confidence intervals are wide and are reported in the dashboard."
+  ]
+}

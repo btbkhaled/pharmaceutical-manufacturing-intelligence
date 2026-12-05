@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-05T13:23:58",
+  "budget_gb": 1.9,
+  "datasets": [
+    {
+      "id": "lek_2022",
+      "name": "Lek Pharmaceuticals \u2014 1,005 production batches",
+      "doi": "10.6084/m9.figshare.c.5645578",
+      "license": "Article CC BY 4.0; Figshare record has no explicit licence",
+      "source_type": "real_production",
+      "raw_files": [
+        "data/raw/lek/laboratory.csv",
+        "data/raw/lek/process.csv",
+        "data/raw/lek/normalization.csv",
+        "data/raw/lek/process_time_series.zip"
+      ]
+    },
+    {
+      "id": "zenodo_2025",
+      "name": "Characterisation data of common pharmaceutical excipient powders and tablets",
+      "doi": "10.5281/zenodo.16732963",
+      "license": "CC BY 4.0",
+      "source_type": "real_experimental",
+      "raw_files": [
+        "data/raw/zenodo_pure_compaction.zip",
+        "data/raw/zenodo_processed.zip",
+        "data/raw/zenodo_true_density.zip"
+      ]
+    },
+    {
+      "id": "fdt_2023",
+      "name": "Pre-formulation tests on fast disintegrating tablets (FDT)",
+      "doi": "10.7910/DVN/TUSJYB",
+      "license": "CC0 1.0",
+      "source_type": "literature_curated",
+      "raw_files": [
+        "data/raw/fdt/fdt_dataverse.zip"
+      ]
+    },
+    {
+      "id": "riga_2025",
+      "name": "Direct compression of lubricated MCC / CaHPO4 mixtures",
+      "doi": "10.48510/fk2/mfmndr",
+      "license": "CC BY 4.0",
+      "source_type": "real_experimental",
+      "raw_files": [
+        "data/raw/riga"
+      ]
+    },
+    {
+      "id": "natcommun_2026",
+      "name": "Digital formulator and self-driving tableting data factory \u2014 source data",
+      "doi": "10.1038/s41467-026-71204-6",
+      "license": "Source Data CC BY 4.0; full repository CC BY-NC",
+      "source_type": "published_benchmark",
+      "raw_files": [
+        "data/raw/benchmark/natcommun_source.xlsx"
+      ]
+    }
+  ]
+}
