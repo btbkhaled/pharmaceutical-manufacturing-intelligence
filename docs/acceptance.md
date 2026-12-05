@@ -21,7 +21,7 @@ evidence is in the repository.
 | 14 | Interactive dashboard | ✅ PASS | 9 Next.js routes, live in-browser simulator, provenance badges |
 | 15 | Technical report and model/data cards | ✅ PASS | `reports/technical_report.md`, `docs/model_cards`, `docs/data_cards` |
 | 16 | Tests | ✅ PASS | 15 Python tests; production Next.js build |
-| 17 | CI (lint, typecheck, tests) | ✅ PASS | GitHub Actions run 47523257369: Python + Next.js + Docker green |
+| 17 | CI (lint, typecheck, tests) | ✅ PASS | GitHub Actions run 47523728351: Python + Next.js + Docker green |
 | 18 | Docker image and smoke test | ✅ PASS | Next.js standalone image built and smoke-tested on port 3001 |
 | 19 | Regulatory crosswalk and no-GMP disclaimer | ✅ PASS | `docs/regulatory_crosswalk.md`, README, app |
 | 20 | Marketing kit and public deployment | ✅ PASS | `marketing/dashboard`, <https://pharmaceutical-manufacturing-intell.vercel.app> |

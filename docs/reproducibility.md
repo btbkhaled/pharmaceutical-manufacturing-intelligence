@@ -23,6 +23,7 @@ uv run python -m pharma_intel.models
 uv run python -m pharma_intel.validation
 uv run python -m pharma_intel.optimization
 uv run python -m pharma_intel.oos
+uv run python -m pharma_intel.enrichment
 uv run python -m pharma_intel.export_dashboard
 ```
 
